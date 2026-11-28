@@ -3,6 +3,6 @@ remote_theme: vaibhavvikas/jekyll-theme-minimalistic
 
 navigation:
   - name: Another Page
-    link: /another-page.html  
+    link: /ToDoList_Help/another-page.html  
   - name: About Dialog
-    link: /pages/about-dialog.html
+    link: /ToDoList_Help/pages/about-dialog.html
