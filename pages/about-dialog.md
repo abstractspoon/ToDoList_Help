@@ -2,7 +2,7 @@
 
 ([Menu Bar > Help](help-menu) > About)
 
-![about-dialog](images//screenshots//about-dialog.png)
+![about-dialog](../images/screenshots/about-dialog.png)
 
 -----
 
