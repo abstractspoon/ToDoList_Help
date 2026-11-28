@@ -1,2 +1,6 @@
 name: ToDoList Help
-remote_theme: zendesk/jekyll-theme-zendesk-garden@main
+remote_theme: vaibhavvikas/jekyll-theme-minimalistic
+
+navigation:
+  - name: Another Page
+    link: ./another-page.html
