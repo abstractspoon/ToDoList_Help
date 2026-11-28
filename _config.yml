@@ -3,4 +3,6 @@ remote_theme: vaibhavvikas/jekyll-theme-minimalistic
 
 navigation:
   - name: Another Page
-    link: ./another-page.html
+    link: ./another-page.html  
+  - name: About Dialog
+    link: ./pages/about-dialog.html
