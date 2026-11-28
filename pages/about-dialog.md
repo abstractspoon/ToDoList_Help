@@ -1,12 +1,8 @@
----
-layout: default
----
-
 # About Dialog
 
 ([Menu Bar > Help](help-menu) > About)
 
-![about-dialog](../images/screenshots/about-dialog.png)
+![about-dialog](/ToDoList_Help/images/screenshots/about-dialog.png)
 
 -----
 
@@ -28,19 +24,19 @@ An (unfortunately) incomplete list of persons who have helped with the developme
 A link to the license that ToDoList runs under.
 
 **Application**  
-The full path to the running instance of ToDoList.exe. Clicking the ![view](images//icons/view.png) will open the location in Windows Explorer.
+The full path to the running instance of ToDoList.exe. Clicking the ![view](/ToDoList_Help/images/icons/view.png) will open the location in Windows Explorer.
 
 **Preferences**  
-The full path to the Preferences file (or Registry location) currently in use. Clicking the ![view](images//icons/view.png) will open the location in Windows Explorer.
+The full path to the Preferences file (or Registry location) currently in use. Clicking the ![view](/ToDoList_Help/images/icons/view.png) will open the location in Windows Explorer.
 
 -----
 
 ### Other Fields
 
-![toolbarhelp](images/icons/toolbarhelp.png)  
+![toolbarhelp](/ToDoList_Help/images/icons/toolbarhelp.png)  
 Opens this page.
 
-![forums](images/icons/forums.png)  
+![forums](/ToDoList_Help/images/icons/forums.png)  
 Opens the [forums front page](https://abstractspoon.com/phpBB/index.php).
 
 **Close**\\ Closes the dialog.
