@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 # About Dialog
 
 ([Menu Bar > Help](help-menu) > About)
