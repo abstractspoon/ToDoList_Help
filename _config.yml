@@ -1,2 +1,2 @@
 name: ToDoList Help
-theme: jekyll-theme-leap-day
+remote_theme: zendesk/jekyll-theme-zendesk-garden@main
