@@ -1,6 +1,7 @@
 name: ToDoList Help
 favicon: true
 color-scheme: auto 
+logo: logo.png
 
 plugins:
   - jekyll-sitemap
