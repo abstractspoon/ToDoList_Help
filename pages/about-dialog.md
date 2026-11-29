@@ -24,10 +24,10 @@ An (unfortunately) incomplete list of persons who have helped with the developme
 A link to the license that ToDoList runs under.
 
 **Application**  
-The full path to the running instance of ToDoList.exe. Clicking the ![view](/ToDoList_Help/images/icons/view.png) will open the location in Windows Explorer.
+The full path to the running instance of ToDoList.exe. Clicking the ![view](/ToDoList_Help/images/buttons/view.png) will open the location in Windows Explorer.
 
 **Preferences**  
-The full path to the Preferences file (or Registry location) currently in use. Clicking the ![view](/ToDoList_Help/images/icons/view.png) will open the location in Windows Explorer.
+The full path to the Preferences file (or Registry location) currently in use. Clicking the ![view](/ToDoList_Help/images/buttons/view.png) will open the location in Windows Explorer.
 
 -----
 
