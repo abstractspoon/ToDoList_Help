@@ -57,7 +57,6 @@ See [Other Task Attributes Menu](edit-other-attrib-menu)
 -----
 
 **Lock Task Attributes**  
-
 Locks the selected task against any further editing except the 'Lock' itself.
 
 -----
@@ -83,7 +82,7 @@ Inserts both the current date and time (formatted according to your regional set
 
 -----
 
-**Spell Check** >  
+**Spell Check**\
 ![edit-spellcheck-submenu](/ToDoList_Help/images/screenshots/edit-spellcheck-submenu.png)
 
 * **Task Title**\
@@ -99,10 +98,10 @@ Inserts both the current date and time (formatted according to your regional set
 
 -----
 
-**Cut**  
+**Cut**\
 Copies the selected task to the Windows clipboard and then deletes it from the tasklist.
 
-**Copy**  
+**Copy**\
 Copies the selected task to the Windows clipboard.
 
 **Note**: the titles of the selected tasks are also copied to the Windows clipboard, separated by new lines.
@@ -117,12 +116,12 @@ Copies the selected task to the Windows clipboard.
  Copies the selected task to the Windows Clipboard(s) in HTML.
 
 * **Task Link**\
- Copies the selected task to the Windows clipboard in the format `tdl://\<task ID\>`, for pasting into another task's File Link field or Comments field **within the same tasklist** to link back to the original task. \
+ Copies the selected task to the Windows clipboard in the format `tdl://<task ID>`, for pasting into another task's File Link field or Comments field **within the same tasklist** to link back to the original task. \
  \
  **Note**: Following task links in the comments field requires the CTRL key to be pressed when you click.
 
 * **Task Link (full)**\
- Copies the selected task to the Windows clipboard in the format `tdl://\<tasklist\>?\<task ID\>`, for creating links to tasks **in a different tasklist**.
+ Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?\<task ID\>`, for creating links to tasks **in a different tasklist**.
 
 * **Task Dependency**\
  Copies the selected task ID to the Windows clipboard for pasting into the [Attribute Editor](ui-attrib-editor) > Dependency field, to create a dependency **within the same tasklist**. \
@@ -130,7 +129,7 @@ Copies the selected task to the Windows clipboard.
  **Note**: This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
 
 * **Task Dependency (full)**\
- Copies the selected task to the Windows clipboard in the format `tdl://\<tasklist\>?\<task ID\>` for creating dependencies on a tasks **in another tasklist**. \
+ Copies the selected task to the Windows clipboard in the format `tdl://\<tasklist\>?<task ID>` for creating dependencies on a tasks **in another tasklist**. \
  \
  **Note**: This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
 
