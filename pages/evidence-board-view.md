@@ -39,25 +39,27 @@ The additional information needed to maintain connections and task locations is 
     * **Show 'Visible Date Range' slider**\
 	Displays a slider at the right end of the toolbar for controlling the displayed data range. See 13. below.
 
-1. Specifies which connection types to display.
+2. Specifies which connection types to display.
+    * **Dependency *\
+	Displays dependencies between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
+    * **Parent Child*\
+	Displays hierarchical relationships between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
+    * **Untyped*\
+	Displays having no user-defined type.
+    * **<zero or more user-defined types>*\
+	Displays specific user-defined types.
 
-| Dependency          | Displays dependencies between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog) |
-|  --- | --- |
-| Parent Child        | Displays hierarchical relationships between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog) |
-| Untyped             | Displays having no user-defined type |
-| <zero or more user-defined types> | Displays specific user-defined types |
-
-1. Zooms the view out to the full extents (as shown in the screenshot above).
-2. Zooms the view in to show text at normal resolution.
-3. Opens the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog).
-4. Opens the [Evidence Board Modify Connection Dialog](evidence-board-view-mod-conn-dialog).
-5. Expands all tasks to show their first 'File Link' which is also an image.
-6. Collapses all tasks to hide their image.
-7. Allows a background image to be assigned to the view.
-8. Clears any background image assigned to the view.
-9. Opens the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
-10. Opens this page.
-11. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
+3. Zooms the view out to the full extents (as shown in the screenshot above).
+4. Zooms the view in to show text at normal resolution.
+5. Opens the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog).
+6. Opens the [Evidence Board Modify Connection Dialog](evidence-board-view-mod-conn-dialog).
+7. Expands all tasks to show their first 'File Link' which is also an image.
+8. Collapses all tasks to hide their image.
+9. Allows a background image to be assigned to the view.
+10. Clears any background image assigned to the view.
+11. Opens the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
+12. Opens this page.
+13. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
 
 -----
 
