@@ -23,14 +23,6 @@ Supports:
 Does not support:
 * Multiple-selection (coming in 9.3).
 
-
----
-
-| Syntax | Description |
-| --- | ----------- |
-| Header | Title |
-| Paragraph | Text |
-
 -----
 
 ### Toolbar
@@ -38,11 +30,13 @@ Does not support:
 ![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)  
 
 1. Specifies the horizontal scale of the right-hand pane.
-2. Specifies the snapping mode when dragging in the right-hand pane.  
-| Day         | Restricts dragging to day boundaries |  
-| Half-day    | Restricts dragging to day and half-day boundaries |  
-| Week        | Restricts dragging to week boundaries |  
-| No snapping | Applies no snapping when dragging |  
+2. Specifies the snapping mode when dragging in the right-hand pane. 
+|  |  | 
+| ----------- | ----------- |
+| Day         | Restricts dragging to day boundaries |
+| Half-day    | Restricts dragging to day and half-day boundaries |
+| Week        | Restricts dragging to week boundaries |
+| No snapping | Applies no snapping when dragging |
 
 1. Scrolls 'Today' into view.
 2. Opens the [Create Task Dependency Dialog](gantt-view-new-depends-dialog) for creating a new dependency between two tasks.
