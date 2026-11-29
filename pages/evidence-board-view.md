@@ -46,20 +46,21 @@ The additional information needed to maintain connections and task locations is 
 	Displays hierarchical relationships between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
     * **Untyped**\
 	Displays having no user-defined type.
-    * **\\<zero or more user-defined types\\>**\
+    * **<zero or more user-defined types>**\
 	Displays specific user-defined types.
 
 3. Zooms the view out to the full extents (as shown in the screenshot above).
 4. Zooms the view in to show text at normal resolution.
 5. Opens the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog).
 6. Opens the [Evidence Board Modify Connection Dialog](evidence-board-view-mod-conn-dialog).
-7. Expands all tasks to show their first 'File Link' which is also an image.
-8. Collapses all tasks to hide their image.
-9. Allows a background image to be assigned to the view.
-10. Clears any background image assigned to the view.
-11. Opens the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
-12. Opens this page.
-13. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
+7. Deletes the currently selected connection line.
+8. Expands all tasks to show their first 'File Link' which is also an image.
+9. Collapses all tasks to hide their image.
+10. Allows a background image to be assigned to the view.
+11. Clears any background image assigned to the view.
+12. Opens the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
+13. Opens this page.
+14. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
 
 -----
 
@@ -69,7 +70,7 @@ The additional information needed to maintain connections and task locations is 
  Dragging a task by its title or image will reposition the task, after which the 'board' will resize to accommodate the new position. This allows the 'board' to be enlarged by dragging tasks outside its border.
 
 
-**Note**: Multiple tasks can be dragged by first selecting then with a selection box or by holding down the `\<Ctrl\>` key and clicking the tasks.
+**Note**: Multiple tasks can be dragged by first selecting then with a selection box or by holding down the `<Ctrl>` key and clicking the tasks.
 
 
 **Dragging from the centre of a task**\
