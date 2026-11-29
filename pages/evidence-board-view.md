@@ -32,11 +32,12 @@ The additional information needed to maintain connections and task locations is 
 ![evidence-board-view-bar-parts](/ToDoList_Help/images/screenshots/evidence-board-view-bar-parts.png)  
 
 1. Provides options for configuring the Evidence Board View. 
-
-| Draw connections on top          | Displays the start and end of connections over the top of the task title and/or image. Otherwise connections are terminated at the edge of the task. |
-|  --- | --- |
-| Draw pins                        | Draws a filled circle at both ends of the connection. |
-| Show 'Visible Date Range' slider | Displays a slider at the right end of the toolbar for controlling the displayed data range. See 13. below |
+    * **Draw connections on top**\
+	Displays the start and end of connections over the top of the task title and/or image. Otherwise connections are terminated at the edge of the task.
+    * **Draw pins**\
+	Draws a filled circle at both ends of the connection.
+    * **Show 'Visible Date Range' slider**\
+	Displays a slider at the right end of the toolbar for controlling the displayed data range. See 13. below.
 
 1. Specifies which connection types to display.
 
