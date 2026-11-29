@@ -4,7 +4,7 @@ Except for task attribute editing, ToDoList offers most of its functionality thr
 
 ### Core Application Dialogs
 
-To get help on these dialogs either click the ![help](/ToDoList_Help/images/buttons/help.png) button in the lower left corner of the dialog or press `\<F1>` on your keyboard.
+To get help on these dialogs either click the ![help](/ToDoList_Help/images/buttons/help.png) button in the lower left corner of the dialog or press `\<F1\>` on your keyboard.
 
 * [About](about-dialog)
 * [Active Keyboard Shortcuts](active-keyboard-shortcuts-dialog)
@@ -44,7 +44,7 @@ To get help on these dialogs either click the ![help](/ToDoList_Help/images/butt
 
 ### Task View Dialogs
 
-To get help on these dialogs click the view's ![toolbarhelp](/ToDoList_Help/images/icons/toolbarhelp.png) toolbar button or press `\<F1>` on your keyboard.
+To get help on these dialogs click the view's ![toolbarhelp](/ToDoList_Help/images/icons/toolbarhelp.png) toolbar button or press `\<F1\>` on your keyboard.
 
 * [Calendar Preferences](calendar-view-prefs-dialog)
 
@@ -78,7 +78,7 @@ To get help on these dialogs click the view's ![toolbarhelp](/ToDoList_Help/imag
 
 ### Task Comments Dialogs
 
-To get help on these dialogs click the comments's ![toolbarhelp](/ToDoList_Help/images/icons/toolbarhelp.png) toolbar button or press `\<F1>` on your keyboard.
+To get help on these dialogs click the comments's ![toolbarhelp](/ToDoList_Help/images/icons/toolbarhelp.png) toolbar button or press `\<F1\>` on your keyboard.
 
 * [HTML Comments Preferences](html-comments-prefs-dialog)
 * [HTML Comments > Insert Table](html-comments-table-dialog)

@@ -34,7 +34,7 @@ Allows the configuration of up to 50 tools, each of which can run an external sc
 ### Grid
 
 **Tool Name Column**  
-Specified the identifying name of the tool used in the [Tools Menu](tools-menu) and toolbar tooltips. This name can be edited via its toolbar item, by single-clicking an already selected tool name, or by pressing `\<F2>` when the selected item has the focus.
+Specified the identifying name of the tool used in the [Tools Menu](tools-menu) and toolbar tooltips. This name can be edited via its toolbar item, by single-clicking an already selected tool name, or by pressing `\<F2\>` when the selected item has the focus.
 
 **File Path Column**  
 Displays the path to the tool as specified below.
@@ -78,14 +78,14 @@ The following table contains all currently supported placeholders (which should 
 |User Text|$(usertext, var_text1, "Text Prompt", default_text)|(see 'User placeholders' below)|
 |Today's Date|$(todaysdate)|Date in ISO format|
 
-> **User placeholders**\
+\> **User placeholders**\
  These placeholders (prefixed by 'user') will cause the user (you) to be prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes.
->
-> User placeholders typically take 3 additional arguments:
->
->  1. A unique variable name (eg. var_text1)
->  2. An optional prompt string (eg. "Enter your username") which should be quoted
->  3. An optional default value to display (eg. "anonymous") which should be quoted
+\>
+\> User placeholders typically take 3 additional arguments:
+\>
+\>  1. A unique variable name (eg. var_text1)
+\>  2. An optional prompt string (eg. "Enter your username") which should be quoted
+\>  3. An optional default value to display (eg. "anonymous") which should be quoted
 
 **Icon**  
 Specifies an identifying image used in the [Tools Menu](tools-menu) and toolbar.

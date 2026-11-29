@@ -57,7 +57,7 @@ To run with admin privs, right-click ToDoList.exe and select Run As Administrato
 
 If you created a shortcut, right click the shortcut and go to Properties. Click Advanced. Then check Run As Administrator.
 
-It's assumed at this point that ToDoList is installed and running. A large number of menu>Tools>Preferences settings can be used to customize how the software works.
+It's assumed at this point that ToDoList is installed and running. A large number of menu\>Tools\>Preferences settings can be used to customize how the software works.
 
 See the [System Startup](system-startup) page about getting ToDoList to start automatically with your PC.
 

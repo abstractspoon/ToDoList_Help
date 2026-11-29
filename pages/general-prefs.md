@@ -44,7 +44,7 @@ Hides ToDoList (to the 'System Tray') when you press [Escape].
 When checked, you will be prompted to save changes when ToDoList exits, or when you manually close a task list. If you do not select this option, your changes will be automatically saved.
 
 **Display delete confirmation dialog**  
- Prompts you to confirm a delete decision in case you clicked the toolbar button or the `\<Delete>` key in error.
+ Prompts you to confirm a delete decision in case you clicked the toolbar button or the `\<Delete\>` key in error.
 
 **Allow multiple instances of ToDoList**  
 By default, ToDoList restricts itself to a single instance and opens new tasklists within that one instance. If you would prefer to have a separate instance of ToDoList per tasklist or per configuration, then select this option.

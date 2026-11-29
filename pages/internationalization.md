@@ -10,7 +10,7 @@ If you have questions please post them to our ['Translations'](https://www.abstr
 
 ### Set Your Preferred Display Language
 
-Go to menu>Tools>Preferences>General, and select from the drop-down list. If the language reads right-to-left, check the RTL option. (The video mentions a Add-To-Dictionary field. This was removed in v7.0.)
+Go to menu\>Tools\>Preferences\>General, and select from the drop-down list. If the language reads right-to-left, check the RTL option. (The video mentions a Add-To-Dictionary field. This was removed in v7.0.)
 
 ![displang](/ToDoList_Help/images/screenshots/displang.png)
 ----

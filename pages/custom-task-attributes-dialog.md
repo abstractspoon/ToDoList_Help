@@ -20,7 +20,7 @@ New attributes always get added to the bottom of the list. Next to the New/Edit/
 
 When you create a new attribute, the cursor goes to the Attribute Label field. This is the text that displays in the labels in the grid and edit area.
 
-**TIP** After entering the label for a new attribute, hit the `\<Enter>` key to enter details. If you use Tab the cursor will move to the top label.
+**TIP** After entering the label for a new attribute, hit the `\<Enter\>` key to enter details. If you use Tab the cursor will move to the top label.
 
 All custom fields display in the grid and in edit fields. This cannot be changed.
 
@@ -84,7 +84,7 @@ Set to Left, Centre, or Right to justify your field.
 **Features**  
 This setting allows for some customization of a specific Data Type.
 
-* The Sortable option can be selected for All data types. This activates the column header to allow for clickable sorting. Note that even when this is disabled, you can still sort a custom column from menu>Sort By.
+* The Sortable option can be selected for All data types. This activates the column header to allow for clickable sorting. Note that even when this is disabled, you can still sort a custom column from menu\>Sort By.
 * For numbers, set to Accumulated, or Maximum, or Minimum, so that parent tasks get values based on their sub-tasks. For example, consider a parent task with two sub-tasks, with custom values of 2 and 3. The Accumulated value shown for the parent is 5. The Minimum in the parent is 2. OR The Maximum value shown for the parent is 3.
 * For numbers you can also check or uncheck Hide Zero Values. When checked, all unassigned values will display as "0".
 * Dates also have a Minimum and Maximum setting for parent tasks.

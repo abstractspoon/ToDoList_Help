@@ -12,7 +12,7 @@ Even before you run ToDoList, Anti-Malware can flag the zip download for the sof
 
 A specific protection utility needs to know about this software, or it needs to distinguish between bad usage of the local system and good usage. This is very difficult. This kind of code can break from one release to the next - a new set of virus detection definitions might flag ToDoList where it didn't before. As Dan said in [this discussion](http://www.codeproject.com/messages/5215043/re-virus-in-binary-download.aspx):
 
-> Unfortunately there is nothing I can do to prevent these issues as AV software is becoming looser and looser with its heuristics and MS provides no helpful information about what exactly causes the trigger (presumably to prevent real virus writers from circumventing the AV code).
+\> Unfortunately there is nothing I can do to prevent these issues as AV software is becoming looser and looser with its heuristics and MS provides no helpful information about what exactly causes the trigger (presumably to prevent real virus writers from circumventing the AV code).
 
 If you have the ability to override a warning, please do. If you can, please notify the anti-malware provider that ToDoList and AbstractSpoon are legitimate. If you cannot override the warning, please report the issue. See [Getting Help](getting-help).
 

@@ -60,7 +60,7 @@ Formats the currently selected lines of text as a bulleted list.
 Removes heading and formatted styles from the selected text.
 
 **Heading 1-5**  
-Formats the selected text as header line (Largest -> Smallest).
+Formats the selected text as header line (Largest -\> Smallest).
 
 **Formatted**  
 Formats the selected text in a monospace font.

@@ -13,7 +13,7 @@ Inserts an image at the cursor position.
 ### Related Fields
 
 **Text**  
-The 'alt' text to be assigned to the \<IMG> definition.
+The 'alt' text to be assigned to the \<IMG\> definition.
 
 **URL**  
 The URL to the image.

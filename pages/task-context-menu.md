@@ -7,7 +7,7 @@
 Appears in the active [Task View](views) after:
 
 * Right-clicking on a task.
-* Selecting a task and pressing `\<Shift> + \<F10>`.
+* Selecting a task and pressing `\<Shift\> + \<F10\>`.
 
 It combines a substantial subset of the [Edit Menu](edit-menu) together with elements of other menus shown below.
 

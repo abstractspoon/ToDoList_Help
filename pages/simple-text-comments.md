@@ -61,4 +61,4 @@ In all cases, this will result in a URL link to the chosen file(s), unlike the [
 [Simple Text Comments > Find in Comments Dialog](simple-text-comments-find-dialog)  
 [Simple Text Comments > Replace in Comments Dialog](simple-text-comments-replace-dialog)  
 
-![task-comments-see-also](page>includes/task-comments-see-also)
+![task-comments-see-also](page\>includes/task-comments-see-also)

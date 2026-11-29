@@ -46,7 +46,7 @@ The additional information needed to maintain connections and task locations is 
 	Displays hierarchical relationships between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
     * **Untyped**\
 	Displays having no user-defined type.
-    * **\\<zero or more user-defined types\>**\
+    * **\\<zero or more user-defined types\\>**\
 	Displays specific user-defined types.
 
 3. Zooms the view out to the full extents (as shown in the screenshot above).
@@ -69,7 +69,7 @@ The additional information needed to maintain connections and task locations is 
  Dragging a task by its title or image will reposition the task, after which the 'board' will resize to accommodate the new position. This allows the 'board' to be enlarged by dragging tasks outside its border.
 
 
-**Note**: Multiple tasks can be dragged by first selecting then with a selection box or by holding down the `\<Ctrl>` key and clicking the tasks.
+**Note**: Multiple tasks can be dragged by first selecting then with a selection box or by holding down the `\<Ctrl\>` key and clicking the tasks.
 
 
 **Dragging from the centre of a task**\

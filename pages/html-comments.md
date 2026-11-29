@@ -53,4 +53,4 @@ See [HTML Comments > Context Menu](html-comments-context-menu) for more detail.
 [HTML Comments > Insert Link Dialog](html-comments-link-dialog)  
 [HTML Comments > Insert Table Dialog](html-comments-table-dialog)  
 
-![task-comments-see-also](page>includes/task-comments-see-also)
+![task-comments-see-also](page\>includes/task-comments-see-also)

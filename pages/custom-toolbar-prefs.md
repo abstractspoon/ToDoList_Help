@@ -17,7 +17,7 @@ Configures the [Custom Toolbar](ui-custom-toolbar).
 ### Grid
 
 **Menu Item Column**  
-Specifies a menu command to run when the corresponding toolbar button is clicked, or '\<seperator>' to divide groups of button by a vertical line.
+Specifies a menu command to run when the corresponding toolbar button is clicked, or '\<seperator\>' to divide groups of button by a vertical line.
 
 **Image Column**  
 Specifies an icon to identify the menu command. Click the ![ellipsis](/ToDoList_Help/images/buttons/ellipsis.png) (browse) button to open the [Select Toolbar Icon Dialog](select-toolbar-icon-dialog).
@@ -39,8 +39,8 @@ Duplicates the row containing the selected cell.
 Deletes the row containing the selected cell.
 
 
-**Note**: Pressing the `\<Delete>` key when the menu item cell is selected will remove the whole row.  
-**Note**: Pressing the `\<Delete>` key when the image cell is selected will just clear the image.
+**Note**: Pressing the `\<Delete\>` key when the menu item cell is selected will remove the whole row.  
+**Note**: Pressing the `\<Delete\>` key when the image cell is selected will just clear the image.
 
 
 -----

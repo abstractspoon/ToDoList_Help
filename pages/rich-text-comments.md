@@ -79,4 +79,4 @@ Use any of the following methods to insert a file or image into comments:
 [Rich Text Comments > Insert Table Dialog](rich-text-comments-table-dialog)  
 [Rich Text Comments > Replace in Comments Dialog](rich-text-comments-replace-dialog)  
 
-![task-comments-see-also](page>includes/task-comments-see-also)
+![task-comments-see-also](page\>includes/task-comments-see-also)

@@ -15,7 +15,7 @@ Edits the list of words to exclude from the Word Cloud View.
 ### Related Fields
 
 **List**
-Lists the words to be excluded, separated with the `\<Enter>` key.
+Lists the words to be excluded, separated with the `\<Enter\>` key.
 
 -----
 

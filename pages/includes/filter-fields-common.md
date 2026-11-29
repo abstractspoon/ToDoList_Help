@@ -20,12 +20,12 @@ Match any task whose Start Date falls *on or before* the specified date.
 
 You have the choice of:
 
-* Matching tasks against '\<any date>'. This is the default.
+* Matching tasks against '\<any date\>'. This is the default.
 * Matching tasks against a specific date, eg. '10 June 2016'.
 * Matching tasks against a relative date, eg. 'Next 7 days'.\
 You can also specify a negative value here meaning 'previous' days.
 * Matching tasks against a pre-defined date, eg. 'End of Next Month'.
-* Matching only those tasks having '\<no date>' at all.
+* Matching only those tasks having '\<no date\>' at all.
 
 -----
 
@@ -41,7 +41,7 @@ See 'Start Date' above for options.
 
 Match any task whose Priority attribute *greater than or equal to* the specified value.
 
-The exception is '\<none>', which specifically matches tasks with no assigned Priority.
+The exception is '\<none\>', which specifically matches tasks with no assigned Priority.
 
 -----
 
@@ -49,7 +49,7 @@ The exception is '\<none>', which specifically matches tasks with no assigned Pr
 
 Match any task whose Risk attribute if *greater than or equal to* the specified value.
 
-The exception is '\<none>', which specifically matches tasks with no assigned Risk.
+The exception is '\<none\>', which specifically matches tasks with no assigned Risk.
 
 -----
 

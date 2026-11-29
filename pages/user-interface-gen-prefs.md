@@ -33,7 +33,7 @@ Reverses the default order of stacking noted above.
 Use this to trim unwanted menu commands off the menu.
 
 **Move the input focus to the tasklist when the [Enter] is pressed**  
-Wherever the focus is, this option will move the focus back to the tasklist when the `\<Enter>` key is pressed.
+Wherever the focus is, this option will move the focus back to the tasklist when the `\<Enter\>` key is pressed.
 
 **Note**: This behaviour is not enabled on the [Comments](task-comments) field because the usual intent then is to create a new line.
 

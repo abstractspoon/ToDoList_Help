@@ -16,7 +16,7 @@ Start your graphical package/software manager (like Synaptic or Yum Extender) an
 If winetricks is not part of the repository, it cannot be installed via GUI or CLI. Instead, see here for download and execution/installation:
 http://wiki.winehq.org/winetricks
 
-Start wintetricks from your menu (Wine -> Winetricks) or the downloaded version via Terminal (see: http://wiki.winehq.org/winetricks) and install the following DLLs (-> Select the default wineprefix -> Install a Windows DLL or component):
+Start wintetricks from your menu (Wine -\> Winetricks) or the downloaded version via Terminal (see: http://wiki.winehq.org/winetricks) and install the following DLLs (-\> Select the default wineprefix -\> Install a Windows DLL or component):
 * 	comctl32
 * 	mfc42
 * 	vcrun6
@@ -89,7 +89,7 @@ wine ~/todolist/ToDoList.exe
 
 ## Linux specific settings/ limitations/ issues
 
-TDL menu: -> Tools -> Preferences -> User Interface -> General:
+TDL menu: -\> Tools -\> Preferences -\> User Interface -\> General:
 
 * Use the following theme (XP and later only), i.e. not available in Linux
 

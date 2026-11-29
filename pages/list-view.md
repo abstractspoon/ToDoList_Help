@@ -24,11 +24,11 @@ Presents the tasklist as a single 'flat' list without the hierarchical indentati
 
 1. Groups tasks by the unique values of the specified attribute.
 2. Provides options for configuring the List View.
-| Hide \<none> group     | Hides the tasks whose 'Group By' value is empty (eg. Priority of '\<none>') |
+| Hide \<none\> group     | Hides the tasks whose 'Group By' value is empty (eg. Priority of '\<none\>') |
 |  --- | --- |
 | Hide collapsed tasks  | Hides the subtasks whose parent is collapsed in the [Task Tree](tree-view)|
 | Hide parent tasks     | Hides all parent tasks |
-| Sort \<none> group below other groups| Sorts the \<empty> group at the very bottom of all other groups |
+| Sort \<none\> group below other groups| Sorts the \<empty\> group at the very bottom of all other groups |
 | Sort groups ascending | Sorts groups from 'low' values at the top, to high values at the bottom. |
 
 
