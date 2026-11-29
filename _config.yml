@@ -86,6 +86,9 @@ navigation:
       - name: Graphs
         link: /ToDoList_Help/pages/burndown-view.html
         
+      - name: Kanban
+        link: /ToDoList_Help/pages/kanban-view.html
+        
       - name: Logged Time
         link: /ToDoList_Help/pages/logged-time-view.html
         
