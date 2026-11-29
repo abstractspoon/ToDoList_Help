@@ -23,6 +23,15 @@ Supports:
 Does not support:
 * Multiple-selection (coming in 9.3).
 
+
+---
+
+| Day         | Restricts dragging to day boundaries |  
+| Half-day    | Restricts dragging to day and half-day boundaries |  
+| Week        | Restricts dragging to week boundaries |  
+| No snapping | Applies no snapping when dragging |  
+
+
 -----
 
 ### Toolbar
