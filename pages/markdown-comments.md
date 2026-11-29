@@ -46,4 +46,4 @@ Runs the the [Spell Checker](spell-check-dialog).
 
 ### See Also
 
-![task-comments-see-also](page\>includes/task-comments-see-also)
+{% include_relative includes/task-comments-see-also %}
