@@ -11,292 +11,262 @@ Commands can also be executed as a [User-Defined Tool](user-defined-tools) (UDT)
 
 As with most Windows programs that support options (also called "switches", like a light on/off switch), the pattern to follow is:
 
-X:\path\to\executable\ToDoList.exe -a valuea -b "value b" -tid 000 "filepath"
+`X:\path\to\executable\ToDoList.exe -a valuea -b "value b" -tid 000 <filepath>`
 
 In all of these examples, a value must be enclosed in quotes if it contains a space, otherwise quotes are not necessary.
 
 The filepath to the affected tasklist .tdl file should be specified at the beginning or end of the command, either will work. However, if the filepath follows a sequence of values it will be included in those values, so the filepath should be first. Example:
 
-X:\path\to\executable\ToDoList.exe -tid 123 -c category1 category2 "filepath"
+`X:\path\to\executable\ToDoList.exe -tid 123 -c category1 category2 <filepath>`
 
 That results in three categories on the current tasklist, the third is the filepath. Instead use this format to get two categories on the specified tasklist:
 
-X:\path\to\executable\ToDoList.exe "filepath" -tid 123 -c category1 category2
+`X:\path\to\executable\ToDoList.exe <filepath> -tid 123 -c category1 category2`
 
 In Windows, switches can be in upper-case or lower-case, it doesn't matter.  In Linux, switches may need to be in lower-case.
 
 ## Specifying the tasklist and task
 
-When ToDoList is executed from a command-line: If the application is not open it is opened. If the application is already open, the most recent active/existing instance is used. (See [Multiple Instances](multiple-instances).) The `<filepath>`  parameter *must* be used when sending a command to a list or task, or the command will transparently fail. (The  <filepath>  does not need to be specified in a shortcut when re-opening a collection of tasklists, as the .ini file includes the list of tasklists to open. A command targeting a list or task without a filepath will always open a new instance of the application but it won't do anything.) If the specified tasklist is not already open it will be opened and this becomes the currently selected tasklist. If the -tid switch is used, the indicated task then becomes the currently selected task, otherwise the currently selected task will be operated on.
+When ToDoList is executed from a command-line: If the application is not open it is opened. If the application is already open, the most recent active/existing instance is used. (See [Multiple Instances](multiple-instances).) The  <filepath>  parameter *must* be used when sending a command to a list or task, or the command will transparently fail. (The  <filepath>  does not need to be specified in a shortcut when re-opening a collection of tasklists, as the .ini file includes the list of tasklists to open. A command targeting a list or task without a filepath will always open a new instance of the application but it won't do anything.) If the specified tasklist is not already open it will be opened and this becomes the currently selected tasklist. If the -tid switch is used, the indicated task then becomes the currently selected task, otherwise the currently selected task will be operated on.
 
-
-===== Shortcuts=====
+## Shortcuts
 
 To create a Windows shortcut:
 
-  * Use the right-mouse on ToDoList.exe.
-  * Select Create Shortcut. This creates file "ToDoList.exe - Shortcut".
-  * Move this file to your desktop.
-  * Rename the shortcut file to something like, um "ToDoList'.
+* Use the right-mouse on ToDoList.exe.
+* Select Create Shortcut. This creates file "ToDoList.exe - Shortcut".
+* Move this file to your desktop.
+* Rename the shortcut file to something like, um "ToDoList'.
 
 To modify the command-line used by that shortcut:
 
-  * Right-mouse the shortcut file and select Properties.
-  * Select the Shortcut tab if it's not already selected.
-  * The Target field already has a full "x:\path\ToDoList.exe". Modify this with any of the options from this page.
-  * Since we're here... You may need to execute ToDoList with Administrator privileges so that it can write to files or download updates. To do this, on the Shortcut tab, click Advanced. Then check "Run as Administrator". Then click OK.
-  * When done, click OK to save and exit.
+* Right-mouse the shortcut file and select Properties.
+* Select the Shortcut tab if it's not already selected.
+* The Target field already has a full "x:\path\ToDoList.exe". Modify this with any of the options from this page.
+* Since we're here... You may need to execute ToDoList with Administrator privileges so that it can write to files or download updates. To do this, on the Shortcut tab, click Advanced. Then check "Run as Administrator". Then click OK.
+* When done, click OK to save and exit.
 
+## Switches
 
-===== Switches=====
-
-
-^Switch^Value^Description^
-|[[#-ab|-ab]]| <alloc by> |Sets the 'Allocated By' for the currently selected task|
-|[[#-at|-at]]| <alloc to> |Modifies the 'Allocated To(s)' for the currently selected task|
-|[[#-bid|-bid]]| <id> |Specifies the sibling task after which to create the new task|
-|[[#-c|-c]]| <categories> |Modifies the 'Category(s)' for the currently selected task|
-|[[#-cd|-cd]]| <date [time]> |Modifies the 'Completion Date' (and optionally the time) for the currently selected task|
-|[[#-cm|-cm]]| <comments> |Sets the 'Comments' for the currently selected task|
-|[[#-cmd|-cmd]]| <id> |Sends the specified command to ToDoList's main window|
-|[[#-copy|-copy]]| <attrib1> <attrib2> |Copies the value for 'attrib1' to 'attrib2' for the currently selected task|
-|[[#-cs|-cs]]| <cost> |Modifies the 'Cost' for the currently selected task|
-|[[#-ct|-ct]]| <time> |Modifies the 'Completion Time' for the currently selected task|
-|[[#-dp|-dp]]| <id> |Sets the 'Dependency(s)' for the currently selected task|
-|[[#-dd|-dd]]| <date [time]> |Modifies the 'Due Date' (and optionally the time) for the currently selected task|
-|[[#-dt|-dt]]| <time> |Modifies the 'Due Time' for the currently selected task|
-|[[#-f|-f]]| %%<path2> [ | <p3> | <p4> ]%% |Allows additional tasklists to be opened|
-|[[#-fr|-fr]]| <path> |Sets the 'File Link' for the currently selected task|
-|[[#-g|-g]]| |Enable Logging|
-|[[#-h|-h]], -help, -?| |Message box with this information|
-|[[#-i|-i]]| <inipath> |Specifies an alternative settings file path|
-|[[#-l|-l]]| <task-link> |Opens the specified tasklist and selects the specified task|
-|[[#-m|-m]]| <filepath> |Imports the specified file|
-|[[#-md|-md]]| <date [time]> |Sets the 'Creation Date' (and optionally the time) of the newly created task|
-|[[#-nt|-nt]]| <title> |Creates a new task in the active tasklist with the specified title|
-|[[#-p|-p]]| <priority> |Modifies the 'Priority' for the currently selected task|
-|[[#-pc|-pc]]| <0-100> |Modifies the '%Complete' for the currently selected task|
-|[[#-pid|-pid]]| <id> |Specifies the parent task in which to create the new task|
-|[[#-r|-r]]| <risk> |Sets the 'Risk' for the currently selected task|
-|[[#-s|-s]]| <status> |Sets the 'Status' for the currently selected task|
-|[[#-sd|-sd]]| <date [time]> |Modifies the 'Start Date'(and optionally the time) for the currently selected task|
-|[[#-si|-si]]| |Save intermediate file|
-|[[#-st|-st]]| <time> |Modifies the 'Start Time' for the currently selected task|
-|[[#-te|-te]]| <hrs> |Sets the 'Time Estimate' for the currently selected task|
-|[[#-tg|-tg]]| <tags> |Sets the 'Tag(s)' for the currently selected task|
-|[[#-tid|-tid]]| <id> |Selects the task in the active tasklist|
-|[[#-ts|-ts]]| <hrs> |Modifies the 'Time Spent' for the currently selected task|
-|[[#-tv|-tv]]| <version> |Sets the 'Version' for the currently selected task|
-|[[#-v|-v]]| |Forces ToDoList to startup visible regardless of its last saved state|
-|[[#-x|-x]]| |Turns off password prompting except when first loading an encrypted tasklist|
-|[[#-xid|-xid]]| <ext_id> |Sets the 'external ID' for the currently selected task|
-|[[#-z|-z]]| |Move settings into tasklists|
+|Switch|Value|Description|
+|  --- | --- | --- |
+|[-ab](#-ab)| <alloc by> |Sets the 'Allocated By' for the currently selected task|
+|[-at](#-at)| <alloc to> |Modifies the 'Allocated To(s)' for the currently selected task|
+|[-bid](#-bid)| <id> |Specifies the sibling task after which to create the new task|
+|[-c](#-c)| <categories> |Modifies the 'Category(s)' for the currently selected task|
+|[-cd](#-cd)| <date [time]> |Modifies the 'Completion Date' (and optionally the time) for the currently selected task|
+|[-cm](#-cm)| <comments> |Sets the 'Comments' for the currently selected task|
+|[-cmd](#-cmd)| <id> |Sends the specified command to ToDoList's main window|
+|[-copy](#-copy)| <attrib1> <attrib2> |Copies the value for 'attrib1' to 'attrib2' for the currently selected task|
+|[-cs](#-cs)| <cost> |Modifies the 'Cost' for the currently selected task|
+|[-ct](#-ct)| <time> |Modifies the 'Completion Time' for the currently selected task|
+|[-dp](#-dp)| <id> |Sets the 'Dependency(s)' for the currently selected task|
+|[-dd](#-dd)| <date [time]> |Modifies the 'Due Date' (and optionally the time) for the currently selected task|
+|[-dt](#-dt)| <time> |Modifies the 'Due Time' for the currently selected task|
+|[-f](#-f)| %%<path2> [ | <p3> | <p4> ]%% |Allows additional tasklists to be opened|
+|[-fr](#-fr)| <path> |Sets the 'File Link' for the currently selected task|
+|[-g](#-g)| |Enable Logging|
+|[-h](#-h), -help, -?| |Message box with this information|
+|[-i](#-i)| <inipath> |Specifies an alternative settings file path|
+|[-l](#-l)| <task-link> |Opens the specified tasklist and selects the specified task|
+|[-m](#-m)| <filepath> |Imports the specified file|
+|[-md](#-md)| <date [time]> |Sets the 'Creation Date' (and optionally the time) of the newly created task|
+|[-nt](#-nt)| <title> |Creates a new task in the active tasklist with the specified title|
+|[-p](#-p)| <priority> |Modifies the 'Priority' for the currently selected task|
+|[-pc](#-pc)| <0-100> |Modifies the '%Complete' for the currently selected task|
+|[-pid](#-pid)| <id> |Specifies the parent task in which to create the new task|
+|[-r](#-r)| <risk> |Sets the 'Risk' for the currently selected task|
+|[-s](#-s)| <status> |Sets the 'Status' for the currently selected task|
+|[-sd](#-sd)| <date [time]> |Modifies the 'Start Date'(and optionally the time) for the currently selected task|
+|[-si](#-si)| |Save intermediate file|
+|[-st](#-st)| <time> |Modifies the 'Start Time' for the currently selected task|
+|[-te](#-te)| <hrs> |Sets the 'Time Estimate' for the currently selected task|
+|[-tg](#-tg)| <tags> |Sets the 'Tag(s)' for the currently selected task|
+|[-tid](#-tid)| <id> |Selects the task in the active tasklist|
+|[-ts](#-ts)| <hrs> |Modifies the 'Time Spent' for the currently selected task|
+|[-tv](#-tv)| <version> |Sets the 'Version' for the currently selected task|
+|[-v](#-v)| |Forces ToDoList to startup visible regardless of its last saved state|
+|[-x](#-x)| |Turns off password prompting except when first loading an encrypted tasklist|
+|[-xid](#-xid)| <ext_id> |Sets the 'external ID' for the currently selected task|
+|[-z](#-z)| |Move settings into tasklists|
 | | <filepath>|Opens/selects the specified tasklist|
 
+## Details
 
+### -ab
 
-
-===== Details=====
-
-
-====-ab====
-===Sets the 'Allocated By' for the currently selected task===
+#### Sets the 'Allocated By' for the currently selected task
 
 The text following the -ab switch simply sets the Allocated By field to the value following the switch. This is the person (company, department, entity) assigning the task. For example, '-ab Sales' or '-ab "Renee Schmidt"'. There is only one Allocated By entity.
 
+### -at
 
-====-at====
-===Modifies the 'Allocated To' for the currently selected task===
+#### Modifies the 'Allocated To' for the currently selected task
 
 The text following the -at switch sets the Allocated To field to the value(s) following the switch. This is the person (company, department, entity) to whom the task is being assigned. Multiple Allocated To values can be specified, where more than one entity is responsible for completion of the task. Examples:
 
-''todolist.exe -at Sales''     \
+`todolist.exe -at Sales`  
+`todolist -at "Dave Jones"`  
+`todolist -at Connie Dave`  
+`todolist "C:\path\list.tdl" -tid 4 -at "Dave Jones" "Connie Smith"`  
 
-''todolist -at "Dave Jones"''    \
-
-''todolist -at Connie Dave''    \
-
-''todolist "C:\path\list.tdl" -tid 4 -at "Dave Jones" "Connie Smith"''    \
-
-
-To __set__ all values, removing prior values, just follow the switch with the name(s) as seen above. To __add__ entities, see [[#adding_values|Adding Values]].
+To **set** all values, removing prior values, just follow the switch with the name(s) as seen above. To **add** entities, see [Adding Values](#adding_values).
 
 To clear all values, use two consecutive double quotes ( "" ):    
-''-at ""'' \
+`-at ""`  
 
+### -bid
 
+#### Specifies the sibling task after which to create the new task
 
-====-bid====
-===Specifies the sibling task after which to create the new task===
+Used with the [-nt](#-nt) switch to create a New Task, the -bid switch causes the new task to be added after and at the same level as the specified task ID. To create a sub-task, use [-pid](#-pid).
 
-Used with the [[#-nt|-nt]] switch to create a New Task, the -bid switch causes the new task to be added after and at the same level as the specified task ID. To create a sub-task, use [[#-pid|-pid]].
+### -c
 
-
-====-c====
-===Modifies the 'Category(s)' for the currently selected task===
+#### Modifies the 'Category(s)' for the currently selected task
 
 The -c switch must be followed by a category name. Multiple categories are separated by spaces (prior to 7.0.1 the delimiter was comma). If a category includes a space, enclose the value(s) in quotes. Examples:
 
-''todolist.exe -c MyCategory''     \
+`todolist.exe -c MyCategory`  
+`todolist -c "My Category"`  
+`todolist -c First Second`  
+`todolist "C:\path\list.tdl" -tid 4 -c "Cat 1" "Cat 2"`  
 
-''todolist -c "My Category"''    \
-
-''todolist -c First Second''    \
-
-''todolist "C:\path\list.tdl" -tid 4 -c "Cat 1" "Cat 2"''    \
-
-
-To __set__ all values, removing prior values, just follow the switch with the name(s) as seen above. To __add__ entities, see [[#adding_values|Adding Values]].
+To **set** all values, removing prior values, just follow the switch with the name(s) as seen above. To **add** entities, see [Adding Values](#adding_values).
 
 To clear all values, use two consecutive double quotes ( "" ):    
-''-c ""'' \
+`-c ""`  
 
+Concerns...
+* Category names are case-INsensitive. If you specify the "docs" category, and the "Docs" category already exists, the field will be set to "docs" and the tasklist-wide list of available categories will then include the lower-case version. This could present issues with case-sensitive use of data outside of the application.
+* The switch value will be used even if it is not defined in Preferences > Tasks > Defaults > Task Attributes > Dynamic Droplists, and with the "Make this list read-only" checkbox set. The application user interface (UI) does restrict entry when that option is set, but the command-line switch is not limited by the option.
+* Setting a category adds it to the list of selectable values for the specific tasklist. Once added these cannot be removed (at this time) without editing the .tdl file.
 
- Concerns...
-  * Category names are case-INsensitive. If you specify the "docs" category, and the "Docs" category already exists, the field will be set to "docs" and the tasklist-wide list of available categories will then include the lower-case version. This could present issues with case-sensitive use of data outside of the application.
-  * The switch value will be used even if it is not defined in Preferences > Tasks > Defaults > Task Attributes > Dynamic Droplists, and with the "Make this list read-only" checkbox set. The application user interface (UI) does restrict entry when that option is set, but the command-line switch is not limited by the option.
-  * Setting a category adds it to the list of selectable values for the specific tasklist. Once added these cannot be removed (at this time) without editing the .tdl file.
+### -cd
 
+#### Modifies the 'Completion Date' (and optionally the time) for the currently selected task
 
-====-cd====
-===Modifies the 'Completion Date' (and optionally the time) for the currently selected task===
-
-See [[#dates_and_times|Dates and Times]] for specifics on formatting of date and time values. When not specified, the default completion time is 11:59PM.
+See [Dates and Times](#dates_and_times) for specifics on formatting of date and time values. When not specified, the default completion time is 11:59PM.
 
 Here are examples for using the -cd switch:
 
-''todolist -tid 6 -cd 8/18''     \
-
-''todolist -cd 2015-8-18''     \
-
-''todolist -cd "8/18/15 14:15"''     \
-
-''todolist -cd "7-31-15 4:20pm"''   \
-
-''todolist -i ".\myconfig.ini" "mylist.tdl" -tid 3 -cd ""''   \
-
-''todolist -tid 6 -cd 2015-07-30T08:19''    \
-
+`todolist -tid 6 -cd 8/18`  
+`todolist -cd 2015-8-18`  
+`todolist -cd "8/18/15 14:15"`  
+`todolist -cd "7-31-15 4:20pm"`  
+`todolist -i ".\myconfig.ini" "mylist.tdl" -tid 3 -cd ""`  
+`todolist -tid 6 -cd 2015-07-30T08:19`  
 
 A number of days can be added or subtracted to the date field by appending a + or - to the value:
 
-''-cd +7''     \
-
-''-cd -1''     \
-
+`-cd +7`  
+`-cd -1`  
 
 Relative dates can also be used:
 
-''-cd M+1''
+`-cd M+1`
 
-When the completed date is set, the Status is set to Complete and the Completed Date checkbox is set. 
+When the completed date is set, the Status is set to Complete and the Completed Date checkbox is set.
 
 To clear the completion date simply use the -cd switch without an associated value.
 
 When setting a completed date for a parent task when child tasks are not complete, ToDoList will open a Yes/No dialog to ask if you want child tasks to also be flagged as complete. This can be an issue with automation. There is currently no way to suppress the dialog.
 
-The specs for this -cd command are exactly the same as for the [[#-dd|-dd]] switch for setting the Due Date. Similarly -ct and -dt function in the same way.
+The specs for this -cd command are exactly the same as for the [-dd](#-dd) switch for setting the Due Date. Similarly -ct and -dt function in the same way.
 
+### -cm
 
-====-cm====
-===Adds to Comments for the currently selected task===
+#### Adds to Comments for the currently selected task
 
 The text following the -cm switch is added to the Comment field. This is very useful in automation which logs task activity. Line breaks are specified with **\n**, which is a common way to add a line feed or x0A value. So to add 3 lines to the current Comment field :    
-''-cm "Line 1\nLine 2\nLine 3"'' \
+`-cm "Line 1\nLine 2\nLine 3"`  
 
+* There is currently no mechanism to change the comment format between plain and rich text.
+* There is currently no mechanism to get the app to generate the Date and Time into a comment. The command-line processor must generate this value and insert it into the text being assigned to the comment.
+* There is currently no mechanism to clear comments. This -cm switch is used to Append text, not replace it.
 
-  * There is currently no mechanism to change the comment format between plain and rich text.
-  * There is currently no mechanism to get the app to generate the Date and Time into a comment. The command-line processor must generate this value and insert it into the text being assigned to the comment.
-  * There is currently no mechanism to clear comments. This -cm switch is used to Append text, not replace it.
-
-
-=== -cmd = Execute a menu command===
+#### -cmd = Execute a menu command
 
 When ToDoList is opened it can be set to go directly to any command offered in the menu system. Every menu option has an ID which is used with this command. To find the ID for a specific menu item, go to menu > Tools > Preferences > Keyboard Shortcuts. At the bottom of the form, check "Show menu item IDs". The ID number displays next to every menu option. So to open ToDoList and force it to go to Transform Tasklist (under Tools), use :    
-''-cmd 33024'' \
-
+`-cmd 33024`  
 
 At this time text and other selections cannot be forced to a dialog/window once it opens. So with the Transform example, the window will open but a user must enter specs and click OK to continue.
 
 Multiple commands can be executed by joining them with the '|' (pipe) character.
 
-====-copy====
-===Copies the value for 'attrib1' to 'attrib2' for the currently selected task===
+### -copy
+
+#### Copies the value for 'attrib1' to 'attrib2' for the currently selected task
 
 This allows attribute values to be copied between different attributes, subject to the following conditions:
 
-  * 'attrib1' and/or 'attrib2' can reference:
-    * Built-in attributes, using the corresponding command-line identifiers elsewhere on this page
-    * Custom attributes, using their unique identifier name
-  * Creation Date and Created By cannot be changed
-  * The two attributes must have equivalent types ie. Text, Numbers, People
-  * Some built-in attributes can only be copied to custom attributes and not to other built-in attributes: 	case Cost, Recurrence, Colour, Percent Completion, Comments, Dependencies, File Links.
+* 'attrib1' and/or 'attrib2' can reference:
+* Built-in attributes, using the corresponding command-line identifiers elsewhere on this page
+* Custom attributes, using their unique identifier name
+* Creation Date and Created By cannot be changed
+* The two attributes must have equivalent types ie. Text, Numbers, People
+* Some built-in attributes can only be copied to custom attributes and not to other built-in attributes: 	case Cost, Recurrence, Colour, Percent Completion, Comments, Dependencies, File Links.
 
 Examples:
- 
-|''-copy md sd''|Copies a task's creation date to its start date|
-|''-copy cd cust_mydate''|Copies a task's completion date to a custom date attribute|
-|''-copy at cust_mylist''|Copies a task's 'Allocated to' to a multi-list custom text attribute|
-|''-copy cs cust_mynumber''|Copies a task's 'Cost' value to a custom number (whole or fractional) attribute|
-|''-copy cust_mytext1 cust_mytext2''|Copies a task's value between two custom text attributes|
- 
-====-cs====
-===Modifies the 'Cost' for the currently selected task===
+
+|`-copy md sd`|Copies a task's creation date to its start date|
+|  --- | --- |
+|`-copy cd cust_mydate`|Copies a task's completion date to a custom date attribute|
+|`-copy at cust_mylist`|Copies a task's 'Allocated to' to a multi-list custom text attribute|
+|`-copy cs cust_mynumber`|Copies a task's 'Cost' value to a custom number (whole or fractional) attribute|
+|`-copy cust_mytext1 cust_mytext2`|Copies a task's value between two custom text attributes|
+
+### -cs
+
+#### Modifies the 'Cost' for the currently selected task
 
 The task gets set with any valid integer or floating-point number (doesn't need to be dollars and cents or have two decimal places). Examples:
 
-''-cs 1050''     \
-
-''-cs 899.98''     \
-
-''-cs 123.4567''     \
-
-''-cs ""''    \
-
-''-cs 0''     \
-
+`-cs 1050`  
+`-cs 899.98`  
+`-cs 123.4567`  
+`-cs ""`  
+`-cs 0`  
 
 A value can be added or subtracted to the cost field by appending a + or - to the value:
 
-''-cs +250.25''     \
+`-cs +250.25`  
+`-cs -1`  
 
-''-cs -1''     \
+### -ct
 
+#### Modifies the 'Completion Time' for the currently selected task
 
-
-====-ct====
-===Modifies the 'Completion Time' for the currently selected task===
-
-See the [[#-cd|-cd]] switch for full information about the Completion Date and Time. This switch allows for setting the time value only.
+See the [-cd](#-cd) switch for full information about the Completion Date and Time. This switch allows for setting the time value only.
 
 This switch does not currently support a +/- prefix to add/subtract to the time. Support for this is coming in 7.3.
 
+### -dp
 
-====-dp====
-===Sets the 'Dependency(s)' for the currently selected task===
+#### Sets the 'Dependency(s)' for the currently selected task
 
 The task ID which follows the -dp switch must be complete before the current task can be flagged as completed. Stated another way, the specified task is a requirement/prerequisite for the current task. More than one such tasks can be specified by enclosing the task IDs in a single space-delimited, quoted value:    
-''todolist -tid 10 -dp "2 6 7"'' \
+`todolist -tid 10 -dp "2 6 7"`  
 
+### -dd
 
+#### Sets the 'Due Date' (and optionally the time) for the currently selected task
 
-====-dd====
-===Sets the 'Due Date' (and optionally the time) for the currently selected task===
+The -dd switch sets the Due Date and Time. [-dt](#-dt) sets time-only. All of the details are exactly the same as for the [-cd](#-cd) switch that sets the completed date/time, except that the Status is not changed and the Completed flag is not set.
 
-The -dd switch sets the Due Date and Time. [[#-dt|-dt]] sets time-only. All of the details are exactly the same as for the [[#-cd|-cd]] switch that sets the completed date/time, except that the Status is not changed and the Completed flag is not set.
+See [Dates and Times](#dates_and_times) for specifics on formatting of date and time values. When not specified, the default due time is 11:59PM.
 
-See [[#dates_and_times|Dates and Times]] for specifics on formatting of date and time values. When not specified, the default due time is 11:59PM.
+### -dt
 
+#### Modifies the 'Due Time' for the currently selected task
 
-====-dt====
-===Modifies the 'Due Time' for the currently selected task===
-
-See the [[#-dd|-dd]] switch about the Due Date and Time. This switch allows for setting the time value only.
+See the [-dd](#-dd) switch about the Due Date and Time. This switch allows for setting the time value only.
 
 This switch does not currently support a +/- prefix to add/subtract to the time. Support for this is coming in 7.3.
 
-====-f====
-===Allows additional tasklists to be opened===
+### -f
+
+#### Allows additional tasklists to be opened
 
 If todolist.exe is run without the -i option, the default .ini file is used, and the list of most recently used tasklists from the .ini are used to open tasklists.
 
@@ -307,38 +277,32 @@ If only one tasklist is required, the  <filepath>  spec parameter can be used. T
 With the -f switch, two or more .tdl tasklists can be specified. While a single  <filepath>  doesn't require the -f switch, all other lists must be preceded by the -f switch. When opening more than one tasklist file, it's advisable to be consistent and use the -f switch for all files.
 
 For example:    
-''todolist "c:\path\list1.tdl" -f "c:\path\list2.tdl"''     \
-
-''todolist -f "c:\path\list1.tdl" -f "c:\path\list2.tdl" -f "c:\path\list3.tdl"''     \
-
-''todolist -i "c:\special.ini" -f "c:\path\list1.tdl" -f "c:\path\list2.tdl"'' \
-
+`todolist "c:\path\list1.tdl" -f "c:\path\list2.tdl"`  
+`todolist -f "c:\path\list1.tdl" -f "c:\path\list2.tdl" -f "c:\path\list3.tdl"`  
+`todolist -i "c:\special.ini" -f "c:\path\list1.tdl" -f "c:\path\list2.tdl"`  
 
 The INI governs the behaviour of all tasklists that are opened in this manner. Be careful about using more than one INI against a given tasklist, as the data could be confusing and might be modified in a manner that is inconsistent for someone using a different INI.
 
+### -fr
 
-====-fr====
-===Sets the 'File Link' for the currently selected task===
+#### Sets the 'File Link' for the currently selected task
 
 Each task can have one or more file links associated, for documents, web pages, etc. The -fr switch is followed by a filename to add the specified file to the File Link list. The path is converted from an absolute path to a path relative to the Resources folder of the ToDoList.exe install folder.  Verify. (Through v7.0.0, only one file link could be added per command-line. This was fixed in 7.0.1.)
 
 To set all file links, removing prior links, just follow the -fr flag with the file names:    
-''-fr "c:\path\file1.ext" file2.ext ..\file3.ext'' \
-
+`-fr "c:\path\file1.ext" file2.ext ..\file3.ext`  
 
 To add file links to the existing list, prefix only the first link with a plus sign "+":    
-''-fr +additional_file.ext "d:\temp\some other additional file.ext"'' \
-
+`-fr +additional_file.ext "d:\temp\some other additional file.ext"`  
 
 To clear all file links, use two consecutive double quotes ( "" ):    
-''-fr ""'' \
+`-fr ""`  
 
+Do not add a plus to all files, only the first one. The first file triggers the addition of file names - adding a plus to subsequent file names results in "undefined" behaviour.
 
- Do not add a plus to all files, only the first one. The first file triggers the addition of file names - adding a plus to subsequent file names results in "undefined" behaviour.
+### -g
 
-
-====-g====
-===Enable Logging===
+#### Enable Logging
 
 Turns on the application's logging system which is primarily used for checking the performance of loading and saving tasklists.
 
@@ -346,27 +310,33 @@ Sometimes it is also used to debug specific reported issues that are proving dif
 
 The log file can be found in the application folder and has the name 'ToDoList.log".
 
-====-h (also -help and -?)====
-===Message box with this information===
+### -h (also -help and -?)
+
+#### Message box with this information
 
 With any of the three switches, -h, -help, or -?, a window opens to display a summary of the available switches. This should not be used by "headless" automation.
 
+### -i
 
-====-i====
-===Alternative INI File===
+#### Alternative INI File
 
-Multiple instances of ToDoList can be executed simultaneously, with each using a different .ini [[configuration|Configuration]] file. If not specified in the command-line, the default configuration file is ToDoList.ini, in the root folder along with the .exe and .dll files.    
-''C:\SpecialApps\ToDoList\ToDoList.exe -i "C:\Users\me\Documents\Tasks\ToDoListLive.ini"'' \
-
+Multiple instances of ToDoList can be executed simultaneously, with each using a different .ini [Configuration](configuration) file. If not specified in the command-line, the default configuration file is ToDoList.ini, in the root folder along with the .exe and .dll files.    
+`C:\SpecialApps\ToDoList\ToDoList.exe -i "C:\Users\me\Documents\Tasks\ToDoListLive.ini"`  
 
 The ini full path follows the -i option. The file name does not need to be the default ToDoList.ini.
 
-====-l====
-===Opens/Selects the specified tasklist and selects the specified task===
+### -l
+
+#### Opens/Selects the specified tasklist and selects the specified task
 
 This option also brings application window to the foreground.
 
-There are two types of task link both of which **must** be prefixed by the TDL protocol `tdl://`
+There are two types of task link both of which **must** be prefixed by the TDL protocol 
+
+```
+tdl://
+```
+
 
 1. Specify only the ID of the task to be selected in the currently active tasklist.
 
