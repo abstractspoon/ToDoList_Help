@@ -31,10 +31,10 @@ Does not support:
 
 1. Specifies the horizontal scale of the right-hand pane.
 2. Specifies the snapping mode when dragging in the right-hand pane. 
-  * **Day**
-  * **Half-day**
-  * **Week**
-  * **No snapping**
+    * **Day**
+    * **Half-day**
+    * **Week**
+    * **No snapping**
 1. Scrolls 'Today' into view.
 2. Opens the [Create Task Dependency Dialog](gantt-view-new-depends-dialog) for creating a new dependency between two tasks.
 3. Opens the [Edit Task Dependency Dialog](gantt-view-edit-depends-dialog).
