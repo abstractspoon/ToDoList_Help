@@ -203,4 +203,7 @@ navigation:
     
     - name: Dictionaries
       link: /ToDoList_Help/pages/dictionaries.html
-    
+  
+  - name: Sitemap
+    link: /ToDoList_Help/pages/sitemap.html
+  
