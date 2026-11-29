@@ -34,17 +34,23 @@ All custom fields display in the grid and in edit fields. This cannot be changed
 
 ### Grid
 
-* **Attribute Label Column**\\ // TODO
+* **Attribute Label Column**\ 
+ // TODO
 
-* **Data Type Column**\\ // TODO
+* **Data Type Column**\ 
+ // TODO
 
-* **Column Title Column**\\ // TODO
+* **Column Title Column**\ 
+ // TODO
 
-* **Alignment Column**\\ // TODO
+* **Alignment Column**\ 
+ // TODO
 
-* **Features Column**\\ // TODO
+* **Features Column**\ 
+ // TODO
 
-* **List Type Column**\\ // TODO
+* **List Type Column**\ 
+ // TODO
 
 ### Attribute Details
 
@@ -54,12 +60,18 @@ After entering the label for a new attribute, a Unique ID name is suggested. Thi
 **Data Type**  
 Currently supported types are:
 
-* **Text**\\ Any entered text is allowed but remember that the entry/display width for a field is only about 14 characters.
-* **Number (whole)**\\ This is an integer, for fields like a number of people, number of books, or other solid objects.
-* **Number (fractional)**\\ Floating point currency, hours and minutes (2.5 hours = 2 hours 30 minutes), etc.
-* **Date**\\ Causes a calendar to display for date entry. Dates also have a checkbox, when left unchecked the date does not appear in the grid. (See Features [below](#below) for Time.)
-* **Checkbox**\\ Simple yes/no value for data like "Emailed", "In Production", "Verified", etc.
-* **Icon**\\ Works just like standard ToDoList [icons](select-task-icon-dialog).
+* **Text**\ 
+ Any entered text is allowed but remember that the entry/display width for a field is only about 14 characters.
+* **Number (whole)**\ 
+ This is an integer, for fields like a number of people, number of books, or other solid objects.
+* **Number (fractional)**\ 
+ Floating point currency, hours and minutes (2.5 hours = 2 hours 30 minutes), etc.
+* **Date**\ 
+ Causes a calendar to display for date entry. Dates also have a checkbox, when left unchecked the date does not appear in the grid. (See Features [below](#below) for Time.)
+* **Checkbox**\ 
+ Simple yes/no value for data like "Emailed", "In Production", "Verified", etc.
+* **Icon**\ 
+ Works just like standard ToDoList [icons](select-task-icon-dialog).
 
 **Column Title**  
 The Attribute Label provides the default text for the grid column header and for the edit field label. The Column Title field is an override just for the grid. Column widths in the grid might need to be optimized and one way to do this is by changing the size of the title/header.

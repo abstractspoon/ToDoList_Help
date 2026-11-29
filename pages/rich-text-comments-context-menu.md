@@ -58,7 +58,8 @@ Copies the selected text's font and colour attributes for pasting in other place
 Pastes previously copied text, after stripping any font and colour attributes.
 
 **Paste Tasks as Links**  
-Pastes previously copied tasks as `'tdl:\\`' links at the cursor's position.
+Pastes previously copied tasks as `'tdl:\ 
+`' links at the cursor's position.
 
 **Paste Formatting**  
 Pastes previously copied font and colour attributes onto the currently selected, overwriting any existing attributes.

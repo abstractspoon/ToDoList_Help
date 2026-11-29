@@ -19,7 +19,8 @@ Configures ToDoList's behaviour at the application level.
 **Display Language:**  
 Select the language you want for displaying ToDoList's user interface. You will be prompted to restart ToDoList after you close the [Preferences Dialog](preferences-dialog).  
 
-* **Enable support for Right-to-Left (RTL) user input**\\ If you have select an RTL language (currently only 'Hebrew') in the option above this option will be automatically selected you give you the best experience when entering RTL text. If this is not wanted you can deselect the option manually.
+* **Enable support for Right-to-Left (RTL) user input**\ 
+ If you have select an RTL language (currently only 'Hebrew') in the option above this option will be automatically selected you give you the best experience when entering RTL text. If this is not wanted you can deselect the option manually.
 
 **Keep ToDoList on top when visible**  
 Keeps ToDoList above other windows when it is not minimized. However, to avoid possible confusion ToDoList is made non-topmost whilst it is maximized, else it would prevent you accessing any windows beneath it.
@@ -92,4 +93,5 @@ When checked, a time period from 1 to 60 minutes can be selected, after which To
 [Translating ToDoList](internationalization)  
 [Running Multiple Instances of ToDoList](multiple-instances)  
 [Edit Menu](edit-menu) > Undo  
-[Help Menu](help-menu) > Check for Updates\\ [Updating ToDoList](upgrading)
+[Help Menu](help-menu) > Check for Updates\ 
+ [Updating ToDoList](upgrading)

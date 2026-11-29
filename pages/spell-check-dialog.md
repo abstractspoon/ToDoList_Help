@@ -23,7 +23,8 @@ Specifies a dictionary against which to check spelling correctness.
 Before you can use the spell checker for the first time you will need to download a suitable dictionary.
 </WRAP>
 
-* **Download More Dictionaries**\\ Navigates to https://github.com/abstractspoon/ToDoList_Downloads/tree/master/Dictionaries where more 40 dictionaries can be downloaded.
+* **Download More Dictionaries**\ 
+ Navigates to https://github.com/abstractspoon/ToDoList_Downloads/tree/master/Dictionaries where more 40 dictionaries can be downloaded.
 
 **Checking Text**  
 Specifies the body of text being checked.

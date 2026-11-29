@@ -56,18 +56,30 @@ Or create a file (launcher) ToDoList.desktop directly on your Desktop with your 
 
 Content of ToDoList.desktop:
 
-` \\ [Desktop Entry] `
-` \\ Name=ToDoList `
-` \\ GenericName=ToDoList `
-` \\ Comment=task manager `
-` \\ Exec=wine todolist/ToDoList.exe `
-` \\ Icon=application-x-wine-extension-tdl `
-` \\ Terminal=false `
-` \\ Type=Application `
-` \\ Categories=Office;Application; `
-` \\ Encoding=UTF-8 `
-` \\ Name[en_US]=ToDoList `
-` \\ Comment[en_US]=task management tool `
+` \ 
+ [Desktop Entry] `
+` \ 
+ Name=ToDoList `
+` \ 
+ GenericName=ToDoList `
+` \ 
+ Comment=task manager `
+` \ 
+ Exec=wine todolist/ToDoList.exe `
+` \ 
+ Icon=application-x-wine-extension-tdl `
+` \ 
+ Terminal=false `
+` \ 
+ Type=Application `
+` \ 
+ Categories=Office;Application; `
+` \ 
+ Encoding=UTF-8 `
+` \ 
+ Name[en_US]=ToDoList `
+` \ 
+ Comment[en_US]=task management tool `
 
 ### using the terminal/ CLI
 

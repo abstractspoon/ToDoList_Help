@@ -12,16 +12,22 @@ Prompts for confirmation on how a file/image insertion should be handled in [Ric
 
 ### Related Fields
 
-**Link to the file using 'file://...'**\\ Inserts a hyperlink to the file's location.
+**Link to the file using 'file://...'**\ 
+ Inserts a hyperlink to the file's location.
 
-**Embed a copy of the file which can be viewed by double-clicking the icon**\\ Inserts a direct copy of the file. Changes to the original file do not affect the embedded copy.
+**Embed a copy of the file which can be viewed by double-clicking the icon**\ 
+ Inserts a direct copy of the file. Changes to the original file do not affect the embedded copy.
 
-**Embed a link to the file which allows the original file to be edited and automatically updated**\\ Inserts a dynamic link to the file. Changes changes to the original file are viewable via the link.
+**Embed a link to the file which allows the original file to be edited and automatically updated**\ 
+ Inserts a dynamic link to the file. Changes changes to the original file are viewable via the link.
 
-**Display the image file directly (currently supports bmp, ico, gif, jpg, png)**\\ Inserts image files as directly viewable, resizable images.  
-* **Limit colour depth of images to reduce tasklist file size**\\ Reduces images to an 8-bit colour depth to limit their impact on the tasklist file size.
+**Display the image file directly (currently supports bmp, ico, gif, jpg, png)**\ 
+ Inserts image files as directly viewable, resizable images.  
+* **Limit colour depth of images to reduce tasklist file size**\ 
+ Reduces images to an 8-bit colour depth to limit their impact on the tasklist file size.
 
-**Make this my automatic choice**\\ Updates the preferences with your choice, so you wan't be prompted again.
+**Make this my automatic choice**\ 
+ Updates the preferences with your choice, so you wan't be prompted again.
 
 -----
 

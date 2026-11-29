@@ -14,20 +14,29 @@ Modifies an existing log entry.
 
 ### Related Fields
 
-**Task**\\ Specifies the title of the task associated with the log entry. Readonly.
+**Task**\ 
+ Specifies the title of the task associated with the log entry. Readonly.
 
-**Task ID**\\ Specifies the ID of the task associated with the log entry. Readonly.
+**Task ID**\ 
+ Specifies the ID of the task associated with the log entry. Readonly.
 
-**Time Spent**\\ Specifies the time spent value of the log entry.\\  
-* **Also modify task 'Time Spent' by 'n' hours**\\ Updates the [task Time Spent](task Time Spent) with the difference between the original and modified time spent values.
+**Time Spent**\ 
+ Specifies the time spent value of the log entry.\ 
+  
+* **Also modify task 'Time Spent' by 'n' hours**\ 
+ Updates the [task Time Spent](task Time Spent) with the difference between the original and modified time spent values.
 
-**Start**\\ Specifies the date and time of the beginning of the log entry.
+**Start**\ 
+ Specifies the date and time of the beginning of the log entry.
 
-**End**\\ Specifies the end time of the log entry. Log entries cannot cross day boundaries.
+**End**\ 
+ Specifies the end time of the log entry. Log entries cannot cross day boundaries.
 
-**Comment**\\ Specifies the optional comment explaining the log entry.
+**Comment**\ 
+ Specifies the optional comment explaining the log entry.
 
-**Fill Colour**\\ Specifies a background colour for the log entry in the [Logged Time View](logged-time-view).
+**Fill Colour**\ 
+ Specifies a background colour for the log entry in the [Logged Time View](logged-time-view).
 
 -----
 

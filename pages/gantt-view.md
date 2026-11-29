@@ -57,19 +57,22 @@ Does not support:
 
 ### Date Operations
 
-**Dragging the ends of a task**\\ Dragging the ends will adjust the task's start or due date, effectively changing its duration.
+**Dragging the ends of a task**\ 
+ Dragging the ends will adjust the task's start or due date, effectively changing its duration.
 
 <WRAP indent>
 **Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
 </WRAP>
 
-**Dragging the centre of a task**\\ Dragging a task anywhere other than its ends will move the entire task without changing its duration.
+**Dragging the centre of a task**\ 
+ Dragging a task anywhere other than its ends will move the entire task without changing its duration.
 
 <WRAP indent>
 **Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
 </WRAP>
 
-**Right-clicking on a task**\\ Right-clicking a task will display the application-provided [Task Context Menu](task-context-menu) with more editing opportunities.
+**Right-clicking on a task**\ 
+ Right-clicking a task will display the application-provided [Task Context Menu](task-context-menu) with more editing opportunities.
 
 -----
 

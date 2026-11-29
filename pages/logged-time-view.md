@@ -43,12 +43,15 @@ This view does not support undo; all edits are immediately written to the log fi
 
 ### Operations
 
-**Dragging the ends of a log entry**\\ Dragging the ends will adjust the entry's start or end time, and change its duration.  
+**Dragging the ends of a log entry**\ 
+ Dragging the ends will adjust the entry's start or end time, and change its duration.  
 
-**Dragging the middle of a log entry**\\ Dragging an entry anywhere other than its ends will move the entire entry without changing its duration.  
+**Dragging the middle of a log entry**\ 
+ Dragging an entry anywhere other than its ends will move the entire entry without changing its duration.  
 <WRAP indent>**Note**: An entry can also be dragged horizontally to another day (column).</WRAP>
 
-**Double-clicking a log entry**\\ Double-clicking an entry will open the [Edit Log Entry Dialog](logged-time-view-edit-entry-dialog).
+**Double-clicking a log entry**\ 
+ Double-clicking an entry will open the [Edit Log Entry Dialog](logged-time-view-edit-entry-dialog).
 
 **Right-clicking a log entry**  
 Not currently supported.
