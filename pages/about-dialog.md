@@ -39,8 +39,7 @@ Opens this page.
 ![forums](/ToDoList_Help/images/icons/forums.png)  
 Opens the [forums front page](https://abstractspoon.com/phpBB/index.php).
 
-**Close**\ 
- Closes the dialog.
+**Close**\\ Closes the dialog.
 
 -----
 

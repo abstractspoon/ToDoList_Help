@@ -26,23 +26,12 @@ Does not support:
 
 ![word-cloud-view-bar-parts](/ToDoList_Help/images/screenshots/word-cloud-view-bar-parts.png)  
 
-1. **Attribute to 'Track'**\ 
- Specifies the task attribute from which to build the cloud.\ 
-  
-2. **Colour Scheme**\ 
- Lists a range of pre-defined colour schemes whith which to colour the view.\ 
-  
-3. **Style**\ 
- Displays the cloud in the classic 'Spiral' style, or an alternative 'Typewriter' style.\ 
-  
-4. **Ignore Selected Word**\ 
- Adds the currently selected word to a user-defined list of words to be excluded from the cloud.\ 
-  
-5. **Edit Ignore List**\ 
- Opens the [Edit Ignore List Dialog](word-cloud-view-edit-ignore-dialog) for editing the list of previously excluded words.\ 
-  
-6. **Online Help**\ 
- Opens this page.
+1. **Attribute to 'Track'**\\ Specifies the task attribute from which to build the cloud.\\  
+2. **Colour Scheme**\\ Lists a range of pre-defined colour schemes whith which to colour the view.\\  
+3. **Style**\\ Displays the cloud in the classic 'Spiral' style, or an alternative 'Typewriter' style.\\  
+4. **Ignore Selected Word**\\ Adds the currently selected word to a user-defined list of words to be excluded from the cloud.\\  
+5. **Edit Ignore List**\\ Opens the [Edit Ignore List Dialog](word-cloud-view-edit-ignore-dialog) for editing the list of previously excluded words.\\  
+6. **Online Help**\\ Opens this page.
 
 -----
 

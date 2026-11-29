@@ -113,20 +113,15 @@ The text following the -ab switch simply sets the Allocated By field to the valu
 
 The text following the -at switch sets the Allocated To field to the value(s) following the switch. This is the person (company, department, entity) to whom the task is being assigned. Multiple Allocated To values can be specified, where more than one entity is responsible for completion of the task. Examples:
 
-''todolist.exe -at Sales''     \ 
-
-''todolist -at "Dave Jones"''    \ 
-
-''todolist -at Connie Dave''    \ 
-
-''todolist "C:\path\list.tdl" -tid 4 -at "Dave Jones" "Connie Smith"''    \ 
-
+''todolist.exe -at Sales''     \\
+''todolist -at "Dave Jones"''    \\
+''todolist -at Connie Dave''    \\
+''todolist "C:\path\list.tdl" -tid 4 -at "Dave Jones" "Connie Smith"''    \\
 
 To __set__ all values, removing prior values, just follow the switch with the name(s) as seen above. To __add__ entities, see [[#adding_values|Adding Values]].
 
 To clear all values, use two consecutive double quotes ( "" ):    
-''-at ""'' \ 
-
+''-at ""'' \\
 
 
 ====-bid====
@@ -140,20 +135,15 @@ Used with the [[#-nt|-nt]] switch to create a New Task, the -bid switch causes t
 
 The -c switch must be followed by a category name. Multiple categories are separated by spaces (prior to 7.0.1 the delimiter was comma). If a category includes a space, enclose the value(s) in quotes. Examples:
 
-''todolist.exe -c MyCategory''     \ 
-
-''todolist -c "My Category"''    \ 
-
-''todolist -c First Second''    \ 
-
-''todolist "C:\path\list.tdl" -tid 4 -c "Cat 1" "Cat 2"''    \ 
-
+''todolist.exe -c MyCategory''     \\
+''todolist -c "My Category"''    \\
+''todolist -c First Second''    \\
+''todolist "C:\path\list.tdl" -tid 4 -c "Cat 1" "Cat 2"''    \\
 
 To __set__ all values, removing prior values, just follow the switch with the name(s) as seen above. To __add__ entities, see [[#adding_values|Adding Values]].
 
 To clear all values, use two consecutive double quotes ( "" ):    
-''-c ""'' \ 
-
+''-c ""'' \\
 
  Concerns...
   * Category names are case-INsensitive. If you specify the "docs" category, and the "Docs" category already exists, the field will be set to "docs" and the tasklist-wide list of available categories will then include the lower-case version. This could present issues with case-sensitive use of data outside of the application.
@@ -168,25 +158,17 @@ See [[#dates_and_times|Dates and Times]] for specifics on formatting of date and
 
 Here are examples for using the -cd switch:
 
-''todolist -tid 6 -cd 8/18''     \ 
-
-''todolist -cd 2015-8-18''     \ 
-
-''todolist -cd "8/18/15 14:15"''     \ 
-
-''todolist -cd "7-31-15 4:20pm"''   \ 
-
-''todolist -i ".\myconfig.ini" "mylist.tdl" -tid 3 -cd ""''   \ 
-
-''todolist -tid 6 -cd 2015-07-30T08:19''    \ 
-
+''todolist -tid 6 -cd 8/18''     \\
+''todolist -cd 2015-8-18''     \\
+''todolist -cd "8/18/15 14:15"''     \\
+''todolist -cd "7-31-15 4:20pm"''   \\
+''todolist -i ".\myconfig.ini" "mylist.tdl" -tid 3 -cd ""''   \\
+''todolist -tid 6 -cd 2015-07-30T08:19''    \\
 
 A number of days can be added or subtracted to the date field by appending a + or - to the value:
 
-''-cd +7''     \ 
-
-''-cd -1''     \ 
-
+''-cd +7''     \\
+''-cd -1''     \\
 
 Relative dates can also be used:
 
@@ -205,8 +187,7 @@ The specs for this -cd command are exactly the same as for the [[#-dd|-dd]] swit
 ===Adds to Comments for the currently selected task===
 
 The text following the -cm switch is added to the Comment field. This is very useful in automation which logs task activity. Line breaks are specified with **\n**, which is a common way to add a line feed or x0A value. So to add 3 lines to the current Comment field :    
-''-cm "Line 1\nLine 2\nLine 3"'' \ 
-
+''-cm "Line 1\nLine 2\nLine 3"'' \\
 
   * There is currently no mechanism to change the comment format between plain and rich text.
   * There is currently no mechanism to get the app to generate the Date and Time into a comment. The command-line processor must generate this value and insert it into the text being assigned to the comment.
@@ -216,8 +197,7 @@ The text following the -cm switch is added to the Comment field. This is very us
 === -cmd = Execute a menu command===
 
 When ToDoList is opened it can be set to go directly to any command offered in the menu system. Every menu option has an ID which is used with this command. To find the ID for a specific menu item, go to menu > Tools > Preferences > Keyboard Shortcuts. At the bottom of the form, check "Show menu item IDs". The ID number displays next to every menu option. So to open ToDoList and force it to go to Transform Tasklist (under Tools), use :    
-''-cmd 33024'' \ 
-
+''-cmd 33024'' \\
 
 At this time text and other selections cannot be forced to a dialog/window once it opens. So with the Transform example, the window will open but a user must enter specs and click OK to continue.
 
@@ -248,23 +228,16 @@ Examples:
 
 The task gets set with any valid integer or floating-point number (doesn't need to be dollars and cents or have two decimal places). Examples:
 
-''-cs 1050''     \ 
-
-''-cs 899.98''     \ 
-
-''-cs 123.4567''     \ 
-
-''-cs ""''    \ 
-
-''-cs 0''     \ 
-
+''-cs 1050''     \\
+''-cs 899.98''     \\
+''-cs 123.4567''     \\
+''-cs ""''    \\
+''-cs 0''     \\
 
 A value can be added or subtracted to the cost field by appending a + or - to the value:
 
-''-cs +250.25''     \ 
-
-''-cs -1''     \ 
-
+''-cs +250.25''     \\
+''-cs -1''     \\
 
 
 ====-ct====
@@ -279,8 +252,7 @@ This switch does not currently support a +/- prefix to add/subtract to the time.
 ===Sets the 'Dependency(s)' for the currently selected task===
 
 The task ID which follows the -dp switch must be complete before the current task can be flagged as completed. Stated another way, the specified task is a requirement/prerequisite for the current task. More than one such tasks can be specified by enclosing the task IDs in a single space-delimited, quoted value:    
-''todolist -tid 10 -dp "2 6 7"'' \ 
-
+''todolist -tid 10 -dp "2 6 7"'' \\
 
 
 ====-dd====
@@ -310,12 +282,9 @@ If only one tasklist is required, the  <filepath>  spec parameter can be used. T
 With the -f switch, two or more .tdl tasklists can be specified. While a single  <filepath>  doesn't require the -f switch, all other lists must be preceded by the -f switch. When opening more than one tasklist file, it's advisable to be consistent and use the -f switch for all files.
 
 For example:    
-''todolist "c:\path\list1.tdl" -f "c:\path\list2.tdl"''     \ 
-
-''todolist -f "c:\path\list1.tdl" -f "c:\path\list2.tdl" -f "c:\path\list3.tdl"''     \ 
-
-''todolist -i "c:\special.ini" -f "c:\path\list1.tdl" -f "c:\path\list2.tdl"'' \ 
-
+''todolist "c:\path\list1.tdl" -f "c:\path\list2.tdl"''     \\
+''todolist -f "c:\path\list1.tdl" -f "c:\path\list2.tdl" -f "c:\path\list3.tdl"''     \\
+''todolist -i "c:\special.ini" -f "c:\path\list1.tdl" -f "c:\path\list2.tdl"'' \\
 
 The INI governs the behaviour of all tasklists that are opened in this manner. Be careful about using more than one INI against a given tasklist, as the data could be confusing and might be modified in a manner that is inconsistent for someone using a different INI.
 
@@ -326,16 +295,13 @@ The INI governs the behaviour of all tasklists that are opened in this manner. B
 Each task can have one or more file links associated, for documents, web pages, etc. The -fr switch is followed by a filename to add the specified file to the File Link list. The path is converted from an absolute path to a path relative to the Resources folder of the ToDoList.exe install folder.  Verify. (Through v7.0.0, only one file link could be added per command-line. This was fixed in 7.0.1.)
 
 To set all file links, removing prior links, just follow the -fr flag with the file names:    
-''-fr "c:\path\file1.ext" file2.ext ..\file3.ext'' \ 
-
+''-fr "c:\path\file1.ext" file2.ext ..\file3.ext'' \\
 
 To add file links to the existing list, prefix only the first link with a plus sign "+":    
-''-fr +additional_file.ext "d:\temp\some other additional file.ext"'' \ 
-
+''-fr +additional_file.ext "d:\temp\some other additional file.ext"'' \\
 
 To clear all file links, use two consecutive double quotes ( "" ):    
-''-fr ""'' \ 
-
+''-fr ""'' \\
 
  Do not add a plus to all files, only the first one. The first file triggers the addition of file names - adding a plus to subsequent file names results in "undefined" behaviour.
 
@@ -359,8 +325,7 @@ With any of the three switches, -h, -help, or -?, a window opens to display a su
 ===Alternative INI File===
 
 Multiple instances of ToDoList can be executed simultaneously, with each using a different .ini [[configuration|Configuration]] file. If not specified in the command-line, the default configuration file is ToDoList.ini, in the root folder along with the .exe and .dll files.    
-''C:\SpecialApps\ToDoList\ToDoList.exe -i "C:\Users\me\Documents\Tasks\ToDoListLive.ini"'' \ 
-
+''C:\SpecialApps\ToDoList\ToDoList.exe -i "C:\Users\me\Documents\Tasks\ToDoListLive.ini"'' \\
 
 The ini full path follows the -i option. The file name does not need to be the default ToDoList.ini.
 

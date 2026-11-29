@@ -79,11 +79,9 @@ These are simple popup notifications which list all the currently due and overdu
 **Display notifications in HTML**  
 Displays the notification in a browser window as an alternative to a text view. This allows more extensive text formatting options.
 
-* **Show comments a simple text**\ 
- Check to avoid styling on the comments which might not translate well in HTML.
+* **Show comments a simple text**\\ Check to avoid styling on the comments which might not translate well in HTML.
 
-* **Using the following stylesheet**\ 
- By default the HTML is produced by ToDoList's internal HTML engine, but you can optionally specify a stylesheet to be used to transform the XML. This is the equivalent of a Transform operation filtered by Due tasks.
+* **Using the following stylesheet**\\ By default the HTML is produced by ToDoList's internal HTML engine, but you can optionally specify a stylesheet to be used to transform the XML. This is the equivalent of a Transform operation filtered by Due tasks.
 
 **Show task titles only**  
 This option cuts out all task attributes except the task title for a much leaner view.
@@ -143,22 +141,16 @@ A save is performed before a [User-Defined Tool](user-defined-tools) is executed
 **Automatically export after saving**  
 Select this option if you want to auto-generate a web page or other type of report whenever you save changes to your tasklist.
 
-* **HTML format**\ 
- An HTML rendering of the tasklist is saved to the tasklist folder as <tasklist name>.html. (See **Export to folder** below.)\ 
-  
-  * **Use the following stylesheet**\ 
- This allows an XSLT translation to be applied to the data to customize the report format.
+* **HTML format**\\ An HTML rendering of the tasklist is saved to the tasklist folder as <tasklist name>.html. (See **Export to folder** below.)\\  
+  * **Use the following stylesheet**\\ This allows an XSLT translation to be applied to the data to customize the report format.
 
-* **Other format**\ 
- This lists the same formats as the [Export Tasks Dialog](export-tasks-dialog).<WRAP>
+* **Other format**\\ This lists the same formats as the [Export Tasks Dialog](export-tasks-dialog).<WRAP>
 ![export-format-common](page>includes/export-format-common)
 </WRAP>
 
-* **Export filtered tasks only**\ 
- This checkbox limits the output to the tasks visible with the filter which is active at 'save time'.
+* **Export filtered tasks only**\\ This checkbox limits the output to the tasks visible with the filter which is active at 'save time'.
 
-* **Export to folder**\ 
- Rather than sending the report to the same folder as the tasklist, a different folder can be specified here.
+* **Export to folder**\\ Rather than sending the report to the same folder as the tasklist, a different folder can be specified here.
 
 -----
 

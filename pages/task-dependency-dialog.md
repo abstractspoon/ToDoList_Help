@@ -17,11 +17,9 @@ Creates dependencies between the selected task and one or more others.
 
 **Grid**  
 
-* **Dependency Column**\ 
- Lists the tasks upon which the selected task is dependent. The droplist allows tasks to be searched by 'Title' or 'ID'.
+* **Dependency Column**\\ Lists the tasks upon which the selected task is dependent. The droplist allows tasks to be searched by 'Title' or 'ID'.
 
-* **Lead In (Days) Column**\ 
- Specifies an offset between the 'Due Date' of the dependency and the 'Start Date' of the selected task.
+* **Lead In (Days) Column**\\ Specifies an offset between the 'Due Date' of the dependency and the 'Start Date' of the selected task.
 
 -----
 

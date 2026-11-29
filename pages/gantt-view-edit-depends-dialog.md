@@ -14,18 +14,14 @@ Provides explanatory prompts for editing an existing task dependency.
 
 ### Steps
 
-1. **Pick a dependency arrow to edit**\ 
- Click on the actual dependency connector in the right hand pane of the view. The dialog will automatically progress after taking this action.\ 
-  
-2. **Pick the 'bar' of the new task on which the just picked task will be dependent**\ 
- Click on the row of the replacement task, in either the right or left hand panes of the view. The dialog will automatically close after taking this action.
+1. **Pick a dependency arrow to edit**\\ Click on the actual dependency connector in the right hand pane of the view. The dialog will automatically progress after taking this action.\\  
+2. **Pick the 'bar' of the new task on which the just picked task will be dependent**\\ Click on the row of the replacement task, in either the right or left hand panes of the view. The dialog will automatically close after taking this action.
 
 -----
 
 ### Other Fields
 
-**Cancel**\ 
- Closes the dialog without taking any action.
+**Cancel**\\ Closes the dialog without taking any action.
 
 -----
 

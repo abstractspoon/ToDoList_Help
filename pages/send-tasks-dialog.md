@@ -18,11 +18,9 @@ There are considerations for moving a tasklist from one system to another. The t
 
 **Send**  
 Specifies how to send your tasks.
-* **As a tasklist**\ 
- Exports the active tasklist to the specified format and attaches the file to the email.
+* **As a tasklist**\\ Exports the active tasklist to the specified format and attaches the file to the email.
 
-* **As text in the email body**\ 
- Exports the active tasklist to the specified format and inserts the contents of the file into the body of the email.
+* **As text in the email body**\\ Exports the active tasklist to the specified format and inserts the contents of the file into the body of the email.
 
 **Format**
 ![export-format-common](page>includes/export-format-common)

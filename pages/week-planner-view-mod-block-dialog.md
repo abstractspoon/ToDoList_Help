@@ -22,11 +22,8 @@ The title of the task corresponding to the time block. (Read-only)
 The ID of the task corresponding to the time block. (Read-only)
 
 **Date Range**  
-* **Synchronised to task dates**\ 
- Creates time blocks from the task's Start date through to its Due date.\ 
-  
-* **Fixed**\ 
- Creates time blocks for the specified period only.
+* **Synchronised to task dates**\\ Creates time blocks from the task's Start date through to its Due date.\\  
+* **Fixed**\\ Creates time blocks for the specified period only.
 
 **Time of day**  
 Limits the time blocks to the specified time of day.

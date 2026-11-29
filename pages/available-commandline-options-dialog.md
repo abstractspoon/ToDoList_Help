@@ -13,11 +13,9 @@ Summarises the supported [Command-Line](command-line) options for use when invok
 
 ### Grid
 
-* **Option Column**\ 
- The syntax for the particular switch showing any required arguments.
+* **Option Column**\\ The syntax for the particular switch showing any required arguments.
 
-* **Description Column**\ 
- A description of the effect of applying the switch.
+* **Description Column**\\ A description of the effect of applying the switch.
 
 ### Other Fields
 

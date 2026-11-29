@@ -24,11 +24,8 @@ Useful if you are going to print out your exported tasklists and then add notes 
 
 ### HTML
 
-* **Font**\ 
- Specifies the default font for exporting task titles and attributes\ 
-  
-* **Size**\ 
- Specifies the default font size for exporting task titles and attributes
+* **Font**\\ Specifies the default font for exporting task titles and attributes\\  
+* **Size**\\ Specifies the default font size for exporting task titles and attributes
 
 Applies only to [Web Page](impexp-web-page) and [Report Builder](impexp-report) exporters.  
 
@@ -36,11 +33,8 @@ Applies only to [Web Page](impexp-web-page) and [Report Builder](impexp-report) 
 
 ### Text
 
-* **Use tabs for indenting**\ 
- Specifies a single tab to indent subtasks at each level.\ 
-  
-* **Use 'n' spaces for indenting**\ 
- specifies a number of spaces to indent subtasks at each level.
+* **Use tabs for indenting**\\ Specifies a single tab to indent subtasks at each level.\\  
+* **Use 'n' spaces for indenting**\\ specifies a number of spaces to indent subtasks at each level.
 
 Applies only to the [Plain Text](impexp-plain-text) exporter.
 -----

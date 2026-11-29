@@ -35,20 +35,15 @@ Reverts any 'Maximise' commands currently in effect.
 **Set Focus**  
 ![view-set-focus-submenu](/ToDoList_Help/images/screenshots/view-set-focus-submenu.png)  
 
-* **Task View**\ 
- Moves the keyboard focus to the active task view (if visible).
+* **Task View**\\ Moves the keyboard focus to the active task view (if visible).
 
-* **Task Comments**\ 
- Moves the keyboard focus to the Task Comments (if visible).
+* **Task Comments**\\ Moves the keyboard focus to the Task Comments (if visible).
 
-* **Task Attributes**\ 
- Moves the keyboard focus to the Attribute Editor (if visible).
+* **Task Attributes**\\ Moves the keyboard focus to the Attribute Editor (if visible).
 
-* **Project Name**\ 
- Moves the keyboard focus to the Project Name field (if visible).
+* **Project Name**\\ Moves the keyboard focus to the Project Name field (if visible).
 
-* **Filter Bar**\ 
- Moves the keyboard focus to the first field in the Filter Bar (if visible).
+* **Filter Bar**\\ Moves the keyboard focus to the first field in the Filter Bar (if visible).
 
 -----
 
@@ -70,14 +65,11 @@ Enables selected task views to be hidden.
 **Task View Font**  
 ![view-task-font-submenu](/ToDoList_Help/images/screenshots/view-task-font-submenu.png)  
 
-* **Increment Font Size**\ 
- Increases the size of the font by 1 point and updates the Preferences.
+* **Increment Font Size**\\ Increases the size of the font by 1 point and updates the Preferences.
 
-* **Decrement Font Size**\ 
- Decreases the size of the font  by 1 point and updates the Preferences.
+* **Decrement Font Size**\\ Decreases the size of the font  by 1 point and updates the Preferences.
 
-* **Restore Default Font Size**\ 
- Restores the original point size (8) for the font and updates the Preferences
+* **Restore Default Font Size**\\ Restores the original point size (8) for the font and updates the Preferences
 
 -----
 
@@ -92,17 +84,13 @@ Activates the next tasklist in the order shown in the Tasklist Tab Bar.
 **Expand / Collapse**  
 ![view-expand-collapse-submenu](/ToDoList_Help/images/screenshots/view-expand-collapse-submenu.png)
 
-* **All Tasks**\ 
- Expands or collapses all tasks in the Task Tree.
+* **All Tasks**\\ Expands or collapses all tasks in the Task Tree.
 
-* **Selected Tasks**\ 
- Expands or collapses only the selected task(s) in the Task Tree.
+* **Selected Tasks**\\ Expands or collapses only the selected task(s) in the Task Tree.
 
-* **Due Tasks**\ 
- Expands or collapses all due (and overdue) tasks in the Task Tree.
+* **Due Tasks**\\ Expands or collapses all due (and overdue) tasks in the Task Tree.
 
-* **Started Tasks**\ 
- Expands or collapses all tasks with a start date on or earlier than 'today' in the Task Tree.
+* **Started Tasks**\\ Expands or collapses all tasks with a start date on or earlier than 'today' in the Task Tree.
 
 -----
 
@@ -158,11 +146,9 @@ Displays the [Task Reminders](show-reminder-dialog) window and brings it to the 
 Allows the visibility of any (or all) of the 'bars' (except the Menu Bar) to be toggled.
 ![view-bar-vis-submenu](/ToDoList_Help/images/screenshots/view-bar-vis-submenu.png)
 
-* **Show All**\ 
- Shows all the bars.
+* **Show All**\\ Shows all the bars.
 
-* **Hide All**\ 
- Hides all the bars.
+* **Hide All**\\ Hides all the bars.
 
 -----
 

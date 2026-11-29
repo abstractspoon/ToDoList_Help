@@ -25,12 +25,9 @@ A keyboard shortcut is a character sequence that saves you from having to use th
 
 ### Grid
 
-* **Shortcut Column**\ 
- This displays the active keyboard shortcut for the related menu item.
+* **Shortcut Column**\\ This displays the active keyboard shortcut for the related menu item.
 
-* **Menu Item Column**\ 
- The name of the menu command associated with the shortcut. \ 
- **Note**: Items with a grey background do not support shortcuts.
+* **Menu Item Column**\\ The name of the menu command associated with the shortcut. \\ **Note**: Items with a grey background do not support shortcuts.
 
 ### Other Fields
 
