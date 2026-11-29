@@ -12,7 +12,7 @@ plugins:
 
 navigation:
   - name: Welcome
-    link: /ToDoList_Help/start.html
+    link: /ToDoList_Help/index.html
     sublist:
     
     - name: Getting Started
