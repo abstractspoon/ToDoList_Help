@@ -38,7 +38,7 @@ Select this option if you don't want ToDoList cluttering up your taskbar when no
 Clicking on ToDoList's tray icon will display ToDoList and bring it to the foreground. With this option, clicking the icon repeatedly will show and hide ToDoList alternately.
 
 **Minimise ToDoList when [Escape] is pressed**  
-Hides ToDoList (to the 'System Tray') when you press [Escape].
+Hides ToDoList (to the 'System Tray') when you press `<Escape>`.
 
 **Display save confirmation dialog on exit, otherwise the tasklist will be auto-saved**  
 When checked, you will be prompted to save changes when ToDoList exits, or when you manually close a task list. If you do not select this option, your changes will be automatically saved.
@@ -55,7 +55,7 @@ Allows you to define a key combination that when pressed will bring ToDoList to 
 **Enable '.tdl' as a file extension for tasklists**  
 Allows you to open tasklists by double clicking them in Explorer.
 
-**Enable '%%tdl://%%' as a url protocol**  
+**Enable 'tdl://' as a url protocol**  
 Allows you to reference tasklists and tasks in web pages.
 
 **Enable delayed loading of tasklists**  
@@ -71,7 +71,6 @@ If your most recently used list contains old or deleted tasklists then click thi
 Updates to ToDoList can be downloaded from the web. If this option is enabled, the first time ToDoList is started each day it will check for updates and advise if there is a new release available.
 
 **Save passwords between sessions, for tasklists stored in other repositories (Open From..., Save To...)**  
-
 // TODO
 
 **Minimize ToDoList after the following period of inactivity**  
