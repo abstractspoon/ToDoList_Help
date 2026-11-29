@@ -10,7 +10,7 @@ This is the default (and original) task view where you will probably spend most 
 
 ### Creating Tasks
 
-![creating-tasks-common](page>includes/creating-tasks-common)
+{% include_relative includes/creating-tasks-common.md %}
 
 -----
 
@@ -34,13 +34,13 @@ To move one or more pre-selected tasks to a different location (or parent) you h
 
 ### Deleting Tasks
 
-![deleting-tasks-common](page>includes/deleting-tasks-common)
+{% include_relative includes/deleting-tasks-common.md %}
 
 -----
 
 ### Selecting Tasks
 
-![task-selection-common](page>includes/task-selection-common)
+{% include_relative includes/task-selection-common.md %}
 
 -----
 

@@ -1,6 +1,6 @@
 # Week Planner View
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![week-planner-view](/ToDoList_Help/images/screenshots/week-planner-view.png)
 

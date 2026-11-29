@@ -14,7 +14,7 @@ Prompts for an icon to identify a [User-Defined Tool](user-defined-tools) in the
 
 ### Related Fields
 
-![icon-dialog-common](page>includes/icon-dialog-common)
+{% include_relative includes/icon-dialog-common.md %}
 
 -----
 

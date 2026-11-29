@@ -1,6 +1,6 @@
 # Spreadsheet Task Comments
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![spreadsheet-comments](/ToDoList_Help/images/screenshots/spreadsheet-comments.png)
 
@@ -57,7 +57,7 @@ This comments type presents as a spreadsheet, and stores comments in XML.
 
 ### Features Common to All Comments Formats
 
-![task-comments-common](page>includes/task-comments-common)
+{% include_relative includes/task-comments-common.md %}
 
 -----
 

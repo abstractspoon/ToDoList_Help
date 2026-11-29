@@ -14,7 +14,7 @@ Exports one or all open tasklists to a 3rd-party format.
 
 ### Report Fields
 
-![report-details-common](page>includes/report-details-common)
+{% include_relative includes/report-details-common.md %}
 
 -----
 
@@ -34,7 +34,7 @@ Exports one or all open tasklists to a 3rd-party format.
 
 **Format**  
 Select from any of the following formats  
-![export-format-common](page>includes/export-format-common)
+{% include_relative includes/export-format-common.md %}
 
 **Export To**  
 * **File**\
@@ -51,7 +51,7 @@ Select from any of the following formats
 
 ![export-dialog-sel-tab](/ToDoList_Help/images/screenshots/export-dialog-sel-tab.png)
 
-![export-tasks-common](page>includes/export-tasks-common)
+{% include_relative includes/export-tasks-common.md %}
 
 -----
 

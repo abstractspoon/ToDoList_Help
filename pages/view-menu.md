@@ -58,12 +58,12 @@ Activates the next task Task View in the order shown in the Task View Tab Bar. W
 **Activate Task View**  
 Displays a list of available task views for activation.  
 ![view-activate-view-submenu](/ToDoList_Help/images/screenshots/view-activate-view-submenu.png)  
-![task-views-common](page>includes/task-views-common)
+{% include_relative includes/task-views-common.md %}
 
 **Task View Visibility**  
 Enables selected task views to be hidden.  
 ![view-task-view-vis-submenu](/ToDoList_Help/images/screenshots/view-task-view-vis-submenu.png)  
-![task-views-common](page>includes/task-views-common)
+{% include_relative includes/task-views-common.md %}
 
 -----
 

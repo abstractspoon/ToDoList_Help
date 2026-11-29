@@ -1,6 +1,6 @@
 ### ==Workload View
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![workload-view](/ToDoList_Help/images/screenshots/workload-view.png)
 
@@ -44,7 +44,7 @@ Does not support:
 
 ### Tree Operations
 
-![basic-tree-ops-common](page>includes/basic-tree-ops-common)
+{% include_relative includes/basic-tree-ops-common.md %}
 
 -----
 

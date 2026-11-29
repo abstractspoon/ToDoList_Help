@@ -1,6 +1,6 @@
 # Rich Text Comments > Find in Comments Dialog
 
-![text-comments-find-common](page>includes/text-comments-find-common)
+{% include_relative includes/text-comments-find-common.md %}
 
 ## See Also
 

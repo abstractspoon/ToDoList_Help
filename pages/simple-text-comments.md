@@ -52,7 +52,7 @@ In all cases, this will result in a URL link to the chosen file(s), unlike the [
 
 ### Features Common to All Comments Formats
 
-![task-comments-common](page>includes/task-comments-common)
+{% include_relative includes/task-comments-common.md %}
 
 -----
 

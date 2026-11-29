@@ -1,6 +1,6 @@
 # Markdown Task Comments
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![markdown-comments](/ToDoList_Help/images/screenshots/markdown-comments.png)
 
@@ -40,7 +40,7 @@ Runs the the [Spell Checker](spell-check-dialog).
 
 ### Features Common to All Comments Formats
 
-![task-comments-common](page>includes/task-comments-common)
+{% include_relative includes/task-comments-common.md %}
 
 -----
 

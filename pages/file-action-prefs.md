@@ -151,7 +151,7 @@ Select this option if you want to auto-generate a web page or other type of repo
 
 * **Other format**\
  This lists the same formats as the [Export Tasks Dialog](export-tasks-dialog).
-![export-format-common](page>includes/export-format-common)
+{% include_relative includes/export-format-common.md %}
 
 
 * **Export filtered tasks only**\

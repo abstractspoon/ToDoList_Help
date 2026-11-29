@@ -1,6 +1,6 @@
 # Spreadsheet (CSV) Importer and Exporter
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ([Menu Bar > Tools](tools-menu) > Import/Export Tasks).
 

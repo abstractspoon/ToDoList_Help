@@ -14,7 +14,7 @@ Prompts for an icon to identify a button in the [Custom Toolbar](ui-custom-toolb
 
 ### Related Fields
 
-![icon-dialog-common](page>includes/icon-dialog-common)
+{% include_relative includes/icon-dialog-common.md %}
 
 -----
 

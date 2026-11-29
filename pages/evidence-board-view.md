@@ -1,6 +1,6 @@
 # Evidence Board View
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ([Menu Bar > View](view-menu) > Activate View > Evidence Board)
 

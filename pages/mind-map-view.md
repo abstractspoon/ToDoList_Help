@@ -1,6 +1,6 @@
 # Mind Map View
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![mind-map-view](/ToDoList_Help/images/screenshots/mind-map-view.png)
 
@@ -37,7 +37,7 @@ Does not support:
 
 ### Operations
 
-![basic-tree-ops-common](page>includes/basic-tree-ops-common)
+{% include_relative includes/basic-tree-ops-common.md %}
 
 **Mouse-Wheel**  
 

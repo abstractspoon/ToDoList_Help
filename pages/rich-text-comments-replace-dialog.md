@@ -1,6 +1,6 @@
 # Rich Text Comments > Replace in Comments Dialog
 
-![text-comments-replace-common](page>includes/text-comments-replace-common)
+{% include_relative includes/text-comments-replace-common.md %}
 
 -----
 

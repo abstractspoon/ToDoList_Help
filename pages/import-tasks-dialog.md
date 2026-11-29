@@ -17,7 +17,7 @@ Imports tasks from a 3rd-party format, and creates a new tasklist or inserts the
 Choose from a range of import formats.  
 ![import-formats](/ToDoList_Help/images/screenshots/import-formats.png)
 
-![import-format-common](page>includes/import-format-common)
+{% include_relative includes/import-format-common.md %}
 
 -----
 

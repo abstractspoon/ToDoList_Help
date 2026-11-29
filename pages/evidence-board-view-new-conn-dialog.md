@@ -14,7 +14,7 @@ Specifies the visual attributes of a newly created connection.
 
 ### Related Fields
 
-![evidence-board-conn-common](page>includes/evidence-board-conn-common)
+{% include_relative includes/evidence-board-conn-common.md %}
 
 -----
 

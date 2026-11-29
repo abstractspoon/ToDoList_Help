@@ -14,7 +14,7 @@ Edits an existing connection's visual attributes.
 
 ### Related Fields
 
-![evidence-board-conn-common](page>includes/evidence-board-conn-common)
+{% include_relative includes/evidence-board-conn-common.md %}
 
 **Modify all connections of the same type**  
 Choose this option to modify all connections having the same 'Type' attribute value.

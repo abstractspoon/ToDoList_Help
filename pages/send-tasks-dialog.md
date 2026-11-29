@@ -25,9 +25,9 @@ Specifies how to send your tasks.
  Exports the active tasklist to the specified format and inserts the contents of the file into the body of the email.
 
 **Format**
-![export-format-common](page>includes/export-format-common)
+{% include_relative includes/export-format-common.md %}
 
-![export-tasks-common](page>includes/export-tasks-common)
+{% include_relative includes/export-tasks-common.md %}
 
 -----
 

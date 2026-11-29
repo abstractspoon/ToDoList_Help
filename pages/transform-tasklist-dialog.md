@@ -14,7 +14,7 @@ Transforms (converts to HTML) the active tasklist using a stylesheet written in 
 
 ### Report Fields
 
-![report-details-common](page>includes/report-details-common)
+{% include_relative includes/report-details-common.md %}
 
 **Stylesheet**  
 Specifies the path to a user-authored XSL stylesheet.
@@ -23,7 +23,7 @@ Specifies the path to a user-authored XSL stylesheet.
 
 ### Task/Attribute Selection Fields
 
-![export-tasks-common](page>includes/export-tasks-common)
+{% include_relative includes/export-tasks-common.md %}
 
 -----
 

@@ -1,6 +1,6 @@
 ### ==Workload Preferences Dialog
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![workload-view-prefs-dialog](/ToDoList_Help/images/screenshots/workload-view-prefs-dialog.png)
 

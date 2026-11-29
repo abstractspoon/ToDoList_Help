@@ -1,6 +1,6 @@
 # Attribute Editor
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![task-attributes](/ToDoList_Help/images/screenshots/task-attributes.png)
 

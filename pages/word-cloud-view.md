@@ -1,6 +1,6 @@
 # Word Cloud View
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![word-cloud-view](/ToDoList_Help/images/screenshots/word-cloud-view.png)
 

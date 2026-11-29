@@ -144,7 +144,7 @@ By default all [Task Views](views) are visible for any tasklist loaded. However 
 
 ![ui-gen-taskview-prefs](/ToDoList_Help/images/screenshots/ui-gen-taskview-prefs.png)
 
-![task-views-common](page>includes/task-views-common)
+{% include_relative includes/task-views-common.md %}
 
 -----
 

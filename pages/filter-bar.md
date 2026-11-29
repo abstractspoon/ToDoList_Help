@@ -34,7 +34,7 @@ This shows the Filter Bar when a custom filter has been applied via the [Find Ta
 
 ### Filter Fields
 
-![filter-fields-common](page>includes/filter-fields-common)
+{% include_relative includes/filter-fields-common.md %}
 
 -----
 

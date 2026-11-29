@@ -50,7 +50,7 @@ Does not support:
 
 ### Tree Operations
 
-![basic-tree-ops-common](page>includes/basic-tree-ops-common)
+{% include_relative includes/basic-tree-ops-common.md %}
 
 -----
 

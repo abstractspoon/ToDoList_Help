@@ -19,7 +19,7 @@ This is achieved by first converting the active tasklist to HTML, and then passi
 
 ### Report Fields
 
-![report-details-common](page>includes/report-details-common)
+{% include_relative includes/report-details-common.md %}
 
 -----
 
@@ -55,7 +55,7 @@ Specifies one of the following other HTML exporters to use:
 
 ![print-preview-dialog-sel-tab](/ToDoList_Help/images/screenshots/print-preview-dialog-sel-tab.png)
 
-![export-tasks-common](page>includes/export-tasks-common)
+{% include_relative includes/export-tasks-common.md %}
 
 -----
 

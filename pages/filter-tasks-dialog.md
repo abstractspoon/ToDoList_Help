@@ -14,7 +14,7 @@ Allows the active tasklist's visible tasks to be restricted to only those which 
 
 ### Related Fields
 
-![filter-fields-common](page>includes/filter-fields-common)
+{% include_relative includes/filter-fields-common.md %}
 
 -----
 

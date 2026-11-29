@@ -1,6 +1,6 @@
 # HTML Comments
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ![html-comments](/ToDoList_Help/images/screenshots/html-comments.png)
 
@@ -39,7 +39,7 @@ See [HTML Comments > Context Menu](html-comments-context-menu) for more detail.
 
 ### Features Common to All Comments Formats
 
-![task-comments-common](page>includes/task-comments-common)
+{% include_relative includes/task-comments-common.md %}
 
 -----
 

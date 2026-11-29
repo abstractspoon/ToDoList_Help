@@ -66,7 +66,7 @@ Use any of the following methods to insert a file or image into comments:
 
 ### Features Common to All Comments Formats
 
-![task-comments-common](page>includes/task-comments-common)
+{% include_relative includes/task-comments-common.md %}
 
 -----
 

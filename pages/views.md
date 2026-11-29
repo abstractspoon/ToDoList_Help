@@ -10,7 +10,7 @@ Provides various (different) ways of visualising and editing task attributes and
 
 The following views are currently available:
 
-![task-views-common](page>includes/task-views-common)
+{% include_relative includes/task-views-common.md %}
 
 -----
 

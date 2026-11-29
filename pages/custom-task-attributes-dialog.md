@@ -1,6 +1,6 @@
 # Custom Task Attributes Dialog
 
-![under-construction-common](page>includes/under-construction-common)
+{% include_relative includes/under-construction-common.md %}
 
 ([Menu Bar > View](view-menu) > Custom Task Attributes).
 
