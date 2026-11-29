@@ -6,7 +6,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
   - jemoji
-
+  - jekyll-relative-links
 
 navigation:
   - name: Welcome
