@@ -11,15 +11,27 @@
   <h3 class="sidebar-h3">Contents:</h3>
   <ul class="content">
   {%- for item in site.navigation %}
-    <li><a href="{{ item.link }}">{{ item.name }}</a>
+    {% if item.link %}
+        <li><a href="{{ item.link }}">{{ item.name }}</a>
+    {% else %}
+        <li>{{ item.name }}
+    {% endif %}      
         {% if item.sublist %}
         <ul class="sublist">
             {%- for subitem in item.sublist %}
-            <li><a href="{{ subitem.link }}">{{ subitem.name }}</a></li>
+                {% if subitem.link %}
+                    <li><a href="{{ subitem.link }}">{{ subitem.name }}</a>
+                {% else %}
+                    <li>{{ subitem.name }}
+                {% endif %}      
                 {% if subitem.sublist %}
                 <ul class="sublist">
                     {%- for subsubitem in subitem.sublist %}
-                    <li><a href="{{ subsubitem.link }}">{{ subsubitem.name }}</a></li>
+                        {% if subsubitem.link %}
+                            <li><a href="{{ subsubitem.link }}">{{ subsubitem.name }}</a>
+                        {% else %}
+                            <li>{{ subsubitem.name }}
+                        {% endif %}      
                     {%- endfor %}
                 </ul>
                 {% endif %}            
