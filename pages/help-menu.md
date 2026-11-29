@@ -17,7 +17,7 @@ Provides resources for using ToDoList.
 ### Menu Items
 
 **Online Help**  
-Takes you to the [Welcome page](https://abstractspoon.com/wiki/doku.php?id=start) of this wiki.
+Takes you to the [Welcome page]([https://abstractspoon.com/wiki/doku.php?id=start](https://github.com/abstractspoon/ToDoList_Help/)) of this wiki.
 
 **Feedback and Support**  
 Takes you to our [Dedicated Forums](https://www.abstractspoon.com/phpBB), where you can ask questions, report issues, and contribute suggestions for new features and other improvements.
@@ -27,7 +27,9 @@ Takes you to our [Dedicated Forums](https://www.abstractspoon.com/phpBB), where 
 **Record Bug Report**  
 Opens the Windows Steps Recorder application (C:\Windows\System32\psr.exe) to facilitate bug reporting.  
 ![steps-recorder](/ToDoList_Help/images/screenshots/steps-recorder.png)  
+
 -----
+
 **Keyboard Shortcuts**  
 Displays the [Active Keyboard Shortcuts Dialog](active-keyboard-shortcuts-dialog) which lists the current keyboard shortcuts that have been configured in the [Keyboard Shortcut Preferences](keyboard-shortcut-prefs).
 
