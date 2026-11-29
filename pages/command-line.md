@@ -2,7 +2,7 @@
 
 * [Specifying the tasklist and task](#specifying-the-tasklist-and-task)
 * [Shortcuts](#shortcuts)
-* [Summary](#summary) of available Switches (command-line options)
+* [Summary](#switches) of available Switches (command-line options)
 * [Details](#details) for Switches
 
 The behavior of ToDoList can be set on execution from the command-line. This is usually set in the shortcut used to execute the program (see below for setting up a shortcut), but can also be used as automation for another process to set values while the application is up.
@@ -11,19 +11,17 @@ Commands can also be executed as a [User-Defined Tool](user-defined-tools) (UDT)
 
 As with most Windows programs that support options (also called "switches", like a light on/off switch), the pattern to follow is:
 
-```
-X:\path\to\executable\ToDoList.exe -a valuea -b "value b" -tid 000 \<filepath\>
-```
+`X:\path\to\executable\ToDoList.exe -a valuea -b "valueb" -tid 000 <filepath>`
 
 In all of these examples, a value must be enclosed in quotes if it contains a space, otherwise quotes are not necessary.
 
 The filepath to the affected tasklist .tdl file should be specified at the beginning or end of the command, either will work. However, if the filepath follows a sequence of values it will be included in those values, so the filepath should be first. Example:
 
-`X:\path\to\executable\ToDoList.exe -tid 123 -c category1 category2 \<filepath\>`
+`X:\path\to\executable\ToDoList.exe -tid 123 -c <category1> <category2> <filepath>`
 
 That results in three categories on the current tasklist, the third is the filepath. Instead use this format to get two categories on the specified tasklist:
 
-`X:\path\to\executable\ToDoList.exe \<filepath\> -tid 123 -c category1 category2`
+`X:\path\to\executable\ToDoList.exe <filepath> -tid 123 -c <category1> <category2>`
 
 In Windows, switches can be in upper-case or lower-case, it doesn't matter.  In Linux, switches may need to be in lower-case.
 
@@ -65,7 +63,7 @@ To modify the command-line used by that shortcut:
 |[-dp](#-dp)| \<id\> |Sets the 'Dependency(s)' for the currently selected task|
 |[-dd](#-dd)| \<date [time]\> |Modifies the 'Due Date' (and optionally the time) for the currently selected task|
 |[-dt](#-dt)| \<time\> |Modifies the 'Due Time' for the currently selected task|
-|[-f](#-f)| %%\<path2\> [ | \<p3\> | \<p4\> ]%% |Allows additional tasklists to be opened|
+|[-f](#-f)| \<path2\> \[ \| \<path3\> \| \<path4\> \] |Allows additional tasklists to be opened|
 |[-fr](#-fr)| \<path\> |Sets the 'File Link' for the currently selected task|
 |[-g](#-g)| |Enable Logging|
 |[-h](#-h), -help, -?| |Message box with this information|
