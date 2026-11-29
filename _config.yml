@@ -2,29 +2,24 @@ name: ToDoList Help
 remote_theme: vaibhavvikas/jekyll-theme-minimalistic
 
 navigation:
-  - name: Another Page
-    link: /ToDoList_Help/another-page.html  
-  - name: About Dialog
-    link: /ToDoList_Help/pages/about-dialog.html
-    
-    
-    
-
   - name: Welcome
     link: /ToDoList_Help/pages/start.html
     sublist:
+    
     - name: Getting Started
       link: /ToDoList_Help/pages/getting-started.html
 
   - name: What is ToDoList?
     link: /ToDoList_Help/pages/todolist-description.html
     sublist:
+    
     - name: Free Open Source Software
       link: /ToDoList_Help/pages/free-open-source-software.html
 
   - name: Installation
     link: /ToDoList_Help/pages/installation.html
     sublist:
+    
     - name: Windows
       link: /ToDoList_Help/pages/windows.html
 
@@ -45,90 +40,94 @@ navigation:
 
   - name: User Interface
     link: /ToDoList_Help/pages/ui-main-window.html
-
-  - name: Main Window
-    link: /ToDoList_Help/pages/ui-main-window.html
+    sublist:
   
-  - name: Menu Bar
-    link: /ToDoList_Help/pages/ui-menubar.html
-  
-  - name: Main Toolbar
-    link: /ToDoList_Help/pages/ui-toolbar.html
-  
-  - name: Custom Toolbar
-    link: /ToDoList_Help/pages/ui-custom-toolbar.html
-  
-  - name: Filter Bar
-    link: /ToDoList_Help/pages/filter-bar.html
-  
-  - name: Task Views
-    link: /ToDoList_Help/pages/views.html
+    - name: Main Window
+      link: /ToDoList_Help/pages/ui-main-window.html
     
-  - name: Task Tree
-    link: /ToDoList_Help/pages/tree-view.html
+    - name: Menu Bar
+      link: /ToDoList_Help/pages/ui-menubar.html
     
-  - name: List View
-    link: /ToDoList_Help/pages/list-view.html
+    - name: Main Toolbar
+      link: /ToDoList_Help/pages/ui-toolbar.html
     
-  - name: Calendar
-    link: /ToDoList_Help/pages/calendar-view.html
+    - name: Custom Toolbar
+      link: /ToDoList_Help/pages/ui-custom-toolbar.html
     
-  - name: Evidence Board
-    link: /ToDoList_Help/pages/evidence-board-view.html
+    - name: Filter Bar
+      link: /ToDoList_Help/pages/filter-bar.html
     
-  - name: Gantt Chart
-    link: /ToDoList_Help/pages/gantt-view.html
+    - name: Task Views
+      link: /ToDoList_Help/pages/views.html
+      sublist:
+      
+      - name: Task Tree
+        link: /ToDoList_Help/pages/tree-view.html
+        
+      - name: List View
+        link: /ToDoList_Help/pages/list-view.html
+        
+      - name: Calendar
+        link: /ToDoList_Help/pages/calendar-view.html
+        
+      - name: Evidence Board
+        link: /ToDoList_Help/pages/evidence-board-view.html
+        
+      - name: Gantt Chart
+        link: /ToDoList_Help/pages/gantt-view.html
+        
+      - name: Graphs
+        link: /ToDoList_Help/pages/burndown-view.html
+        
+      - name: Logged Time
+        link: /ToDoList_Help/pages/logged-time-view.html
+        
+      - name: Mind Map
+        link: /ToDoList_Help/pages/mind-map-view.html
+        
+      - name: Week Planner
+        link: /ToDoList_Help/pages/week-planner-view.html
+        
+      - name: Word Cloud
+        link: /ToDoList_Help/pages/word-cloud-view.html
+        
+      - name: Workload
+        link: /ToDoList_Help/pages/workload-view.html
     
-  - name: Graphs
-    link: /ToDoList_Help/pages/burndown-view.html
+    - name: Attribute Editor
+      link: /ToDoList_Help/pages/ui-attrib-editor.html
     
-  - name: Logged Time
-    link: /ToDoList_Help/pages/logged-time-view.html
+    - name: Task Comments
+      link: /ToDoList_Help/pages/task-comments.html
+      sublist:
+      
+      - name: HTML
+        link: /ToDoList_Help/pages/html-comments.html
+        
+      - name: Markdown
+        link: /ToDoList_Help/pages/markdown-comments.html
+        
+      - name: Rich Text
+        link: /ToDoList_Help/pages/rich-text-comments.html
+        
+      - name: Simple Text
+        link: /ToDoList_Help/pages/simple-text-comments.html
+        
+      - name: Spreadsheet
+        link: /ToDoList_Help/pages/spreadsheet-comments.html
     
-  - name: Mind Map
-    link: /ToDoList_Help/pages/mind-map-view.html
+    - name: Status Bar
+      link: /ToDoList_Help/pages/ui-statusbar.html
     
-  - name: Week Planner
-    link: /ToDoList_Help/pages/week-planner-view.html
+    - name: Preferences Dialog
+      link: /ToDoList_Help/pages/preferences-dialog.html
     
-  - name: Word Cloud
-    link: /ToDoList_Help/pages/word-cloud-view.html
-    
-  - name: Workload
-    link: /ToDoList_Help/pages/workload-view.html
-  
-  - name: Attribute Editor
-    link: /ToDoList_Help/pages/ui-attrib-editor.html
-  
-  - name: Task Comments
-    link: /ToDoList_Help/pages/task-comments.html
-    
-  - name: HTML
-    link: /ToDoList_Help/pages/html-comments.html
-    
-  - name: Markdown
-    link: /ToDoList_Help/pages/markdown-comments.html
-    
-  - name: Rich Text
-    link: /ToDoList_Help/pages/rich-text-comments.html
-    
-  - name: Simple Text
-    link: /ToDoList_Help/pages/simple-text-comments.html
-    
-  - name: Spreadsheet
-    link: /ToDoList_Help/pages/spreadsheet-comments.html
-  
-  - name: Status Bar
-    link: /ToDoList_Help/pages/ui-statusbar.html
-
-  - name: Preferences Dialog
-    link: /ToDoList_Help/pages/preferences-dialog.html
-
-  - name: All Dialogs
-    link: /ToDoList_Help/pages/other-dialogs.html
+    - name: All Dialogs
+      link: /ToDoList_Help/pages/other-dialogs.html
 
   - name: Discussion Topics
     sublist:
+    
     - name: Command Line Options
       link: /ToDoList_Help/pages/command-line.html
 
@@ -168,6 +167,7 @@ navigation:
   - name: Help
     link: /ToDoList_Help/pages/getting-help.html
     sublist:
+    
     - name: Context Sensitive Help
       link: /ToDoList_Help/pages/context-help.html
     
@@ -187,6 +187,7 @@ navigation:
     
   - name: Other Resources
     sublist:
+    
     - name: Dictionaries
       link: /ToDoList_Help/pages/dictionaries.html
     
