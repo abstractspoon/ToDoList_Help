@@ -1,33 +1,45 @@
-**Tasks** <WRAP>
+**Tasks** 
 
-* **All tasks**\\ Exports all tasks in the tasklist, regardless of any active filter.
+* **All tasks**\
+Exports all tasks in the tasklist, regardless of any active filter.
 
-* **Filtered tasks**\\ Exports only those tasks matching the current filter (or all tasks if no filter is active).
+* **Filtered tasks**\
+Exports only those tasks matching the current filter (or all tasks if no filter is active).
 
-* **Selected tasks only**\\ <WRAP> Exports only the currently selected tasks.
+* **Selected tasks only**\
+Exports only the currently selected tasks.
 
-* **Including parent task**\\ Includes the parents of the selected tasks if they are not selected.\\  
+* **Including parent task**\
+Includes the parents of the selected tasks if they are not selected.\
 
-* **Including subtask**\\ Includes the subtasks of the selected tasks if they are not selected.
-</WRAP>
+* **Including subtask**\
+Includes the subtasks of the selected tasks if they are not selected.
 
-* **Completed tasks**\\ Whether or not to include completed tasks in the export.
+* **Completed tasks**\
+Whether or not to include completed tasks in the export.
 
-* **Uncompleted tasks**\\ Whether or not to include incomplete tasks in the export.
-</WRAP>
+* **Uncompleted tasks**\
+Whether or not to include incomplete tasks in the export.
 
-**Attributes**<WRAP>
 
-* **All attributes**\\ Exports all tasks attributes, regardless of visibility.
+**Attributes**
 
-* **Title and comments only**\\ Exports only task titles and comments.
+* **All attributes**\
+Exports all tasks attributes, regardless of visibility.
 
-* **Visible columns only**\\ <WRAP>Exports only those attributes matching the visible columns in the Task Tree or List View.
+* **Title and comments only**\
+Exports only task titles and comments.
 
-* **Including comments**\\ Whether or not to include comments in the export.
-</WRAP>
+* **Visible columns only**\
+Exports only those attributes matching the visible columns in the Task Tree or List View.
 
-* **Specific**\\ <WRAP>Exports only the attributes whose checkboxes are ticked.
+* **Including comments**\
+Whether or not to include comments in the export.
 
-* **Clear All**\\ Clear all the checkboxes.
-</WRAP>
+
+* **Specific**\
+Exports only the attributes whose checkboxes are ticked.
+
+* **Clear All**\
+Clear all the checkboxes.
+

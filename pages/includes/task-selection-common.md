@@ -6,7 +6,8 @@ Single tasks can be be very easily selected using either the mouse, with the lef
 **Multiple Tasks**  
 Selecting multiple tasks is most easily done using both the mouse and the keyboard together, whilst selecting multiple tasks using only the keyboard is much more limited.
 
-**1. Using the mouse and keyboard**\\ This method works by holding down none or more modifier keys at the same time as clicking on a task.
+**1. Using the mouse and keyboard**\
+This method works by holding down none or more modifier keys at the same time as clicking on a task.
 
 * To select a group of individual (disjointed) tasks:
   1. Select the first task of the group with a simple mouse click
