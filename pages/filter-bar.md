@@ -9,6 +9,7 @@ Filtering is one of ToDoList's most powerful features, allowing you to view only
 The Filter Bar sits immediately below the Toolbar and offers the most convenient to this functionality.
 
 **Note**: Similar functionality is also offered using the [Filter Tasks Dialog](filter-tasks-dialog), though without access to Custom Attributes.  
+
 **Note**: You can hide the Filter Bar by deselecting '[View Menu](view-menu) > Bar Visibility > Filter Bar'.
 
 -----
