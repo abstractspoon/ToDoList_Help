@@ -21,11 +21,14 @@ Adds time to the task log file, whether manually or as a result of Time Tracking
 **Time Spent**  
 Specifies the amount and units to be added. Negative values are supported for manual log additions.
 
-* **Also add time to task 'Time Spent'**\\ Adds the elapsed time to the task's 'Time Spent' attribute. This field is only enabled for manual log additions.
+* **Also add time to task 'Time Spent'**
+Adds the elapsed time to the task's 'Time Spent' attribute. This field is only enabled for manual log additions.
 
-**When**\\ The date and time of the log entry.
+**When**
+The date and time of the log entry.
 
-**Comment**\\ An optional comment explaining the log entry.
+**Comment**
+An optional comment explaining the log entry.
 
 -----
 

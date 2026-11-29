@@ -23,19 +23,27 @@ Exports one or all open tasklists to a 3rd-party format.
 ![export-dialog-export-tab](/ToDoList_Help/images/screenshots/export-dialog-export-tab.png)
 
 **Export**  
-* **The active tasklist**\\ Exports just the active tasklist.
+* **The active tasklist**
+Exports just the active tasklist.
 
-* **All open tasklists**\\ Exports all open tasklists.\\  
-  * **Export to one file**\\ Combines all open tasklists into one output file.
+* **All open tasklists**
+Exports all open tasklists.
+ 
+  * **Export to one file**
+Combines all open tasklists into one output file.
 
 **Format**  
 Select from any of the following formats  
 ![export-format-common](page>includes/export-format-common)
 
 **Export To**  
-* **File**\\ Exports to the specified file path. \\ \\ **Note**: When exporting multiple tasklists to separate files, this will change to a folder selector.
+* **File**
+Exports to the specified file path. 
 
-* **Windows Clipboard**\\ Exports to the Windows Clipboard.
+**Note**: When exporting multiple tasklists to separate files, this will change to a folder selector.
+
+* **Windows Clipboard**
+Exports to the Windows Clipboard.
 
 -----
 

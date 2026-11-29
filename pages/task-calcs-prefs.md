@@ -37,7 +37,8 @@ Specifies that subtasks of 'locked' parents should also be treated as if they we
 **After completing a task, set its 'Status' to:**  
 Updates a task's 'Status' to the specified text when it is set to 'Complete'.
 
-* **Synchronise a task's 'Completion' to changes in its 'Status'**\\ Sets a task to 'Complete' when its 'Status' is changed to the specified text.
+* **Synchronise a task's 'Completion' to changes in its 'Status'**
+Sets a task to 'Complete' when its 'Status' is changed to the specified text.
 
 **Treat due tasks as having the highest priority**  
 Sorts and displays overdue tasks as if they had a 'Priority' greater than 10.
@@ -54,8 +55,10 @@ No further explanation required.
 **Display a parent task's '% Completion' as being the average of all its subtasks' % completions**  
 No further explanation required.
 
-* **Include completed tasks in this calculation**\\ No further explanation is required.  
-* **Weight % completion by number of subtasks**\\ Treats subtasks which themselves have many subtasks as having a greater effect on the calculation.
+* **Include completed tasks in this calculation**
+No further explanation is required.  
+* **Weight % completion by number of subtasks**
+Treats subtasks which themselves have many subtasks as having a greater effect on the calculation.
 
 **Take a task's '% Completion' into account when calculating time estimates**  
 Applys a weighting to a subtask's 'Time Estimate' proportional to the percentage of the subtask still to be completed.
@@ -63,7 +66,8 @@ Applys a weighting to a subtask's 'Time Estimate' proportional to the percentage
 **Display a task's priority/risk as being the highest of its and all its subtasks' priorities/risks**  
 No further explanation required.
 
-* **Include completed tasks in this assessment**\\ Whether or not completed subtasks should be included in this calculation.
+* **Include completed tasks in this assessment**
+Whether or not completed subtasks should be included in this calculation.
 
 **Keep a task's time estimate synchronised with its start and due dates (and vice versa)**  
 Auto-calculates a task's 'Time Estimate' as 'Due Date - Start Date' whenever either of those dates changes.  

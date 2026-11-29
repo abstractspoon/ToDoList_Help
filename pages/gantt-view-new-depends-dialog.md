@@ -14,14 +14,18 @@ Provides explanatory prompts for creating a new task dependency.
 
 ### Steps
 
-1. **Pick the 'bar' of the task you want to be dependent on another task**\\ Click on the row of the dependent task in either the right or left hand panes of the view.. The dialog will automatically progress after taking this action.\\  
-2. **Pick the 'bar' of the task on which the just picked task will be dependent**\\ Click on the row of the dependency task in either the right or left hand panes of the view. The dialog will automatically close after taking this action.
+1. **Pick the 'bar' of the task you want to be dependent on another task**
+Click on the row of the dependent task in either the right or left hand panes of the view.. The dialog will automatically progress after taking this action.
+ 
+2. **Pick the 'bar' of the task on which the just picked task will be dependent**
+Click on the row of the dependency task in either the right or left hand panes of the view. The dialog will automatically close after taking this action.
 
 -----
 
 ### Other Fields
 
-**Cancel**\\ Closes the dialog without taking any action.
+**Cancel**
+Closes the dialog without taking any action.
 
 -----
 

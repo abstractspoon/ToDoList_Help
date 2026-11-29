@@ -19,21 +19,32 @@ Specifies which columns to show in the left hand pane (tree part) after the task
 
 **Allocations**  
 
-* **Use 'Time Estimate' in preference to 'Duration' when calculating allocations**\\ // TODO  
+* **Use 'Time Estimate' in preference to 'Duration' when calculating allocations**
+// TODO  
 
-* **Auto-calculate missing allocations**\\ // TODO  
+* **Auto-calculate missing allocations**
+// TODO  
 
-* **Recalculate allocations when the 'Time Estimate' or 'Duration' changes**\\ // TODO \\  
-  * **Adjust allocations equally**\\ // TODO \\  
-  * **Adjust allocations in proportion to their existing values**\\ // TODO  
+* **Recalculate allocations when the 'Time Estimate' or 'Duration' changes**
+// TODO 
+ 
+  * **Adjust allocations equally**
+// TODO 
+ 
+  * **Adjust allocations in proportion to their existing values**
+// TODO  
 
-* **Include tasks without dates in calculations for 'Current Period'**\\ // TODO  
+* **Include tasks without dates in calculations for 'Current Period'**
+// TODO  
 
-* **Enable 'Overload' display**\\ // TODO  
+* **Enable 'Overload' display**
+// TODO  
 
-* **Enable 'Underload' display**\\ // TODO  
+* **Enable 'Underload' display**
+// TODO  
 
-* **'Overlapping' tasks colour**\\ // TODO  
+* **'Overlapping' tasks colour**
+// TODO  
 
 -----
 
