@@ -49,6 +49,7 @@ This page lists every built-in task attribute, both editable and readonly.
 | Task Title                  | Title                                | Text                   | The name of your task.<br This is the only **mandatory editable** attribute.                                                                                                                                                                                                                                                   | Attribute Editor, Column-click, [Edit Menu](edit-menu)  |
 | Track Time                  |                                      |                        |                                                                                                                                                                                                                                                                                                                               |                                                          |
 | Version                     | Ver.                                 | Text                   | A single value representing the version of a product the task relates to (mainly related to software).                                                                                                                                                                                                                        | Attribute Editor                                         |
+
 ### See Also
 
 [Attribute Editor](ui-attrib-editor)
