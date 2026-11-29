@@ -1,0 +1,12 @@
+[[:edit-menu|Edit Menu]] > Insert Date & Time\\ 
+[[:view-menu|View Menu]] > Set Focus > Task Comments\\ 
+[[:view-menu|View Menu]] > Maximize Tasklist\\ 
+[[:view-menu|View Menu]] > Maximize Comments\\ 
+\\
+[[:task-comments#comments_bar|Comments Bar]]\\ 
+[[:task-comments|Task Comments]]\\
+[[:user-interface-gen-prefs#general|General User Interface Preferences]]\\ 
+[[:user-interface-gen-prefs#task_comments|General User Interface Preferences > Task Comments]]\\ 
+[[:user-interface-task-prefs#other|Tasklist Attribute Preferences > Other]]\\ 
+[[:import-export-prefs|Importing/Exporting Preferences]]\\ 
+[[:assisted-typing|Auto-Text and Typing Assistance]]\\ 
