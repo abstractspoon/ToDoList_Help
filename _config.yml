@@ -185,12 +185,13 @@ navigation:
       link: /ToDoList_Help/pages/steps-recorder.html
     
     - name: Online Resources
+      sublist:
     
-    - name: Forums
-      link: /ToDoList_Help/pages/https://www.abstractspoon.com/phpBB/.html
+      - name: Forums
+        link: /ToDoList_Help/pages/https://www.abstractspoon.com/phpBB/.html
     
-    - name: Website
-      link: /ToDoList_Help/pages/http://www.abstractspoon.com.html
+      - name: Website
+        link: /ToDoList_Help/pages/http://www.abstractspoon.com.html
     
   - name: Other Resources
     sublist:
