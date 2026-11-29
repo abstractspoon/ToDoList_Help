@@ -63,6 +63,6 @@ Closes the dialog without performing an analysis.
 
 ### See Also
 
-[Tracking Task Time](time-tracking)
-[Add Time to Task Log File Dialog](log-task-time-dialog)
+[Tracking Task Time](time-tracking)\
+[Add Time to Task Log File Dialog](log-task-time-dialog)\
 [Logged Time View](logged-time-view)
