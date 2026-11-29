@@ -12,36 +12,36 @@ navigation:
 
   - name: Welcome
     link: /ToDoList_Help/pages/start.html
-
-  - name: Getting Started
-    link: /ToDoList_Help/pages/getting-started.html
+    sublist:
+    - name: Getting Started
+      link: /ToDoList_Help/pages/getting-started.html
 
   - name: What is ToDoList?
     link: /ToDoList_Help/pages/todolist-description.html
-
-  - name: Free Open Source Software
-    link: /ToDoList_Help/pages/free-open-source-software.html
+    sublist:
+    - name: Free Open Source Software
+      link: /ToDoList_Help/pages/free-open-source-software.html
 
   - name: Installation
     link: /ToDoList_Help/pages/installation.html
+    sublist:
+    - name: Windows
+      link: /ToDoList_Help/pages/windows.html
 
-  - name: Windows
-    link: /ToDoList_Help/pages/windows.html
+    - name: Linux
+      link: /ToDoList_Help/pages/linux.html
 
-  - name: Linux
-    link: /ToDoList_Help/pages/linux.html
+    - name: File Folders
+      link: /ToDoList_Help/pages/file-folders.html
 
-  - name: File Folders
-    link: /ToDoList_Help/pages/file-folders.html
+    - name: Running at System Startup
+      link: /ToDoList_Help/pages/system-startup.html
 
-  - name: Running at System Startup
-    link: /ToDoList_Help/pages/system-startup.html
+    - name: Possible Issues
+      link: /ToDoList_Help/pages/installation-issues.html
 
-  - name: Possible Issues
-    link: /ToDoList_Help/pages/installation-issues.html
-
-  - name: Updating
-    link: /ToDoList_Help/pages/upgrading.html
+    - name: Updating
+      link: /ToDoList_Help/pages/upgrading.html
 
   - name: User Interface
     link: /ToDoList_Help/pages/ui-main-window.html
@@ -128,65 +128,65 @@ navigation:
     link: /ToDoList_Help/pages/other-dialogs.html
 
   - name: Discussion Topics
+    sublist:
+    - name: Command Line Options
+      link: /ToDoList_Help/pages/command-line.html
 
-  - name: Command Line Options
-    link: /ToDoList_Help/pages/command-line.html
+    - name: Common Concepts Relating to Task Attributes
+      link: /ToDoList_Help/pages/attribute-concepts.html
 
-  - name: Common Concepts Relating to Task Attributes
-    link: /ToDoList_Help/pages/attribute-concepts.html
+    - name: Defining Tasks
+      link: /ToDoList_Help/pages/defining-tasks.html
 
-  - name: Defining Tasks
-    link: /ToDoList_Help/pages/defining-tasks.html
-
-  - name: Recurring (Repeating.html Tasks
-    link: /ToDoList_Help/pages/recurrence.html
-
-  - name: Reference Tasks
-    link: /ToDoList_Help/pages/reference-tasks.html
-
-  - name: Running Multiple Instances of ToDoList
-    link: /ToDoList_Help/pages/multiple-instances.html
-
-  - name: Setting a Task as Complete
-    link: /ToDoList_Help/pages/completed-tasks.html
-
-  - name: Task Dependencies
-    link: /ToDoList_Help/pages/dependencies.html
-
-  - name: Task Priority and Risk
-    link: /ToDoList_Help/pages/priority-and-risk.html
-
-  - name: Transforming Tasklists (XSLT.html
-    link: /ToDoList_Help/pages/transformation.html
-
-  - name: Translating ToDoList
-    link: /ToDoList_Help/pages/internationalization.html
-
-  - name: User-Defined Tools
-    link: /ToDoList_Help/pages/user-defined-tools.html
+    - name: Recurring (Repeating.html Tasks
+      link: /ToDoList_Help/pages/recurrence.html
+    
+    - name: Reference Tasks
+      link: /ToDoList_Help/pages/reference-tasks.html
+    
+    - name: Running Multiple Instances of ToDoList
+      link: /ToDoList_Help/pages/multiple-instances.html
+    
+    - name: Setting a Task as Complete
+      link: /ToDoList_Help/pages/completed-tasks.html
+    
+    - name: Task Dependencies
+      link: /ToDoList_Help/pages/dependencies.html
+    
+    - name: Task Priority and Risk
+      link: /ToDoList_Help/pages/priority-and-risk.html
+    
+    - name: Transforming Tasklists (XSLT.html
+      link: /ToDoList_Help/pages/transformation.html
+    
+    - name: Translating ToDoList
+      link: /ToDoList_Help/pages/internationalization.html
+    
+    - name: User-Defined Tools
+      link: /ToDoList_Help/pages/user-defined-tools.html
 
   - name: Help
     link: /ToDoList_Help/pages/getting-help.html
-
-  - name: Context Sensitive Help
-    link: /ToDoList_Help/pages/context-help.html
-
-  - name: Reporting Bugs And Enhancements
-    link: /ToDoList_Help/pages/reporting-bugs-and-enhancements.html
-  
-  - name: Windows' Steps Recorder
-    link: /ToDoList_Help/pages/steps-recorder.html
-
-  - name: Online Resources
-  
-  - name: Forums
-    link: /ToDoList_Help/pages/https://www.abstractspoon.com/phpBB/.html
-  
-  - name: Website
-    link: /ToDoList_Help/pages/http://www.abstractspoon.com.html
+    sublist:
+    - name: Context Sensitive Help
+      link: /ToDoList_Help/pages/context-help.html
+    
+    - name: Reporting Bugs And Enhancements
+      link: /ToDoList_Help/pages/reporting-bugs-and-enhancements.html
+    
+    - name: Windows' Steps Recorder
+      link: /ToDoList_Help/pages/steps-recorder.html
+    
+    - name: Online Resources
+    
+    - name: Forums
+      link: /ToDoList_Help/pages/https://www.abstractspoon.com/phpBB/.html
+    
+    - name: Website
+      link: /ToDoList_Help/pages/http://www.abstractspoon.com.html
     
   - name: Other Resources
-  
-  - name: Dictionaries
-    link: /ToDoList_Help/pages/dictionaries.html
+    sublist:
+    - name: Dictionaries
+      link: /ToDoList_Help/pages/dictionaries.html
     
