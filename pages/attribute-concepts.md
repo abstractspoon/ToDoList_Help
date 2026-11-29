@@ -41,7 +41,7 @@ There is also a setting here to "Continue to update subtasks as parent changes. 
 
 ### Dates and Times
 
-Settings are available under menu > Tools > Preferences > User Interface > Tasklist Attributes\> Date/Time Formatting. Note that these are application-level settings, not per-tasklist. For projects (clients, departments, etc) that require different formatting, see [Multiple Instances](UI-Multiple-Instances).
+Settings are available under menu > Tools > Preferences > User Interface > Tasklist Attributes > Date/Time Formatting. Note that these are application-level settings, not per-tasklist. For projects (clients, departments, etc) that require different formatting, see [Multiple Instances](UI-Multiple-Instances).
 
 * Hide 'Start' and 'Due' dates for completed tasks : The idea here is that once a task is complete, the start/due dates have less relevance. Sorting the grid by the start/due dates might be confusing if it mixed in completed tasks.
 
