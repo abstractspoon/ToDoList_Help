@@ -17,14 +17,11 @@ Provides options for configuring colours and fonts used in displaying tasks and 
 **Tasklist font**  
 Specifies the font to use for displaying tasks in [Task Views](views).
 
-* **Use same font for 'Comments'**
-Also Uses the specified task font for the [Task Comments](task-comments).
+* **Use same font for 'Comments'**\\ Also Uses the specified task font for the [Task Comments](task-comments).
 
-* **Use same font for 'Task Reminders'**
-Also uses the specified task font for the [Reminder Notification Window](show-reminder-dialog).
+* **Use same font for 'Task Reminders'**\\ Also uses the specified task font for the [Reminder Notification Window](show-reminder-dialog).
 
-* **Use same font for 'Find Tasks Results'**
-Also uses the specified task font for the [Find Tasks Dialog](find-tasks-dialog#results) Results pane.
+* **Use same font for 'Find Tasks Results'**\\ Also uses the specified task font for the [Find Tasks Dialog](find-tasks-dialog#results) Results pane.
 
 **Comments font**  
 Specifies the default font to use for displaying [Task Comments](task-comments). This can be overridden in those Comments types which support customising text font attributes.
@@ -34,17 +31,13 @@ Specifies the default font to use for displaying [Task Comments](task-comments).
 **Colour 'Priority' column**  
 By default, the priority column is a grayscale box ranging between very light gray (lowest priority) to black (highest priority). If you would prefer colours then you can specify them here.
 
-* **Individual**
-If you find adjacent gradient shades too difficult to tell apart then you can alternatively specify each priority level as a distinct colour.
+* **Individual**\\ If you find adjacent gradient shades too difficult to tell apart then you can alternatively specify each priority level as a distinct colour.
 
-* **Gradient**
-Simply specify the 'low' and 'high' colours and let ToDoList do the rest.
+* **Gradient**\\ Simply specify the 'low' and 'high' colours and let ToDoList do the rest.
 
-* **Use HSL to calculated intermediate colours**
-Without going into a deep explanation of HSL (Hue-Stauration-Luminance), basically it allows perceptual color relationships to be described more accurately than RGB. It also prevents the production of 'grays' when blending between two colours.
+* **Use HSL to calculated intermediate colours**\\ Without going into a deep explanation of HSL (Hue-Stauration-Luminance), basically it allows perceptual color relationships to be described more accurately than RGB. It also prevents the production of 'grays' when blending between two colours.
 
-* **Scheme**
-Specifies a pre-defined colour scheme to use. Schemes with few colours may use the same colour for adjacent Priority values.
+* **Scheme**\\ Specifies a pre-defined colour scheme to use. Schemes with few colours may use the same colour for adjacent Priority values.
 
 **Show Gridlines**  
 Select this option to gridlines seperating each task row and each attribute column to make scanning across many columns and rows easier.
@@ -73,11 +66,9 @@ By default, colouring is applied to the task's text foreground colour only. Sele
 **Colour task titles by:**  
 This option allows you to choose an attribute to colour by and then provide a set of values with corresponding colours.
 
-* **Set**
-After typing a new value click this button to assign a colour to the value
+* **Set**\\ After typing a new value click this button to assign a colour to the value
 
-* **Populate**
-Click this button to pre-populate the list with the [default attribute values](task-defaults-prefs) for the chosen attribute.
+* **Populate**\\ Click this button to pre-populate the list with the [default attribute values](task-defaults-prefs) for the chosen attribute.
 
 **Colour task titles by Priority**  
 This option allows you to additionally colour a task's title by its corresponding priority colour. This allows you to hide the priority column and also give a task's priority better visibility.

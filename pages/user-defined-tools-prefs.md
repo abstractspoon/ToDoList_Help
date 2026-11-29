@@ -46,14 +46,11 @@ Displays the command-line arguments for the tool as specified below.
 
 ### Tool Details
 
-**Path**
-Specifies the full path to the application, batch file, or script that you wish to run.
+**Path**\\ Specifies the full path to the application, batch file, or script that you wish to run.
 
-**Arguments**
-Specifies command-line arguments to be passed to the tool.
+**Arguments**\\ Specifies command-line arguments to be passed to the tool.
 
-To allow you to pass information about the active tasklist and/or the currently selected task, click the ![dropmenu](/ToDoList_Help/images/icons/dropmenu.png) (menu) button to display a menu of data-placeholders which ToDoList will substitute when you run the tool.
-![udt_args](/ToDoList_Help/images/screenshots/udt_args.png)
+To allow you to pass information about the active tasklist and/or the currently selected task, click the ![dropmenu](/ToDoList_Help/images/icons/dropmenu.png) (menu) button to display a menu of data-placeholders which ToDoList will substitute when you run the tool.\\ ![udt_args](/ToDoList_Help/images/screenshots/udt_args.png)
 
 The following table contains all currently supported placeholders (which should always be in **lower-case**):
 
@@ -78,8 +75,7 @@ The following table contains all currently supported placeholders (which should 
 |User Text|$(usertext, var_text1, "Text Prompt", default_text)|(see 'User placeholders' below)|
 |Today's Date|$(todaysdate)|Date in ISO format|
 
-> **User placeholders**
-These placeholders (prefixed by 'user') will cause the user (you) to be prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes.
+> **User placeholders**\\ These placeholders (prefixed by 'user') will cause the user (you) to be prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes.
 >
 > User placeholders typically take 3 additional arguments:
 >

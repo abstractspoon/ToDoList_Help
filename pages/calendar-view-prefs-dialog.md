@@ -16,16 +16,13 @@ Provides options to configure the [Calendar View](calendar-view).
 
 **Hide parent tasks**  
 Hides all parent tasks in the Calendar view.
-* **Having the following tag**
-Optionally, only hides parent tasks having the specified tag value.
+* **Having the following tag**\\ Optionally, only hides parent tasks having the specified tag value.
 
 **Show vertical mini calendar-bar**  
 Displays the compact calendar bar on the left hand side of the Calendar view.
-* **Heat-map scheme**
-Choose a colour scheme for highlighting the number of dates occurring on any given day.
+* **Heat-map scheme**\\ Choose a colour scheme for highlighting the number of dates occurring on any given day.
 
-* **Heat-map attribute**
-Choose the attribute for which the dates will be counted.
+* **Heat-map attribute**\\ Choose the attribute for which the dates will be counted.
 
 **Display future occurrences of recurring tasks**  
 Displays future occurrences of recurring tasks in the Calendar View. These are calculated from whichever date the recurring task is recalculated. These are styled with a dotted border and are not editable.
@@ -38,17 +35,13 @@ Displays only the start, due or completion dates of a task whilst hiding the int
 
 * **Display active tasks on 'Today'**\\Displays incomplete tasks whose start/due dates are in the past/future respectively in the cell for 'Today'.
 
-* **Display task 'Start' dates**
-Shows a task's start date in the Calendar View.
+* **Display task 'Start' dates**\\ Shows a task's start date in the Calendar View.
 
-* **Include 'Calculated Start' dates**
-Optionally includes calculated start dates (see below) in the Calendar View.
+* **Include 'Calculated Start' dates**\\ Optionally includes calculated start dates (see below) in the Calendar View.
 
-* **Display task 'Due' dates**
-Shows a task's due date in the Calendar View.
+* **Display task 'Due' dates**\\ Shows a task's due date in the Calendar View.
 
-* **Include 'Calculated Due' dates**
-Optionally includes calculated due dates (see below) in the Calendar View.
+* **Include 'Calculated Due' dates**\\ Optionally includes calculated due dates (see below) in the Calendar View.
 
 **Display completed tasks**  
 Displays the dates of completed tasks in the Calendar View.

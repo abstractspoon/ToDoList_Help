@@ -29,11 +29,9 @@ Reapplies the last undone task-editing action.
 **Tasklist Tab Colour**  
 ![tasklist-tab-colour-submenu](/ToDoList_Help/images/screenshots/tasklist-tab-colour-submenu.png)
 
-* **Set...**
-Sets the color of the active tasklist's tab.
+* **Set...**\\ Sets the color of the active tasklist's tab.
 
-* **Clear**
-Clears any existing colour applied to active tasklist's tab.
+* **Clear**\\ Clears any existing colour applied to active tasklist's tab.
 
 -----
 
@@ -86,16 +84,11 @@ Inserts both the current date and time (formatted according to your regional set
 **Spell Check** >  
 ![edit-spellcheck-submenu](/ToDoList_Help/images/screenshots/edit-spellcheck-submenu.png)
 
-* **Task Title**
-Runs the [Spell Checker](spell-check-dialog) on the selected task's title text.
+* **Task Title**\\ Runs the [Spell Checker](spell-check-dialog) on the selected task's title text.
 
-* **Task Comments**
-<WRAP>Runs the [Spell Checker](spell-check-dialog) on the selected task's comment text.
+* **Task Comments**\\ <WRAP>Runs the [Spell Checker](spell-check-dialog) on the selected task's comment text.\\ \\ **Note**: This is currently only supported by [Simple Text Comments](simple-text-comments) and [Rich Text Comments](rich-text-comments)</WRAP>
 
-**Note**: This is currently only supported by [Simple Text Comments](simple-text-comments) and [Rich Text Comments](rich-text-comments)</WRAP>
-
-* **Active Tasklist**
-Runs the [Spell Checker](spell-check-dialog) on all the task titles of the active tasklist.
+* **Active Tasklist**\\ Runs the [Spell Checker](spell-check-dialog) on all the task titles of the active tasklist.
 
 -----
 
@@ -110,32 +103,19 @@ Copies the selected task to the Windows clipboard.
 **Copy As**  
 ![edit-copyas-submenu](/ToDoList_Help/images/screenshots/edit-copyas-submenu.png)
 
-* **Text**
-Copies the selected task to the Windows Clipboard in a formatted text format.
+* **Text**\\ Copies the selected task to the Windows Clipboard in a formatted text format.
 
-* **HTML**
-Copies the selected task to the Windows Clipboard(s) in HTML.
+* **HTML**\\ Copies the selected task to the Windows Clipboard(s) in HTML.
 
-* **Task Link**
-Copies the selected task to the Windows clipboard in the format `tdl://<task ID>`, for pasting into another task's File Link field or Comments field **within the same tasklist** to link back to the original task. 
+* **Task Link**\\ Copies the selected task to the Windows clipboard in the format `tdl://<task ID>`, for pasting into another task's File Link field or Comments field **within the same tasklist** to link back to the original task. \\ \\ **Note**: Following task links in the comments field requires the CTRL key to be pressed when you click.
 
-**Note**: Following task links in the comments field requires the CTRL key to be pressed when you click.
+* **Task Link (full)**\\ Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?<task ID>`, for creating links to tasks **in a different tasklist**.
 
-* **Task Link (full)**
-Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?<task ID>`, for creating links to tasks **in a different tasklist**.
+* **Task Dependency**\\ Copies the selected task ID to the Windows clipboard for pasting into the [Attribute Editor](ui-attrib-editor) > Dependency field, to create a dependency **within the same tasklist**. \\ \\ **Note**: This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
 
-* **Task Dependency**
-Copies the selected task ID to the Windows clipboard for pasting into the [Attribute Editor](ui-attrib-editor) > Dependency field, to create a dependency **within the same tasklist**. 
+* **Task Dependency (full)**\\ Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?<task ID>` for creating dependencies on a tasks **in another tasklist**. \\ \\ **Note**: This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
 
-**Note**: This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
-
-* **Task Dependency (full)**
-Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?<task ID>` for creating dependencies on a tasks **in another tasklist**. 
-
-**Note**: This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
-
-* **Task Path**
-This copies the full path of the selected task to the Windows clipboard.
+* **Task Path**\\ This copies the full path of the selected task to the Windows clipboard.
 
 -----
 

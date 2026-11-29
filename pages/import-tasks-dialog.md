@@ -29,8 +29,7 @@ Specifies the file of the specified format from which to import tasks. This opti
 **Windows Clipboard**  
 Specifies text of the specified format from which to import tasks. This option is disabled for Microsoft Outlook.
 
-* **Refresh**
-Reloads the text from the Windows Clipboard. Any manual change made to the text will be lost.
+* **Refresh**\\ Reloads the text from the Windows Clipboard. Any manual change made to the text will be lost.
 
 -----
 
@@ -52,11 +51,9 @@ Imports the tasks into the active tasklist at one of the following locations:
 **Merge into active tasklist**  
 Merges the imported tasks into the active tasklist.
 
-* **Match by task title**
-Looks for an existing task having the exact same name as the imported task
+* **Match by task title**\\ Looks for an existing task having the exact same name as the imported task
 
-* **Match by task ID**
-Looks for an existing task having the same ID as the imported task
+* **Match by task ID**\\ Looks for an existing task having the same ID as the imported task
 
 **Note**: Any tasks that don't match are added with new IDs.
 

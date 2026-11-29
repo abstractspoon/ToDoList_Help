@@ -21,14 +21,11 @@ It appears when you:
 
 **Select your preferred display language**  
 
-* **Language Column**
-The English name of the language.
+* **Language Column**\\ The English name of the language.
 
-* **Country Column**
-The country in which the language dialect is spoken.
+* **Country Column**\\ The country in which the language dialect is spoken.
 
-* **Completion Column**
-How finished the translation is.
+* **Completion Column**\\ How finished the translation is.
 
 -----
 

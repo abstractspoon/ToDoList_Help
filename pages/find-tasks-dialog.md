@@ -16,32 +16,19 @@ A tasklist can be searched for specific text or other data. The Find Tasks dialo
 
 ![find-tasks-bar-parts](/ToDoList_Help/images/screenshots/find-tasks-bar-parts.png)
 
-1. Docks the Find Tasks Dialog to the left edge of the Main Application Window.
- 
-2. Docks the Find Tasks Dialog to the right edge of the Main Application Window.
- 
-3. Docks the Find Tasks Dialog to the bottom edge of the Main Application Window.
- 
-4. Undocks the window (free-floating).
- 
-5. Droplist showing the active named ruleset (or '-unnamed-'), and listing all other named rulesets.
- 
-6. Clears all rules to begin a new ruleset.
- 
-7. Saves the current ruleset to the specified name and adds it to the droplist.
- 
-8. Deletes the named ruleset from the droplist.
- 
-9. Adds a new rule (row) to the active ruleset.
- 
-10. Deletes the rule (row) containing the currently selected cell.
- 
-11. Moves the rule (row) containing the currently selected cell up one place.
- 
-12. Moves the rule (row) containing the currently selected cell down one place.
- 
-13. Executes the search to update the results.
- 
+1. Docks the Find Tasks Dialog to the left edge of the Main Application Window.\\  
+2. Docks the Find Tasks Dialog to the right edge of the Main Application Window.\\  
+3. Docks the Find Tasks Dialog to the bottom edge of the Main Application Window.\\  
+4. Undocks the window (free-floating).\\  
+5. Droplist showing the active named ruleset (or '-unnamed-'), and listing all other named rulesets.\\  
+6. Clears all rules to begin a new ruleset.\\  
+7. Saves the current ruleset to the specified name and adds it to the droplist.\\  
+8. Deletes the named ruleset from the droplist.\\  
+9. Adds a new rule (row) to the active ruleset.\\  
+10. Deletes the rule (row) containing the currently selected cell.\\  
+11. Moves the rule (row) containing the currently selected cell up one place.\\  
+12. Moves the rule (row) containing the currently selected cell down one place.\\  
+13. Executes the search to update the results.\\  
 14. Opens this page
 
 -----
@@ -61,20 +48,14 @@ Specify whether or not to include:
 A ruleset comprising one or more individual rules, or groups of rules, combined using the logical operators 'and' and 'or'.
 
 * **Column 1**  
-  * **Grouping**
-The beginning or end of a subset of rules, which are evaluated separately before combining their results with other rules or groups.
- 
-  * **Attribute**
-A task attribute to be matched against a value.
+  * **Grouping**\\ The beginning or end of a subset of rules, which are evaluated separately before combining their results with other rules or groups.\\  
+  * **Attribute**\\ A task attribute to be matched against a value.
 
-* **Column 2**
-The manner (operator) in which the attribute will be matched against a value. Disabled for groups.
+* **Column 2**\\ The manner (operator) in which the attribute will be matched against a value. Disabled for groups.
 
-* **Column 3**
-The value to match against the task's attribute value. Disabled for groups.
+* **Column 3**\\ The value to match against the task's attribute value. Disabled for groups.
 
-* **Column 4**
-How to combine the rule or group with subsequent rules.
+* **Column 4**\\ How to combine the rule or group with subsequent rules.
 
 -----
 
@@ -83,15 +64,9 @@ How to combine the rule or group with subsequent rules.
 **Grid**  
 Lists all tasks matching the current ruleset. Requires the search to have been executed since the last change.
 
-* **Task**
-Shows the title of the matching task
- 
-* **What Matched**
-Shows what matched (or didn't match) to justify its inclusion.
- 
-* **Path**
-The full path to the task within the tasklist hierarchy.
- 
+* **Task**\\ Shows the title of the matching task\\  
+* **What Matched**\\ Shows what matched (or didn't match) to justify its inclusion.\\  
+* **Path**\\ The full path to the task within the tasklist hierarchy.\\  
 
 **Apply as Filter**  
 Applies the current ruleset as a filter to the active tasklist.
