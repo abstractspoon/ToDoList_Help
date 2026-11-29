@@ -40,13 +40,13 @@ The additional information needed to maintain connections and task locations is 
 	Displays a slider at the right end of the toolbar for controlling the displayed data range. See 13. below.
 
 2. Specifies which connection types to display.
-    * **Dependency *\
+    * **Dependency**\
 	Displays dependencies between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
-    * **Parent Child*\
+    * **Parent Child**\
 	Displays hierarchical relationships between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog).
-    * **Untyped*\
+    * **Untyped**\
 	Displays having no user-defined type.
-    * **<zero or more user-defined types>*\
+    * **\<zero or more user-defined types\>**\
 	Displays specific user-defined types.
 
 3. Zooms the view out to the full extents (as shown in the screenshot above).
