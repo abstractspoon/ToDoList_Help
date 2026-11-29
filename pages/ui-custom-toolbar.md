@@ -14,18 +14,17 @@ The Custom Toolbar sits to the right or below the [Main Toolbar](ui-toolbar) (de
 
 ![custom-toolbar-parts](/ToDoList_Help/images/screenshots/custom-toolbar-parts.png)
 
-| 1   | New Tasklist            | [File Menu](file-menu)    |
-|  --- | --- | --- |
-| 2   | Print Preview...        | [File Menu](file-menu)    |
-| 3   | Email Tasks             | [File Menu](file-menu)    |
-| 4   | Toggle Task Flag        | [Edit Menu](edit-menu)    |
-| 5   | Lock Task Attributes    | [Edit Menu](edit-menu)    |
-| 6   | Paste Task Attributes   | [Edit Menu](edit-menu)    |
-| 7   | Clear Filter            | [View Menu](view-menu)    |
-| 8   | Refresh Filter          | [View Menu](view-menu)    |
-| 9   | Analyse Logged Time...  | [Tools Menu](tools-menu)  |
-| 10  | Donate...               | [Help Menu](help-menu)    |
-| 11  | Check for Updates...    | [Help Menu](help-menu)    |
+1.  [File Menu](file-menu) > New Tasklist          
+2.  [File Menu](file-menu) > Print Preview...      
+3.  [File Menu](file-menu) > Email Tasks           
+4.  [Edit Menu](edit-menu) > Toggle Task Flag      
+5.  [Edit Menu](edit-menu) > Lock Task Attributes  
+6.  [Edit Menu](edit-menu) > Paste Task Attributes 
+7.  [View Menu](view-menu) > Clear Filter          
+8.  [View Menu](view-menu) > Refresh Filter        
+9.  [Tools Menu](tools-menu) > Analyse Logged Time...
+10. [Help Menu](help-menu) > Donate...             
+11. [Help Menu](help-menu) > Check for Updates...  
 
 -----
 
