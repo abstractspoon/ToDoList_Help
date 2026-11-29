@@ -1,6 +1,7 @@
 # Available Commandline Options Dialog
 
 ([Menu Bar > Help](help-menu) > Available Commandline Options).
+
 ![avail-cmdline-options-dialog](/ToDoList_Help/images/screenshots/avail-cmdline-options-dialog.png)
 
 -----
