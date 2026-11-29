@@ -53,4 +53,4 @@ See [HTML Comments > Context Menu](html-comments-context-menu) for more detail.
 [HTML Comments > Insert Link Dialog](html-comments-link-dialog)  
 [HTML Comments > Insert Table Dialog](html-comments-table-dialog)  
 
-{% include_relative includes/task-comments-see-also %}
+{% include_relative includes/task-comments-see-also.md %}
