@@ -25,9 +25,9 @@ Note that there is a Preference to "Automatically export after saving". Specifyi
 As stated above, during a Transformation, the .tdl XML file is exported to a temporary intermediate format, and XSL is then applied to that intermediate file. In v7.1 an enhancement was made which allows the .tdl file to preserve a reference to an XSL file. So if you would prefer to operate on the raw XML data you now have the option. For example, here is the top of a typical .tdl file:
 
 ```
-<?xml version="1.0" encoding="utf-16"?>
-<?xml-stylesheet type="text/xsl" href="\tasks\resources\stylesheets\mystyle.xsl"?>
-<TODOLIST PROJECTNAME="Huge Project" FILEFORMAT="11"
+\<?xml version="1.0" encoding="utf-16"?>
+\<?xml-stylesheet type="text/xsl" href="\tasks\resources\stylesheets\mystyle.xsl"?>
+\<TODOLIST PROJECTNAME="Huge Project" FILEFORMAT="11"
  EARLIESTDUEDATE="0.00000000" LASTMOD="42653.54420139"
  LASTMODSTRING="10/10/2016 1:03 PM" NEXTUNIQUEID="514"
  FILENAME="Huge.tdl" FILEVERSION="1956" APPVER="7.0.999.2">

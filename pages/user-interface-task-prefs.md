@@ -115,7 +115,7 @@ This displays the task title at the left most column and the rest of the columns
 By default ToDoList displays file links by their representative icon. This option allows you to use this field to also store raw text and not have ToDoList try to convert it to a file icon.
 
 **Set focus to tasklist whenever ToDoList is activated**  
-Moves focus the the current task view when the ToDoList is brought to the foreground via the Windows Taskbar or `<Alt> + <Tab>`.
+Moves focus the the current task view when the ToDoList is brought to the foreground via the Windows Taskbar or `\<Alt> + \<Tab>`.
 
 **Display the selected task's path in header bar**  
 In task lists with many tasks, each of which has many subtasks, it is very easy to lose track of just where you are. This option will display the path of the currently selected task in the Task Tree and List View's header.

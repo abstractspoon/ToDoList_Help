@@ -17,13 +17,13 @@ Produces reports from one or more task log files, by aggregating the individual 
 **Time Period**  
 
 * **(Period)**\
- The time period the report will cover. Choose between several predefined options or pick '<specific dates>' to specify a custom range.
+ The time period the report will cover. Choose between several predefined options or pick '\<specific dates>' to specify a custom range.
 
 * **From**\
- The period start date if '<specific dates>' was chosen.
+ The period start date if '\<specific dates>' was chosen.
 
 * **Until**\
- The period end date if '<specific dates>' was chosen.
+ The period end date if '\<specific dates>' was chosen.
 
 **Note**: The 'From/Until' fields will also reflect the predefined options albeit read-only.
 

@@ -18,10 +18,10 @@ The default is for a task to occur only once ie. No repetition.
 
 ![recurring-daily-dialog](/ToDoList_Help/images/screenshots/recurring-daily-dialog.png)
 
-**Every** `<interval>` **days**  
+**Every** `\<interval>` **days**  
 Task repeats after the specified interval in days.
 
-**Every** `<interval>` **weekdays**  
+**Every** `\<interval>` **weekdays**  
 Task repeats after the specified interval in weekdays. ie. The task skips over 'weekend' days as defined in the Preferences.
 
 **Every weekday**  
@@ -33,10 +33,10 @@ Task repeats every weekday as defined in the Preferences. This is equivalent to 
 
 ![recurring-weekly-dialog](/ToDoList_Help/images/screenshots/recurring-weekly-dialog.png)
 
-**Every** `<interval>` **weeks**  
+**Every** `\<interval>` **weeks**  
 Task repeats after the specified interval in days.
 
-**Every** `<interval>` **weeks on** `<days of week>`  
+**Every** `\<interval>` **weeks on** `\<days of week>`  
 Task repeats on the specified days of the week, after the specified interval in weeks.
 
 -----
@@ -45,13 +45,13 @@ Task repeats on the specified days of the week, after the specified interval in 
 
 ![recurring-monthly-dialog](/ToDoList_Help/images/screenshots/recurring-monthly-dialog.png)
 
-**Every** `<interval>` **months**  
+**Every** `\<interval>` **months**  
 Task repeats after the specified interval in months.
 
-**Day** `<1-31>` **of every** `<interval>` **months**  
+**Day** `\<1-31>` **of every** `\<interval>` **months**  
 Task repeats on the specified day of the month, after the specified interval in months.
 
-**The** `<first/second/third/fourth/fifth> <Monday-Sunday>` **of every** `<interval>` **months**  
+**The** `\<first/second/third/fourth/fifth> \<Monday-Sunday>` **of every** `\<interval>` **months**  
 Task repeats on the specified day of the week, after the specified interval in months.
 
 -----
@@ -60,20 +60,20 @@ Task repeats on the specified day of the week, after the specified interval in m
 
 ![recurring-yearly-dialog](/ToDoList_Help/images/screenshots/recurring-yearly-dialog.png)
 
-**Every** `<interval>` **years**  
+**Every** `\<interval>` **years**  
 Task repeats after the specified interval in years.
 
-**Every** `<January-December> <1-31>`  
+**Every** `\<January-December> \<1-31>`  
 Task repeats on the specified day of the year, every year.
 
-**The** `<first/second/third/fourth/fifth> <Monday-Sunday>` **of** `<January-December>`  
+**The** `\<first/second/third/fourth/fifth> \<Monday-Sunday>` **of** `\<January-December>`  
 Task repeats on the specified day of the week, of the specified month of the year, every year.
 
 -----
 
 ### Common Fields
 
-**End after** `<interval>` **occurrences**  
+**End after** `\<interval>` **occurrences**  
 Task stops repeating after the specified number of completions.
 
 **Calculate next occurrence**  

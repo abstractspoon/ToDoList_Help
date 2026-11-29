@@ -19,7 +19,7 @@ Creates very simple tables.
 Specifies the initial number of rows in the table.
 
 
-**Note**: New rows can be added (or inserted) by clicking outside the table for a specific row and pressing the `<Enter>` key.  
+**Note**: New rows can be added (or inserted) by clicking outside the table for a specific row and pressing the `\<Enter>` key.  
 
 **Note**: Rows can be resized by dragging vertically on the row separators.
 

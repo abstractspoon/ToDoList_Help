@@ -91,10 +91,10 @@ The following graphs are available:
  Displays each task as a vertical bar, whose ends are two related attribute values.
 
 * **Due/Completion Dates**\
- Displays 'Completion > Due' in a different colour to 'Completion <= Due'.
+ Displays 'Completion > Due' in a different colour to 'Completion \<= Due'.
 
 * **Estimated/Spent Days**\
- Displays 'Spent > Estimate' in a different colour to 'Spent <= Estimate'.
+ Displays 'Spent > Estimate' in a different colour to 'Spent \<= Estimate'.
 
 -----
 

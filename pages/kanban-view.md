@@ -21,12 +21,12 @@ This view provides a horizontally scrolling multi-column interface for partition
  Specifies an optional task attribute from grouping within the same column. Similar to grouping in the [List View]].\
   
 3. **Options**
-| Hide <none> group     | TODO |
+| Hide \<none> group     | TODO |
 |  --- | --- |
 | Hide empty columns    | TODO |
 | Hide parent tasks     | TODO |
 | Hide subtasks         | TODO |
-| Sort <none> group below other groups| TODO |
+| Sort \<none> group below other groups| TODO |
 | Sort groups ascending | TODO|
 
 1. Opens the [Kanban Preferences Dialog](kanban-view-prefs-dialog).\

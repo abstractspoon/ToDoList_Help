@@ -11,23 +11,23 @@ Commands can also be executed as a [User-Defined Tool](user-defined-tools) (UDT)
 
 As with most Windows programs that support options (also called "switches", like a light on/off switch), the pattern to follow is:
 
-`X:\path\to\executable\ToDoList.exe -a valuea -b "value b" -tid 000 <filepath>`
+`X:\path\to\executable\ToDoList.exe -a valuea -b "value b" -tid 000 \<filepath>`
 
 In all of these examples, a value must be enclosed in quotes if it contains a space, otherwise quotes are not necessary.
 
 The filepath to the affected tasklist .tdl file should be specified at the beginning or end of the command, either will work. However, if the filepath follows a sequence of values it will be included in those values, so the filepath should be first. Example:
 
-`X:\path\to\executable\ToDoList.exe -tid 123 -c category1 category2 <filepath>`
+`X:\path\to\executable\ToDoList.exe -tid 123 -c category1 category2 \<filepath>`
 
 That results in three categories on the current tasklist, the third is the filepath. Instead use this format to get two categories on the specified tasklist:
 
-`X:\path\to\executable\ToDoList.exe <filepath> -tid 123 -c category1 category2`
+`X:\path\to\executable\ToDoList.exe \<filepath> -tid 123 -c category1 category2`
 
 In Windows, switches can be in upper-case or lower-case, it doesn't matter.  In Linux, switches may need to be in lower-case.
 
 ## Specifying the tasklist and task
 
-When ToDoList is executed from a command-line: If the application is not open it is opened. If the application is already open, the most recent active/existing instance is used. (See [Multiple Instances](multiple-instances).) The  <filepath>  parameter *must* be used when sending a command to a list or task, or the command will transparently fail. (The  <filepath>  does not need to be specified in a shortcut when re-opening a collection of tasklists, as the .ini file includes the list of tasklists to open. A command targeting a list or task without a filepath will always open a new instance of the application but it won't do anything.) If the specified tasklist is not already open it will be opened and this becomes the currently selected tasklist. If the -tid switch is used, the indicated task then becomes the currently selected task, otherwise the currently selected task will be operated on.
+When ToDoList is executed from a command-line: If the application is not open it is opened. If the application is already open, the most recent active/existing instance is used. (See [Multiple Instances](multiple-instances).) The  \<filepath>  parameter *must* be used when sending a command to a list or task, or the command will transparently fail. (The  \<filepath>  does not need to be specified in a shortcut when re-opening a collection of tasklists, as the .ini file includes the list of tasklists to open. A command targeting a list or task without a filepath will always open a new instance of the application but it won't do anything.) If the specified tasklist is not already open it will be opened and this becomes the currently selected tasklist. If the -tid switch is used, the indicated task then becomes the currently selected task, otherwise the currently selected task will be operated on.
 
 ## Shortcuts
 
@@ -50,46 +50,46 @@ To modify the command-line used by that shortcut:
 
 |Switch|Value|Description|
 |  --- | --- | --- |
-|[-ab](#-ab)| <alloc by> |Sets the 'Allocated By' for the currently selected task|
-|[-at](#-at)| <alloc to> |Modifies the 'Allocated To(s)' for the currently selected task|
-|[-bid](#-bid)| <id> |Specifies the sibling task after which to create the new task|
-|[-c](#-c)| <categories> |Modifies the 'Category(s)' for the currently selected task|
-|[-cd](#-cd)| <date [time]> |Modifies the 'Completion Date' (and optionally the time) for the currently selected task|
-|[-cm](#-cm)| <comments> |Sets the 'Comments' for the currently selected task|
-|[-cmd](#-cmd)| <id> |Sends the specified command to ToDoList's main window|
-|[-copy](#-copy)| <attrib1> <attrib2> |Copies the value for 'attrib1' to 'attrib2' for the currently selected task|
-|[-cs](#-cs)| <cost> |Modifies the 'Cost' for the currently selected task|
-|[-ct](#-ct)| <time> |Modifies the 'Completion Time' for the currently selected task|
-|[-dp](#-dp)| <id> |Sets the 'Dependency(s)' for the currently selected task|
-|[-dd](#-dd)| <date [time]> |Modifies the 'Due Date' (and optionally the time) for the currently selected task|
-|[-dt](#-dt)| <time> |Modifies the 'Due Time' for the currently selected task|
-|[-f](#-f)| %%<path2> [ | <p3> | <p4> ]%% |Allows additional tasklists to be opened|
-|[-fr](#-fr)| <path> |Sets the 'File Link' for the currently selected task|
+|[-ab](#-ab)| \<alloc by> |Sets the 'Allocated By' for the currently selected task|
+|[-at](#-at)| \<alloc to> |Modifies the 'Allocated To(s)' for the currently selected task|
+|[-bid](#-bid)| \<id> |Specifies the sibling task after which to create the new task|
+|[-c](#-c)| \<categories> |Modifies the 'Category(s)' for the currently selected task|
+|[-cd](#-cd)| \<date [time]> |Modifies the 'Completion Date' (and optionally the time) for the currently selected task|
+|[-cm](#-cm)| \<comments> |Sets the 'Comments' for the currently selected task|
+|[-cmd](#-cmd)| \<id> |Sends the specified command to ToDoList's main window|
+|[-copy](#-copy)| \<attrib1> \<attrib2> |Copies the value for 'attrib1' to 'attrib2' for the currently selected task|
+|[-cs](#-cs)| \<cost> |Modifies the 'Cost' for the currently selected task|
+|[-ct](#-ct)| \<time> |Modifies the 'Completion Time' for the currently selected task|
+|[-dp](#-dp)| \<id> |Sets the 'Dependency(s)' for the currently selected task|
+|[-dd](#-dd)| \<date [time]> |Modifies the 'Due Date' (and optionally the time) for the currently selected task|
+|[-dt](#-dt)| \<time> |Modifies the 'Due Time' for the currently selected task|
+|[-f](#-f)| %%\<path2> [ | \<p3> | \<p4> ]%% |Allows additional tasklists to be opened|
+|[-fr](#-fr)| \<path> |Sets the 'File Link' for the currently selected task|
 |[-g](#-g)| |Enable Logging|
 |[-h](#-h), -help, -?| |Message box with this information|
-|[-i](#-i)| <inipath> |Specifies an alternative settings file path|
-|[-l](#-l)| <task-link> |Opens the specified tasklist and selects the specified task|
-|[-m](#-m)| <filepath> |Imports the specified file|
-|[-md](#-md)| <date [time]> |Sets the 'Creation Date' (and optionally the time) of the newly created task|
-|[-nt](#-nt)| <title> |Creates a new task in the active tasklist with the specified title|
-|[-p](#-p)| <priority> |Modifies the 'Priority' for the currently selected task|
-|[-pc](#-pc)| <0-100> |Modifies the '%Complete' for the currently selected task|
-|[-pid](#-pid)| <id> |Specifies the parent task in which to create the new task|
-|[-r](#-r)| <risk> |Sets the 'Risk' for the currently selected task|
-|[-s](#-s)| <status> |Sets the 'Status' for the currently selected task|
-|[-sd](#-sd)| <date [time]> |Modifies the 'Start Date'(and optionally the time) for the currently selected task|
+|[-i](#-i)| \<inipath> |Specifies an alternative settings file path|
+|[-l](#-l)| \<task-link> |Opens the specified tasklist and selects the specified task|
+|[-m](#-m)| \<filepath> |Imports the specified file|
+|[-md](#-md)| \<date [time]> |Sets the 'Creation Date' (and optionally the time) of the newly created task|
+|[-nt](#-nt)| \<title> |Creates a new task in the active tasklist with the specified title|
+|[-p](#-p)| \<priority> |Modifies the 'Priority' for the currently selected task|
+|[-pc](#-pc)| \<0-100> |Modifies the '%Complete' for the currently selected task|
+|[-pid](#-pid)| \<id> |Specifies the parent task in which to create the new task|
+|[-r](#-r)| \<risk> |Sets the 'Risk' for the currently selected task|
+|[-s](#-s)| \<status> |Sets the 'Status' for the currently selected task|
+|[-sd](#-sd)| \<date [time]> |Modifies the 'Start Date'(and optionally the time) for the currently selected task|
 |[-si](#-si)| |Save intermediate file|
-|[-st](#-st)| <time> |Modifies the 'Start Time' for the currently selected task|
-|[-te](#-te)| <hrs> |Sets the 'Time Estimate' for the currently selected task|
-|[-tg](#-tg)| <tags> |Sets the 'Tag(s)' for the currently selected task|
-|[-tid](#-tid)| <id> |Selects the task in the active tasklist|
-|[-ts](#-ts)| <hrs> |Modifies the 'Time Spent' for the currently selected task|
-|[-tv](#-tv)| <version> |Sets the 'Version' for the currently selected task|
+|[-st](#-st)| \<time> |Modifies the 'Start Time' for the currently selected task|
+|[-te](#-te)| \<hrs> |Sets the 'Time Estimate' for the currently selected task|
+|[-tg](#-tg)| \<tags> |Sets the 'Tag(s)' for the currently selected task|
+|[-tid](#-tid)| \<id> |Selects the task in the active tasklist|
+|[-ts](#-ts)| \<hrs> |Modifies the 'Time Spent' for the currently selected task|
+|[-tv](#-tv)| \<version> |Sets the 'Version' for the currently selected task|
 |[-v](#-v)| |Forces ToDoList to startup visible regardless of its last saved state|
 |[-x](#-x)| |Turns off password prompting except when first loading an encrypted tasklist|
-|[-xid](#-xid)| <ext_id> |Sets the 'external ID' for the currently selected task|
+|[-xid](#-xid)| \<ext_id> |Sets the 'external ID' for the currently selected task|
 |[-z](#-z)| |Move settings into tasklists|
-| | <filepath>|Opens/selects the specified tasklist|
+| | \<filepath>|Opens/selects the specified tasklist|
 
 ## Details
 
@@ -272,9 +272,9 @@ If todolist.exe is run without the -i option, the default .ini file is used, and
 
 If the -i option is used, the tasklists from the specified .ini are used.
 
-If only one tasklist is required, the  <filepath>  spec parameter can be used. The  <filepath>  is really the value associated with a default -f switch, so a single -f with a filepath is the same as a single  <filepath>  with no switch.
+If only one tasklist is required, the  \<filepath>  spec parameter can be used. The  \<filepath>  is really the value associated with a default -f switch, so a single -f with a filepath is the same as a single  \<filepath>  with no switch.
 
-With the -f switch, two or more .tdl tasklists can be specified. While a single  <filepath>  doesn't require the -f switch, all other lists must be preceded by the -f switch. When opening more than one tasklist file, it's advisable to be consistent and use the -f switch for all files.
+With the -f switch, two or more .tdl tasklists can be specified. While a single  \<filepath>  doesn't require the -f switch, all other lists must be preceded by the -f switch. When opening more than one tasklist file, it's advisable to be consistent and use the -f switch for all files.
 
 For example:    
 `todolist "c:\path\list1.tdl" -f "c:\path\list2.tdl"`  
@@ -459,7 +459,7 @@ A number of days can be added or subtracted to the date field by appending a + o
 
 When using the Transform functionality, a new XML tasklist file is created which is a subset of the currently selected list. This subset is filtered and sorted as required. The .xslt transform is then run against this intermediate file, and then the file is deleted. It's often helpful to see this temporary file to diagnose issues in a transformation. The -si switch will cause any transform-generated temporary tasklists to be saved to your Temp folder so that you can inspect them.
 
-To see this file, after setting the -si option, opening the application, and doing a transform: In the Windows Explorer address bar, type "%temp%" and press the `<Enter>` key to open the folder. There you should find `nameOfYourTasklist.intermediate.txt`. You can also find this from `C:\Users\yourname\AppData\Local\Temp`.
+To see this file, after setting the -si option, opening the application, and doing a transform: In the Windows Explorer address bar, type "%temp%" and press the `\<Enter>` key to open the folder. There you should find `nameOfYourTasklist.intermediate.txt`. You can also find this from `C:\Users\yourname\AppData\Local\Temp`.
 
 ### -st
 

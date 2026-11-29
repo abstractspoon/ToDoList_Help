@@ -25,10 +25,10 @@ AddLoggedTimeUnits=72
 ## INI file location
 
 Most users don't care about the contents of the file, only its location. For a new installation, the default configuration file is ToDoList.ini, in the root folder along with the .exe and .dll files. At startup, the ToDoList.exe tests to see if its folder location is writable by trying to create a temporary file. If the folder is **not** writable then the .ini file will be saved to  
-**C:\Users\<user>\Application Data\Abstractspoon\ToDoList**
+**C:\Users\\<user>\Application Data\Abstractspoon\ToDoList**
 
 Some users save ToDoList into the Program Files folder, but this is not recommended. Depending on how the application is being run and system-specific permissions settings, Windows may transparently save the file to a different folder:  
-**C:\Users\<user>\AppData\Local\VirtualStore\Program Files (x86)\ToDoList**
+**C:\Users\\<user>\AppData\Local\VirtualStore\Program Files (x86)\ToDoList**
 
 That can be confusing. The reason for this is that Windows is a multi-user environment, and most configuration data is unique per-user. So apps should never write configuration data to the one and only "Program Files" path because that's shared by all users. However, installing ToDoList under Program Files is a choice made by individuals (and completely understood) but as seen here there are technical consequences for that decision. To help with this common problem, Microsoft made it so that when an individual user runs an app that tries to save configuration data in the Program Files path, it may (depending on permissions) transparently save the file under the AppData VirtualStore folder. That avoids a collision of different user settings, and while useful, it's also confusing to those of us who just have one person per system.
 

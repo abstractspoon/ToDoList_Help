@@ -20,7 +20,7 @@ New attributes always get added to the bottom of the list. Next to the New/Edit/
 
 When you create a new attribute, the cursor goes to the Attribute Label field. This is the text that displays in the labels in the grid and edit area.
 
-**TIP** After entering the label for a new attribute, hit the `<Enter>` key to enter details. If you use Tab the cursor will move to the top label.
+**TIP** After entering the label for a new attribute, hit the `\<Enter>` key to enter details. If you use Tab the cursor will move to the top label.
 
 All custom fields display in the grid and in edit fields. This cannot be changed.
 

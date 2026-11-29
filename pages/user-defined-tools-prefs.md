@@ -34,7 +34,7 @@ Allows the configuration of up to 50 tools, each of which can run an external sc
 ### Grid
 
 **Tool Name Column**  
-Specified the identifying name of the tool used in the [Tools Menu](tools-menu) and toolbar tooltips. This name can be edited via its toolbar item, by single-clicking an already selected tool name, or by pressing `<F2>` when the selected item has the focus.
+Specified the identifying name of the tool used in the [Tools Menu](tools-menu) and toolbar tooltips. This name can be edited via its toolbar item, by single-clicking an already selected tool name, or by pressing `\<F2>` when the selected item has the focus.
 
 **File Path Column**  
 Displays the path to the tool as specified below.

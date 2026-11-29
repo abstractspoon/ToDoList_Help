@@ -17,7 +17,7 @@ Specifies the task within which the new subtask will be created.
 **Task List**  
 Specifies the task to be used as the new subtask's parent. The list selection is initialised to the active view's selection.
 
-Begin typing and the list will scroll to select the first matching task. Navigate multiple matching tasks using `<F3>` and `<Shift>+<F3>`.
+Begin typing and the list will scroll to select the first matching task. Navigate multiple matching tasks using `\<F3>` and `\<Shift>+\<F3>`.
 
 Previously selected tasks (within the current session) appear at the top of the list for convenience.
 

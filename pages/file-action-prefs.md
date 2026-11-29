@@ -97,7 +97,7 @@ This allows you to specify a person's name so that, for instance, you only get n
 
 Backup is a crucial part of any software's operation. ToDoList's backup occurs whenever a tasklist is saved. More specifically, the .tdl file already on disk is copied **before** the recently edited .tdl file is saved. The name of backups takes the following format:
 
-`<tasklist name>.<version>.<date_time>.<extension>`
+`\<tasklist name>.\<version>.\<date_time>.\<extension>`
 
 eg. `Testing.6_9_6_0.2015-08-18_22-35-35.tdl`
 
@@ -144,7 +144,7 @@ A save is performed before a [User-Defined Tool](user-defined-tools) is executed
 Select this option if you want to auto-generate a web page or other type of report whenever you save changes to your tasklist.
 
 * **HTML format**\
- An HTML rendering of the tasklist is saved to the tasklist folder as <tasklist name>.html. (See **Export to folder** below.)\
+ An HTML rendering of the tasklist is saved to the tasklist folder as \<tasklist name>.html. (See **Export to folder** below.)\
   
   * **Use the following stylesheet**\
  This allows an XSLT translation to be applied to the data to customize the report format.
