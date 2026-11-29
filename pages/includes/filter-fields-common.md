@@ -10,7 +10,7 @@ eg. from viewing **All** Tasks to just viewing **Incomplete** Tasks.
 
 Match any task having the specified text somewhere in its title. eg. Typing 'fix' would match with 'fix', 'suffix', 'fixed' and 'fixing'.
 
-Note: You can also have this text matched against a task's comments or indeed any text attribute via the [Filtering Preferences](../user-interface-gen-prefs).
+Note: You can also have this text matched against a task's comments or indeed any text attribute via the [Filtering Preferences](/ToDoList_Help/pages/user-interface-gen-prefs).
 
 -----
 
