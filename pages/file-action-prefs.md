@@ -97,7 +97,7 @@ This allows you to specify a person's name so that, for instance, you only get n
 
 Backup is a crucial part of any software's operation. ToDoList's backup occurs whenever a tasklist is saved. More specifically, the .tdl file already on disk is copied **before** the recently edited .tdl file is saved. The name of backups takes the following format:
 
-`\<tasklist name\>.\<version\>.\<date_time\>.\<extension\>`
+`<tasklist name>.<version>.<date_time>.<extension>`
 
 eg. `Testing.6_9_6_0.2015-08-18_22-35-35.tdl`
 
