@@ -16,7 +16,15 @@
         <ul class="sublist">
             {%- for subitem in item.sublist %}
             <li><a href="{{ subitem.link }}">{{ subitem.name }}</a></li>
-            {%- endfor %}
+                {% if item.sublist %}
+                <ul class="sublist">
+                    {%- for subitem in item.sublist %}
+                    <li><a href="{{ subitem.link }}">{{ subitem.name }}</a></li>
+                    {%- endfor %}
+                </ul>
+                {% endif %}            
+             </li>
+           {%- endfor %}
         </ul>
         {% endif %}
     </li>
