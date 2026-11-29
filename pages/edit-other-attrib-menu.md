@@ -42,18 +42,18 @@ Increases the selected tasks' % completion by 5% up to a maximum of 100%.
 Decreases the selected tasks' % completion by 5% to a minimum of 0%.
 
 **Adjust Task % Completion to Match Today's Date**  
-Sets the % completion to be equal to '(Today - Start Date) / (Due Date - Start Date).
+Sets the % completion to be equal to `(Today - Start Date) / (Due Date - Start Date)`.
 
 -----
 
 **Set Task Priority**  
-Sets the selected tasks' priority to None (no priority) or between 0 (lowest) and 10 (highest). See [Priority and Risk](priority-and-risk).
+Sets the selected tasks' priority to `<none>` (no priority) or between 0 (lowest) and 10 (highest). See [Priority and Risk](priority-and-risk).
 
 **Increment Task Priority**  
 Increases the selected tasks' priority by 1 up to a maximum of 10
 
 **Decrement Task Priority**  
-Decreases the selected tasks' priority by 1 to a minimum of 0 and then None.
+Decreases the selected tasks' priority by 1 to a minimum of 0 and then `<none>'.
 
 -----
 
@@ -70,8 +70,8 @@ This is used to shift (offset) the Start Date, Due Date, and/or Completion Date 
 
 **Offset Task Start/Dues Dates Forwards by**
 **Offset Task Start/Dues Dates Backward by**  
+Moves the selected task's Start and Due dates forward or backwards by the specified amount.
 ![offset-task-dates-submenu](/ToDoList_Help/images/screenshots/offset-task-dates-submenu.png)  
-Moves the selected task's Start and Due dates forward or backwards by 1 day, weekday, week, month, or year.
 
 -----
 
