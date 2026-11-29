@@ -30,9 +30,8 @@ Does not support:
 ![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)  
 
 1. Specifies the horizontal scale of the right-hand pane.
-2. Specifies the snapping mode when dragging in the right-hand pane.
+2. Specifies the snapping mode when dragging in the right-hand pane.  
 | Day         | Restricts dragging to day boundaries |
-|  --- | --- |
 | Half-day    | Restricts dragging to day and half-day boundaries |
 | Week        | Restricts dragging to week boundaries |
 | No snapping | Applies no snapping when dragging |
