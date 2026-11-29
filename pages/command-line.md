@@ -27,10 +27,7 @@ In Windows, switches can be in upper-case or lower-case, it doesn't matter.  In 
 
 ## Specifying the tasklist and task
 
-When ToDoList is executed from a command-line: If the application is not open it is opened. If the application is already open, the most recent active/existing instance is used. (See [Multiple Instances](multiple-instances).) The  
-
-```
-  parameter *must* be used when sending a command to a list or task, or the command will transparently fail. (The  <filepath>  does not need to be specified in a shortcut when re-opening a collection of tasklists, as the .ini file includes the list of tasklists to open. A command targeting a list or task without a filepath will always open a new instance of the application but it won't do anything.) If the specified tasklist is not already open it will be opened and this becomes the currently selected tasklist. If the -tid switch is used, the indicated task then becomes the currently selected task, otherwise the currently selected task will be operated on.
+When ToDoList is executed from a command-line: If the application is not open it is opened. If the application is already open, the most recent active/existing instance is used. (See [Multiple Instances](multiple-instances).) The `<filepath>`  parameter *must* be used when sending a command to a list or task, or the command will transparently fail. (The  <filepath>  does not need to be specified in a shortcut when re-opening a collection of tasklists, as the .ini file includes the list of tasklists to open. A command targeting a list or task without a filepath will always open a new instance of the application but it won't do anything.) If the specified tasklist is not already open it will be opened and this becomes the currently selected tasklist. If the -tid switch is used, the indicated task then becomes the currently selected task, otherwise the currently selected task will be operated on.
 
 
 ===== Shortcuts=====
@@ -369,9 +366,7 @@ The ini full path follows the -i option. The file name does not need to be the d
 
 This option also brings application window to the foreground.
 
-There are two types of task link both of which **must** be prefixed by the TDL protocol <code>tdl://
-```
-
+There are two types of task link both of which **must** be prefixed by the TDL protocol `tdl://`
 
 1. Specify only the ID of the task to be selected in the currently active tasklist.
 
