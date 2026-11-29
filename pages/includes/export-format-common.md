@@ -1,4 +1,4 @@
-![export_formats](images/screenshots/export_formats.png)
+![export_formats](/ToDoList_Help/images/screenshots/export_formats.png)
 
 * [FreeMind (.mm)](/ToDoList_Help/pages/impexp-freemind)
 * [GanttProject (.gan)](/ToDoList_Help/pages/impexp-ganttproject)

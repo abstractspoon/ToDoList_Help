@@ -1,4 +1,4 @@
-![replace-in-comments-dialog](images/screenshots/replace-in-comments-dialog.png)
+![replace-in-comments-dialog](/ToDoList_Help/images/screenshots/replace-in-comments-dialog.png)
 
 -----
 

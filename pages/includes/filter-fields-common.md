@@ -2,7 +2,7 @@
 
 This droplist provides a set of simple built-in filters for quickly transitioning between broad sets of tasks.\
 eg. from viewing **All** Tasks to just viewing **Incomplete** Tasks.  
-![default_filters](images/screenshots/default_filters.png)
+![default_filters](/ToDoList_Help/images/screenshots/default_filters.png)
 
 -----
 

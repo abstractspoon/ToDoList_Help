@@ -1,4 +1,4 @@
-![find-in-comments-dialog](images/screenshots/find-in-comments-dialog.png)
+![find-in-comments-dialog](/ToDoList_Help/images/screenshots/find-in-comments-dialog.png)
 
 -----
 
