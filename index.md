@@ -1,4 +1,4 @@
-# ToDoList Online Documentation
+# Welcome
 
 Welcome to the online documentation for ToDoList © AbstractSpoon Software.
 
