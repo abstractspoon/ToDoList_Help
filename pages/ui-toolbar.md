@@ -37,7 +37,9 @@ Stretches the full width of the [Application Main Window](ui-main-window) immedi
 23. [Help Menu](help-menu) > Online Help                   
 
 **Note**: If you forget the purpose of any toolbar button just hover your mouse over the button and an explanatory tooltip will appear.  
+
 **Note**: You can hide the Main Toolbar by deselecting '[Menu Bar > View](view-menu) > Bar Visibility > Main Toolbar'.
+
 -----
 
 ### See Also
