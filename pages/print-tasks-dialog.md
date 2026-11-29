@@ -10,11 +10,10 @@
 
 Provides options for printing the active tasklist (with or without preview).
 
-<WRAP info>
-ToDoList uses uses an embedded instance of Internet Explorer for all its printing functionality.  
+**Note**: ToDoList uses uses an embedded instance of Internet Explorer for all its printing functionality.  
 
 This is achieved by first converting the active tasklist to HTML, and then passing it to Internet Explorer.  
-</WRAP>
+
 
 -----
 

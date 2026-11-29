@@ -10,9 +10,8 @@
 
 This comments type presents as a simple text editor, and stores comments in [Markdown Format](https://en.wikipedia.org/wiki/Markdown), which is plain text with embedded formatting codes.
 
-<WRAP info>
 **Note**: This plugin uses the excellent 3rd-party [Markdig](https://www.nuget.org/packages/Markdig) component to render the markdown to HTML.
-</WRAP>
+
 
 ### Left (or Top) Pane
 

@@ -14,9 +14,8 @@ Does not support:
 * Editing task attributes, directly or indirectly.
 * Changing the task hierarchy.
 
-<WRAP important>
-This view does not support undo; all edits are immediately written to the log file. Take Care.
-</WRAP>
+**Note**: This view does not support undo; all edits are immediately written to the log file. Take Care.
+
 
 -----
 
@@ -48,7 +47,7 @@ This view does not support undo; all edits are immediately written to the log fi
 
 **Dragging the middle of a log entry**\
  Dragging an entry anywhere other than its ends will move the entire entry without changing its duration.  
-<WRAP indent>**Note**: An entry can also be dragged horizontally to another day (column).</WRAP>
+**Note**: An entry can also be dragged horizontally to another day (column).
 
 **Double-clicking a log entry**\
  Double-clicking an entry will open the [Edit Log Entry Dialog](logged-time-view-edit-entry-dialog).

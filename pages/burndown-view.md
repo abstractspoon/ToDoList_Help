@@ -23,7 +23,7 @@ Does not support:
 ![burndown-view-bar-parts](/ToDoList_Help/images/screenshots/burndown-view-bar-parts.png)  
 
 1. Specifies the graph to display. See [Active Graph](#active_graph) below for more information.
-2. Specifies an option to enhance/style the active graph.<WRAP>
+2. Specifies an option to enhance/style the active graph.
 | Time Series             | 7 Day Rolling Average   | Displays a dotted line representing an average of the previous 7 days at every data point.         |
 |  --- | --- | --- |
 |                         | 30 Day Rolling Average  | Displays a dotted line representing an average of the previous 30 days at every data point.        |
@@ -34,7 +34,7 @@ Does not support:
 |                         | Doughnut Style          | Displays data as a pie chart but with a blank centre.  |
 |                         | Line Style              | Displays data as a filled line graph.                                          |
 |                         | Pie Style               | Displays data as a pie chart.                          |
-</WRAP>
+
 1. Opens the [Graphs Preferences Dialog](burndown-view-prefs-dialog).
 2. Opens this page.
 3. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.

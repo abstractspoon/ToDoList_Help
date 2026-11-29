@@ -8,9 +8,8 @@
 
 This comments type presents as an advanced text editor, and stores comments in [Rich Text Format](https://en.wikipedia.org/wiki/Rich_Text_Format), also used by the [Microsoft WordPad](https://en.wikipedia.org/wiki/WordPad) application.
 
-<WRAP info>
-This plugin is based on excellent work by Johan Rosengren and Iain Clarke, originally published on [CodeProject](https://en.wikipedia.org/wiki/CodeProject).
-</WRAP>
+**Note**: This plugin is based on excellent work by Johan Rosengren and Iain Clarke, originally published on [CodeProject](https://en.wikipedia.org/wiki/CodeProject).
+
 
 -----
 

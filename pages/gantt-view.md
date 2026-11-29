@@ -30,13 +30,13 @@ Does not support:
 ![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)  
 
 1. Specifies the horizontal scale of the right-hand pane.
-2. Specifies the snapping mode when dragging in the right-hand pane.<WRAP>
+2. Specifies the snapping mode when dragging in the right-hand pane.
 | Day         | Restricts dragging to day boundaries |
 |  --- | --- |
 | Half-day    | Restricts dragging to day and half-day boundaries |
 | Week        | Restricts dragging to week boundaries |
 | No snapping | Applies no snapping when dragging |
-</WRAP>
+
 1. Scrolls 'Today' into view.
 2. Opens the [Create Task Dependency Dialog](gantt-view-new-depends-dialog) for creating a new dependency between two tasks.
 3. Opens the [Edit Task Dependency Dialog](gantt-view-edit-depends-dialog).
@@ -60,16 +60,16 @@ Does not support:
 **Dragging the ends of a task**\
  Dragging the ends will adjust the task's start or due date, effectively changing its duration.
 
-<WRAP indent>
+
 **Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
-</WRAP>
+
 
 **Dragging the centre of a task**\
  Dragging a task anywhere other than its ends will move the entire task without changing its duration.
 
-<WRAP indent>
+
 **Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
-</WRAP>
+
 
 **Right-clicking on a task**\
  Right-clicking a task will display the application-provided [Task Context Menu](task-context-menu) with more editing opportunities.

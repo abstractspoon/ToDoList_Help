@@ -40,12 +40,12 @@ This field shows the key sequence currently associated with the selected menu it
 **Type new shortcut key**  
 To change (or add) the keyboard shortcut for the currently selected menu item, move the focus to this field and type the shortcut you want.
 
-<WRAP indent>**Note**: Once you have typed a new shortcut ToDoList will show you if the chosen shortcut is already assigned to another menu item. If it is and you choose to reassign it then the original assignment will be removed.</WRAP>
+**Note**: Once you have typed a new shortcut ToDoList will show you if the chosen shortcut is already assigned to another menu item. If it is and you choose to reassign it then the original assignment will be removed.
 
 **Assign**  
 Click this button to assign your new shortcut to the menu item.
 
-<WRAP indent>**Note**: If you make a mistake or decide that you don't want to apply the modified shortcuts, simply click the `<Backspace>` key to erase the shortcut and re-click 'Assign'. Alternatively, just `<Cancel>` out of the Preferences dialog.</WRAP>
+**Note**: If you make a mistake or decide that you don't want to apply the modified shortcuts, simply click the `<Backspace>` key to erase the shortcut and re-click 'Assign'. Alternatively, just `<Cancel>` out of the Preferences dialog.
 
 **Show menu item IDs**  
 This option displays the internal numeric value of the menu command after the item name, and is helpful when you want to use the `-cmd` commandline option to execute a menu command from a script or a [User Defined Tool](user-defined-tools).

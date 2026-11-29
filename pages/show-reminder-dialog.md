@@ -10,11 +10,10 @@
 
 Displays notifications whenever a [task reminder](set-task-reminder-dialog) is triggered.
 
-<WRAP important>
-This dialog does not have an explicit 'Close' button.
+**Note**: This dialog does not have an explicit 'Close' button.
 
 Use the ![minwin](/ToDoList_Help/images/buttons/minwin.png) or ![closewin](/ToDoList_Help/images/buttons/closewin.png) title bar buttons to minimise or close the dialog.
-</WRAP>
+
 
 -----
 

@@ -19,9 +19,9 @@ Checks the spelling of words against a dictionary of correct spellings.
 **Active Dictionary**  
 Specifies a dictionary against which to check spelling correctness.
 
-<WRAP indent>
+
 Before you can use the spell checker for the first time you will need to download a suitable dictionary.
-</WRAP>
+
 
 * **Download More Dictionaries**\
  Navigates to https://github.com/abstractspoon/ToDoList_Downloads/tree/master/Dictionaries where more 40 dictionaries can be downloaded.

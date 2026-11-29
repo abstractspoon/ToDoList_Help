@@ -22,9 +22,8 @@ Does not support:
 * Changing the task hierarchy.
 * Completion checkboxes.
 
-<WRAP info>
 The additional information needed to maintain connections and task locations is stored as private metadata on each task, and is not accessible either to the application or to other views.
-</WRAP>
+
 
 -----
 
@@ -32,19 +31,19 @@ The additional information needed to maintain connections and task locations is 
 
 ![evidence-board-view-bar-parts](/ToDoList_Help/images/screenshots/evidence-board-view-bar-parts.png)  
 
-1. Provides options for configuring the Evidence Board View. <WRAP>
+1. Provides options for configuring the Evidence Board View. 
 | Draw connections on top          | Displays the start and end of connections over the top of the task title and/or image. Otherwise connections are terminated at the edge of the task. |
 |  --- | --- |
 | Draw pins                        | Draws a filled circle at both ends of the connection. |
 | Show 'Visible Date Range' slider | Displays a slider at the right end of the toolbar for controlling the displayed data range. See 13. below |
-</WRAP>
-1. Specifies which connection types to display.<WRAP>
+
+1. Specifies which connection types to display.
 | Dependency          | Displays dependencies between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog) |
 |  --- | --- |
 | Parent Child        | Displays hierarchical relationships between tasks. The colour is specified in the [Evidence Board Preferences Dialog](evidence-board-view-prefs-dialog) |
 | Untyped             | Displays having no user-defined type |
 | <zero or more user-defined types> | Displays specific user-defined types |
-</WRAP>
+
 1. Zooms the view out to the full extents (as shown in the screenshot above).
 2. Zooms the view in to show text at normal resolution.
 3. Opens the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog).
@@ -64,15 +63,15 @@ The additional information needed to maintain connections and task locations is 
 **Dragging a task**\
  Dragging a task by its title or image will reposition the task, after which the 'board' will resize to accommodate the new position. This allows the 'board' to be enlarged by dragging tasks outside its border.
 
-<WRAP indent>
+
 **Note**: Multiple tasks can be dragged by first selecting then with a selection box or by holding down the `<Ctrl>` key and clicking the tasks.
-</WRAP>
+
 
 **Dragging from the centre of a task**\
  Dragging the 'box' which appears when you mouse-over a task will begin the creation of a new connection. After dropping the connection on a different task, the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog) will open to customise the connection's attributes.
 
-<WRAP indent>**Note**: If a background image has been specified (as shown above) then the end of a new connection can be dropped directly on to the image, where it will remained anchored.
-</WRAP>
+**Note**: If a background image has been specified (as shown above) then the end of a new connection can be dropped directly on to the image, where it will remained anchored.
+
 
 **Clicking a task's icon**\
  Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-dialog) just as if you had accessed it so via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).

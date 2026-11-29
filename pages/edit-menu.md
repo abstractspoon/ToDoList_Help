@@ -90,9 +90,9 @@ Inserts both the current date and time (formatted according to your regional set
  Runs the [Spell Checker](spell-check-dialog) on the selected task's title text.
 
 * **Task Comments**\
- <WRAP>Runs the [Spell Checker](spell-check-dialog) on the selected task's comment text.\
+ Runs the [Spell Checker](spell-check-dialog) on the selected task's comment text.\
  \
- **Note**: This is currently only supported by [Simple Text Comments](simple-text-comments) and [Rich Text Comments](rich-text-comments)</WRAP>
+ **Note**: This is currently only supported by [Simple Text Comments](simple-text-comments) and [Rich Text Comments](rich-text-comments)
 
 * **Active Tasklist**\
  Runs the [Spell Checker](spell-check-dialog) on all the task titles of the active tasklist.

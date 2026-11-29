@@ -2,11 +2,10 @@
 
 ([Menu Bar > Tools > Preferences](preferences-dialog) > User Interface > Column/Attribute Visibility)
 
-<WRAP info>
-These settings only apply to tasklists that have **not been previously opened**.
+**Note**: These settings only apply to tasklists that have <u>not been previously opened</u>.
 
 For open tasklists use the [Attribute Visibility Dialog](attribute-visibility-dialog).
-</WRAP>
+
 
 ### Description
 

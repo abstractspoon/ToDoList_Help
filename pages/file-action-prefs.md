@@ -150,9 +150,9 @@ Select this option if you want to auto-generate a web page or other type of repo
  This allows an XSLT translation to be applied to the data to customize the report format.
 
 * **Other format**\
- This lists the same formats as the [Export Tasks Dialog](export-tasks-dialog).<WRAP>
+ This lists the same formats as the [Export Tasks Dialog](export-tasks-dialog).
 ![export-format-common](page>includes/export-format-common)
-</WRAP>
+
 
 * **Export filtered tasks only**\
  This checkbox limits the output to the tasks visible with the filter which is active at 'save time'.

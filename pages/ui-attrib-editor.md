@@ -20,7 +20,7 @@ Fields are typically edited by double-clicking the text portion, or single-click
  Requires only a single-click on the text portion of the field to initiate editing.\
   
 2. **Group Attributes**\
- <WRAP>Groups attributes by their type. Types are:
+ Groups attributes by their type. Types are:
 * **Date/Time**\
  Completion, Due, Start, Last Modified, Creation, Reminder\
   
@@ -38,7 +38,7 @@ Fields are typically edited by double-clicking the text portion, or single-click
   
 * **Time Period**\
  Time Estimate, Time Remaining, Time Spent
-</WRAP>  
+  
 1. **Toggle Sort Direction**\
  Repeated clicking toggles the direction of alphabetic sorting.\
   

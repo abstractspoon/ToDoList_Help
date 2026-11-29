@@ -79,15 +79,15 @@ Task stops repeating after the specified number of completions.
 **Calculate next occurrence**  
 
 * **From Due Date**\
- <WRAP>The task's new due date is calculated from its old due date regardless of when the task is actually completed.
+ The task's new due date is calculated from its old due date regardless of when the task is actually completed.
 
-ie. Whether you complete the task early, late, or on-time, the next occurrence will always be the same.</WRAP>
+ie. Whether you complete the task early, late, or on-time, the next occurrence will always be the same.
 
 * **From Completion Date**\
- <WRAP>The task's new due date is calculated from its completion date.
+ The task's new due date is calculated from its completion date.
 
 eg. You had scheduled a monthly task to get a haircut but you were 2 weeks late on one occasion.
-Your following haircut would be scheduled a month from the date you actually received your haircut, not from the date you were scheduled to get it.</WRAP>
+Your following haircut would be scheduled a month from the date you actually received your haircut, not from the date you were scheduled to get it.
 
 * **From Start Date**\
  The task's new due date is calculated from its current start date.
@@ -95,7 +95,7 @@ Your following haircut would be scheduled a month from the date you actually rec
 **When I complete this task**  
 
 * **Reuse the existing task**\
- <WRAP>
+ 
 This is the default. The existing task is reverted to an incomplete state:  
 * Completion date is cleared
 * Time Spent is cleared
@@ -104,19 +104,19 @@ This is the default. The existing task is reverted to an incomplete state:
 * Comments are cleared if **Preserve Comments** is not set\
   
 
-**Note**: If the task is a parent then its subtasks are also reverted to an incomplete state.</WRAP>
+**Note**: If the task is a parent then its subtasks are also reverted to an incomplete state.
 
 * **Create a new task**\
- <WRAP>
+ 
 A copy of the completed task is inserted below the existing task and is initialised to an incomplete state as above.
 
 If the task contains subtasks then these are also copied and initialised to an incomplete state.
 
-Furthermore, any tasks which were dependent on the 'old' task are updated to reference the newly created task.</WRAP>
+Furthermore, any tasks which were dependent on the 'old' task are updated to reference the newly created task.
 
 * **Ask me what to do**\
- <WRAP>Choose to be prompted each time you complete this task:  
-![recurring-ask-me-dialog](/ToDoList_Help/images/screenshots/recurring-ask-me-dialog.png)</WRAP>
+ Choose to be prompted each time you complete this task:  
+![recurring-ask-me-dialog](/ToDoList_Help/images/screenshots/recurring-ask-me-dialog.png)
 
 -----
 
