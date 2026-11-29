@@ -11,7 +11,9 @@ Commands can also be executed as a [User-Defined Tool](user-defined-tools) (UDT)
 
 As with most Windows programs that support options (also called "switches", like a light on/off switch), the pattern to follow is:
 
-`X:\path\to\executable\ToDoList.exe -a valuea -b "value b" -tid 000 \<filepath\>`
+```
+X:\path\to\executable\ToDoList.exe -a valuea -b "value b" -tid 000 \<filepath\>
+```
 
 In all of these examples, a value must be enclosed in quotes if it contains a space, otherwise quotes are not necessary.
 

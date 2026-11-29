@@ -3,6 +3,12 @@
 
 @import "jekyll-theme-minimalistic";
 
+code,pre {
+    font-family: Consolas, Monaco, Bitstream Vera Sans Mono, Lucida Console, Terminal, Liberation Mono, DejaVu Sans Mono, Courier New, monospace;
+    color: var(--clr-code-text);
+    background: var(--clr-code-bg);
+}
+
 .overlay {
   position: fixed;
   top: 0;
