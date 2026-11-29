@@ -39,4 +39,4 @@ The following types are currently available:
 
 ### See Also
 
-[Task Comments Preferences](user-interface-gen-prefs#task_comments)
+[Task Comments Preferences](user-interface-gen-prefs#task-comments)

@@ -11,9 +11,9 @@
 Calculates the expected workload of individuals assigned to tasks, and displays the results as a vertical bar chart.
 
 Supports:
-* [Direct editing of task titles](#tree_operations)
-* [Direct editing of task icons](#tree_operations)
-* [Direct editing of the task hierarchy](#tree_operations)
+* [Direct editing of task titles](#tree-operations)
+* [Direct editing of task icons](#tree-operations)
+* [Direct editing of the task hierarchy](#tree-operations)
 * Completion checkboxes
 * Indirect editing of other attributes via the [Task Context Menu](task-context-menu)
 

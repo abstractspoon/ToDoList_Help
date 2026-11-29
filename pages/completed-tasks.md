@@ -8,9 +8,9 @@ Setting the Status to "Completed" (or any other value) does not actually put the
 
 ## Styling and views of Completed tasks
 
-Change the display of a completed task with the preference [Strike-through completed tasks](user-interface-prefs#otherstrike-through_completed_tasks). Specify a colour to use for completed tasks with the [Completed task colour](user-interface-prefs#taskcocompleted_task_colour) preference. Note that the [Flagged task colour](user-interface-prefs#taskcoflagged_task_colour) option does not override the Completed task colour.
+Change the display of a completed task with the preference [Strike-through completed tasks](user-interface-prefs#otherstrike-through-completed-tasks). Specify a colour to use for completed tasks with the [Completed task colour](user-interface-prefs#taskcocompleted-task-colour) preference. Note that the [Flagged task colour](user-interface-prefs#taskcoflagged-task-colour) option does not override the Completed task colour.
 
-To avoid having completed tasks show in the grid, create a filter that excludes them. If the [Automatically refilter after editing](user-interface-prefs#filterautomatically_refilter_after_editing) option is checked then the completed task will be removed from the current view.
+To avoid having completed tasks show in the grid, create a filter that excludes them. If the [Automatically refilter after editing](user-interface-prefs#filterautomatically-refilter-after-editing) option is checked then the completed task will be removed from the current view.
 
 The location of completed tasks among incomplete tasks can be set with [Always sort completed tasks below other tasks](user-interface-prefs#sortinalways_sort_completed_tasks_below_other_tasks).
 

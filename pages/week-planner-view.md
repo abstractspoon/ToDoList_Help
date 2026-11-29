@@ -15,7 +15,7 @@ Supports:
 * [Direct editing of task icons](#operations).
 * [Direct editing of task start and due dates](#operations).
 * [Direct editing of task custom attribute dates](#operations).
-* [Time blocking](#time_blocking).
+* [Time blocking](#time-blocking).
 * Indirect editing of other attributes via the [Task Context Menu](task-context-menu).
 
 Does not support:

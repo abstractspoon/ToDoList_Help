@@ -13,4 +13,4 @@ The process is typically this:
 1. Edit the new task's title
 2. Press the `\<Enter\>` key or click one of the toolbar buttons to add more tasks
 
-**Note**: If during the initial editing of the task's title you realise it is in the wrong place, you can either complete the task name as described above and then [move the task](#moving_tasks) to its correct location later on. Or you can press `\<Esc\>` to cancel the new task and re-create it in the correct place.
+**Note**: If during the initial editing of the task's title you realise it is in the wrong place, you can either complete the task name as described above and then [move the task](#moving-tasks) to its correct location later on. Or you can press `\<Esc\>` to cancel the new task and re-create it in the correct place.

@@ -50,7 +50,7 @@ Use any of the following methods to insert a file or image into comments:
 
 * 'Copy and Paste' one or more files from Windows Explorer (`Ctrl+C`, `Ctrl+V`).
 * 'Drag and Drop' one or more file(s) directly from Windows Explorer.
-* Right-click and select 'Insert File Link' from the [Context Menu](#context_menu).
+* Right-click and select 'Insert File Link' from the [Context Menu](#context-menu).
 
 **Note**: For security reasons it is not possible to embed executable files.
 

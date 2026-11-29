@@ -37,7 +37,7 @@ Each tasklist may have a corresponding archive file where completed tasks are mo
 -----
 
 **Save Tasklist**  
-Manually saves any modifications to the active tasklist. This can be done automatically every 'x' minutes. See the related [File Action Preferences](file-action-prefs#savingfile_action_preferences)
+Manually saves any modifications to the active tasklist. This can be done automatically every 'x' minutes. See the related [File Action Preferences](file-action-prefs#savingfile-action-preferences)
 
 **Save Tasklist As...**  
 Allows you to save an existing tasklist to another file name and/or location. The new tasklist becomes the current tasklist. The existing file is closed and can be re-opened.

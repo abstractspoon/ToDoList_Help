@@ -27,7 +27,7 @@ Displays a read-only view of the comments after rendering to HTML.
 
 ### Context Menu
 
-The context menu in the [left pane](#left_pane) provides access to all available commands.
+The context menu in the [left pane](#left-pane) provides access to all available commands.
 
 ![markdown-comments-context-menu](/ToDoList_Help/images/screenshots/markdown-comments-context-menu.png)  
 

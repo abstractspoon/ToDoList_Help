@@ -2,9 +2,9 @@
 
 * [Person / People](#people)
 * [Dynamic Droplists](#droplists)
-* [Default Attribute Values](#default_attribute_values)
-* [Attribute Inheritance](#attribute_inheritance)
-* [Dates and Times](#dates_and_times)
+* [Default Attribute Values](#default-attribute-values)
+* [Attribute Inheritance](#attribute-inheritance)
+* [Dates and Times](#dates-and-times)
 * [Time Units](#time_units)
 
 -----

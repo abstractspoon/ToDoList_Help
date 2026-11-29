@@ -1,6 +1,6 @@
 # Command Line Options
 
-* [Specifying the tasklist and task](#specifying_the_tasklist_and_task)
+* [Specifying the tasklist and task](#specifying-the-tasklist-and-task)
 * [Shortcuts](#shortcuts)
 * [Summary](#summary) of available Switches (command-line options)
 * [Details](#details) for Switches
@@ -146,7 +146,7 @@ Concerns...
 
 #### Modifies the 'Completion Date' (and optionally the time) for the currently selected task
 
-See [Dates and Times](#dates_and_times) for specifics on formatting of date and time values. When not specified, the default completion time is 11:59PM.
+See [Dates and Times](#dates-and-times) for specifics on formatting of date and time values. When not specified, the default completion time is 11:59PM.
 
 Here are examples for using the -cd switch:
 
@@ -254,7 +254,7 @@ The task ID which follows the -dp switch must be complete before the current tas
 
 The -dd switch sets the Due Date and Time. [-dt](#-dt) sets time-only. All of the details are exactly the same as for the [-cd](#-cd) switch that sets the completed date/time, except that the Status is not changed and the Completed flag is not set.
 
-See [Dates and Times](#dates_and_times) for specifics on formatting of date and time values. When not specified, the default due time is 11:59PM.
+See [Dates and Times](#dates-and-times) for specifics on formatting of date and time values. When not specified, the default due time is 11:59PM.
 
 ### -dt
 
@@ -367,7 +367,7 @@ Imports the specified file
 The creation date can only be specified on a new task created with the -nt switch. The creation date cannot be set on an existing task. Example:    
 `todolist.exe -i "my_default_config.ini" -nt "Tasks for Monday" -md 9/6`  
 
-See [Dates and Times](#dates_and_times) for specifics on formatting of date and time values.
+See [Dates and Times](#dates-and-times) for specifics on formatting of date and time values.
 
 ### -nt
 
@@ -444,7 +444,7 @@ Cautions:
 
 This is the date/time when the task is expected to start, or when it actually did start.
 
-See [Dates and Times](#dates_and_times) for specifics on formatting of date and time values. When not specified, the default start time is 12:00AM.
+See [Dates and Times](#dates-and-times) for specifics on formatting of date and time values. When not specified, the default start time is 12:00AM.
 
 Setting the time without the date using -sd currently results in an erroneous date of 12/30/1899. See the [-st](#-st) switch to set the time without the date.
 

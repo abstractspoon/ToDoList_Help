@@ -13,10 +13,10 @@
 For project management, a Gantt chart shows how tasks are related to one another in time. Definitions can be found here. The Gantt view allows the relationships to be viewed and modified. For example, a task can be visually linked to follow another task which must be completed before it.
 
 Supports:
-* [Direct editing of task titles](#tree_operations)
-* [Direct editing of task icons](#tree_operations)
-* [Direct editing of the task hierarchy](#tree_operations)
-* [Direct editing of task start and due dates](#date_operations)
+* [Direct editing of task titles](#tree-operations)
+* [Direct editing of task icons](#tree-operations)
+* [Direct editing of the task hierarchy](#tree-operations)
+* [Direct editing of task start and due dates](#date-operations)
 * Completion checkboxes.
 * Indirect editing of other attributes via the [Task Context Menu](task-context-menu)
 

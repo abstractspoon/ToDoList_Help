@@ -17,15 +17,15 @@ Go to menu\>Tools\>Preferences\>General, and select from the drop-down list. If 
 Once a file is selected and Preferences are saved, ToDoList must be restarted to use the new language. If you just want to use the software in your language, you can stop here - you're done!
 ----
 
-* [Set Your Preferred Display Language](#set_your_preferred_display_language)
-* [Location and Structure of Translation Files](#location_and_structure_of_translation_files)
-* [Editing Software](#editing_software)
-* [Retrieving and Posting files](#retrieving_and_posting_files)
+* [Set Your Preferred Display Language](#set-your-preferred-display-language)
+* [Location and Structure of Translation Files](#location-and-structure-of-translation-files)
+* [Editing Software](#editing-software)
+* [Retrieving and Posting files](#retrieving-and-posting-files)
 * [YourLanguage.CSV](#yourlanguage.csv)
-* [New Translations](#new_translations)
-* [Your Translation File](#your_translation_file)
-* [Special Characters](#special_characters)
-* [Clean Up](#clean_up)
+* [New Translations](#new-translations)
+* [Your Translation File](#your-translation-file)
+* [Special Characters](#special-characters)
+* [Clean Up](#clean-up)
 * [Summary](#summary)
 
 ### Location and Structure of Translation Files

@@ -16,7 +16,7 @@ Stretches the full width of the application window, immediately below the [Appli
 * The background colour of individual tabs can be changed to make identification easier. [See below](#context-menu).
 * Scroll buttons at the right-hand end indicate tabs which can be scrolled into view, using the buttons or the mouse-wheel.
 
-**Note**: The tab bar may be hidden if only [one tasklist is open](user-interface-gen-prefs#tasklist_tab_bar).
+**Note**: The tab bar may be hidden if only [one tasklist is open](user-interface-gen-prefs#tasklist-tab-bar).
 
 -----
 

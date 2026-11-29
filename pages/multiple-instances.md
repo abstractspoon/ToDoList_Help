@@ -11,7 +11,7 @@ To choose the desired behavior go to
 menu > Preferences > General > Allow multiple instances of ToDoList  
 Close all instances of ToDoList and restart after changing this flag.
 
-To execute a different ToDoList.exe or to use a different .ini, create [desktop shortcuts](command-line#desktop_shortcuts) with unique targets. For example:
+To execute a different ToDoList.exe or to use a different .ini, create [desktop shortcuts](command-line#desktop-shortcuts) with unique targets. For example:
 
 C:\ProductionApps\ToDoList\ToDoList.exe -i "C:\Users\me\Documents\Tasks\ToDoListLive.ini"
 

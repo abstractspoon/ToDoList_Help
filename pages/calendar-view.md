@@ -9,10 +9,10 @@
 Presents tasks in a vertically scrolling grid where each row represents a whole week, and allowing up to 9 weeks (rows) simultaneously.
 
 Supports:
-* [Direct editing of task titles](#main_calendar_operations).
-* [Direct editing of task icons](#main_calendar_operations).
-* [Direct editing of task start and due dates](#main_calendar_operations).
-* [Direct editing of task custom attribute dates](#main_calendar_operations).
+* [Direct editing of task titles](#main-calendar-operations).
+* [Direct editing of task icons](#main-calendar-operations).
+* [Direct editing of task start and due dates](#main-calendar-operations).
+* [Direct editing of task custom attribute dates](#main-calendar-operations).
 * Indirect editing of other attributes via the [Task Context Menu](task-context-menu).
 
 Does not support:

@@ -11,8 +11,8 @@
 Presents task attribute values in the form of a [word-cloud](https://en.wikipedia.org/wiki/Tag_cloud).
 
 Supports:
-* [Direct editing of task titles](#task_matches_list).
-* [Direct editing of task icons](#task_matches_list).
+* [Direct editing of task titles](#task-matches-list).
+* [Direct editing of task icons](#task-matches-list).
 * Completion checkboxes.
 * Indirect editing of other attributes via the [Task Context Menu](task-context-menu).
 

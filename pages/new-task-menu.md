@@ -71,4 +71,4 @@ Creates two or more subtasks and splits the time estimate equally between them.
 ### See Also
 
 [Main Toolbar](ui-toolbar)  
-[Main Toolbar Preferences](user-interface-gen-prefs#main_toolbar)
+[Main Toolbar Preferences](user-interface-gen-prefs#main-toolbar)

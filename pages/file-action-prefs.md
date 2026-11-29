@@ -28,7 +28,7 @@ This will display a formatted list of all tasks and sub-tasks that are due on or
 * By the end of that month
 * By the end of the following month
 
-You have the same options to see due tasks [when switching tasklists](#when_switching_tasklists).
+You have the same options to see due tasks [when switching tasklists](#when-switching-tasklists).
 
 **Archive completed tasks**  
 This will archive completed tasks to a separate task list based on the settings immediately below. **Note**: you can also manually archive tasks from menu > Tools.
@@ -66,7 +66,7 @@ Because the archive represents a record of exactly what tasks were completed you
 ![file-actions-switching-prefs](/ToDoList_Help/images/screenshots/file-actions-switching-prefs.png)
 
 **Notify me of all tasks due (and overdue)**  
-This will notify you of any due and overdue tasks in the tasklist becoming active. The options are exactly the same as seen above, under [After Loading a Tasklist](#after_loading_a_tasklist).
+This will notify you of any due and overdue tasks in the tasklist becoming active. The options are exactly the same as seen above, under [After Loading a Tasklist](#after-loading-a-tasklist).
 
 -----
 
