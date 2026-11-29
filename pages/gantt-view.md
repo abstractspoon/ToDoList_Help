@@ -1,6 +1,6 @@
 # Gantt Chart View
 
-{% include-relative includes/under-construction-common.html %}
+{% include_relative includes/under-construction-common.html %}
 
 ([Menu Bar > View](view-menu) > Activate View > Gantt Chart)
 
