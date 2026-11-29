@@ -23,13 +23,17 @@ Use the ![minwin](/ToDoList_Help/images/buttons/minwin.png) or ![closewin](/ToDo
 **Grid**  
 This all the active reminders (not snoozed or dismissed).
 
-* **Task Column**\\ The title of the task.
+* **Task Column**\
+ The title of the task.
 
-* **Parent Column**\\ The title of the parent of the task.
+* **Parent Column**\
+ The title of the parent of the task.
 
-* **Tasklist Column**\\ The name of the tasklist containing the task.
+* **Tasklist Column**\
+ The name of the tasklist containing the task.
 
-* **Notification Column**\\ A summary of when the notification occurred and its relationship to the task's Start or Due date.
+* **Notification Column**\
+ A summary of when the notification occurred and its relationship to the task's Start or Due date.
 
 **Remind me again in**  
 Specifies to snooze the reminder for a period beginning when the 'Snooze' button is pressed.

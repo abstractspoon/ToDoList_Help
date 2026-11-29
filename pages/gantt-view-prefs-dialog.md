@@ -43,11 +43,14 @@ Specifies the colour with which to draw tasks having no active colour. Otherwise
 
 **Parent Tasks**  
 
-* **Use default colours**\\ Shows parent tasks with their assigned colours or the colours assigned by the application.
+* **Use default colours**\
+ Shows parent tasks with their assigned colours or the colours assigned by the application.
 
-* **Use no colour**\\ Shows parent task 'bars' with a black border and white fill.
+* **Use no colour**\
+ Shows parent task 'bars' with a black border and white fill.
 
-* **Use this colour**\\ Specify the colour for displaying parent tasks 'bars'.
+* **Use this colour**\
+ Specify the colour for displaying parent tasks 'bars'.
 
 -----
 
@@ -55,7 +58,8 @@ Specifies the colour with which to draw tasks having no active colour. Otherwise
 
 **Auto-calculate parent dates to include all subtasks**  
 
-* **Display collapsed parent tasks as 'rollups'**\\ Renders hidden subtasks within the parent 'bar' as if they were visible. This can have an effect on performance for large hierarchies.
+* **Display collapsed parent tasks as 'rollups'**\
+ Renders hidden subtasks within the parent 'bar' as if they were visible. This can have an effect on performance for large hierarchies.
 
 **Calculate missing 'Start' dates as being the earlier of the task's 'Due' date and 'today'**  
 

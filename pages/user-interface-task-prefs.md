@@ -92,14 +92,16 @@ Reduces the width of the splitter bar to 1 pixel.
 **Show task infotips**  
 Displays detailed summary of task attribute values when you move the mouse cursor over a task in the tasklist.
 
-* **Limit length of comments shown to 'n' characters**\\ Without this option ToDoList would display the entirety of a task's comments in the infotip which would lead to large and unwieldy info-tips.
+* **Limit length of comments shown to 'n' characters**\
+ Without this option ToDoList would display the entirety of a task's comments in the infotip which would lead to large and unwieldy info-tips.
 
 **Display comments after a task's title**  
 This option renders any additional comments after a task's title text in the Task Tree and List View.
 
 **Note**: the task view horizontal scrollbar will not extend to accommodate this extra text so not all of the comment may be visible.
 
-* **Display only the first line of comments**\\ This is a useful device that you can use to selectively show and hide the comments that are displayed after the task title. To hide the comments simply make the fist line of the comments blank.
+* **Display only the first line of comments**\
+ This is a useful device that you can use to selectively show and hide the comments that are displayed after the task title. To hide the comments simply make the fist line of the comments blank.
 
 **Show Parent tasks with a folder icon**  
 This helps to pick out parent tasks by associating a folder icon with them.

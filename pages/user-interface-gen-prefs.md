@@ -68,9 +68,14 @@ This allows you to control whether ToDoList saves and restores the current filte
 This can be handy if for instance you are filtering on incomplete tasks and then you complete one of those incomplete tasks. With this option turned on that newly completed tasks is instantly filtered out.
 
 **When filtering by 'Title, match on**  
-  * **Titles only**\\ Search only the text of a task's title, even if the first comment line displays with the title in the [Task View](views).\\  
-  * **Titles and comments**\\ Search both the text of a task's title and the whole of its comments.\\  
-  * **Any text field (eg. Allocated To, External ID, etc)**\\ Search all of a task's text-type attributes including its title and comments, but (currently) excluding custom attributes.
+  * **Titles only**\
+ Search only the text of a task's title, even if the first comment line displays with the title in the [Task View](views).\
+  
+  * **Titles and comments**\
+ Search both the text of a task's title and the whole of its comments.\
+  
+  * **Any text field (eg. Allocated To, External ID, etc)**\
+ Search all of a task's text-type attributes including its title and comments, but (currently) excluding custom attributes.
 
 -----
 

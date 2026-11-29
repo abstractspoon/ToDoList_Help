@@ -14,13 +14,15 @@ Provides an explanatory prompt for deleting a task dependency.
 
 ### Steps
 
-1. **Pick a dependency arrow to delete**\\ Click on the actual dependency connector in the right hand pane of the view. The dialog will automatically close after taking this action.
+1. **Pick a dependency arrow to delete**\
+ Click on the actual dependency connector in the right hand pane of the view. The dialog will automatically close after taking this action.
 
 -----
 
 ### Other Fields
 
-**Cancel**\\ Closes the dialog without taking any action.
+**Cancel**\
+ Closes the dialog without taking any action.
 
 -----
 

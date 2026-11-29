@@ -38,7 +38,8 @@ Specifies the amount, and in what units, by which each date will be offset.
 **Offset subtask dates by same amount**  
 Also offsets all other **unselected** subtasks' dates.
 
-* **Including 'Reference' subtasks**\\ Also offsets such subtasks which are [Task References](reference-tasks).
+* **Including 'Reference' subtasks**\
+ Also offsets such subtasks which are [Task References](reference-tasks).
 
 **Apply offset from**  
 Specifies a user-defined date from which to offset the dates, rather than offsetting from the task's existing date value.

@@ -76,10 +76,15 @@ Moves the selected task's Start and Due dates forward or backwards by 1 day, wee
 -----
 
 **Add Task File Link...**  
-Displays the standard open file dialog for you to associate a file with the selected task(s).\\ \\ **Note**: Multiple files may be associated with the same task.
+Displays the standard open file dialog for you to associate a file with the selected task(s).\
+ \
+ **Note**: Multiple files may be associated with the same task.
 
 **Open Task File Link**  
-Displays/Runs the file or URL associated with a task.\\ \\ **Note**: While more than one file link can be associated with a task, this option currently only allows the first link/file to be opened. \\ **Note**: this option is disabled if no file is referenced, or it displays the path of the referenced file.
+Displays/Runs the file or URL associated with a task.\
+ \
+ **Note**: While more than one file link can be associated with a task, this option currently only allows the first link/file to be opened. \
+ **Note**: this option is disabled if no file is referenced, or it displays the path of the referenced file.
 
 -----
 

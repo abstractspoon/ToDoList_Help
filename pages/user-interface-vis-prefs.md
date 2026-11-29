@@ -22,11 +22,18 @@ Check the boxes of those attribute values that you want displayed as columns in 
 
 ### Manage edit/filter field visibility
 
-**Always show all available fields**\\ This option will display all edit and filter bar fields regardless of which columns 'rows' are ticked.\\ \\ **Note**: The edit and filter bar 'columns' are disabled in this option.
+**Always show all available fields**\
+ This option will display all edit and filter bar fields regardless of which columns 'rows' are ticked.\
+ \
+ **Note**: The edit and filter bar 'columns' are disabled in this option.
 
-**Show fields whose corresponding column is visible**\\ This option results in the display of only those edit and filter bar fields whose corresponding column 'row' is ticked.\\ \\ **Note**: The edit and filter bar 'columns' are disabled in this option.
+**Show fields whose corresponding column is visible**\
+ This option results in the display of only those edit and filter bar fields whose corresponding column 'row' is ticked.\
+ \
+ **Note**: The edit and filter bar 'columns' are disabled in this option.
 
-**Control each field individually**\\ This option gives you total control over which edit and filter bar fields will be visible in the user interface.
+**Control each field individually**\
+ This option gives you total control over which edit and filter bar fields will be visible in the user interface.
 
 -----
 

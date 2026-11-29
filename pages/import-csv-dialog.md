@@ -22,9 +22,11 @@ The character(s) which separate one CSV field from the next.
 
 **Grid**  
 
-* **Column name from File**\\ The available attributes read from the first line of the CSV file.
+* **Column name from File**\
+ The available attributes read from the first line of the CSV file.
 
-* **maps to Task Attribute**\\ The available ToDoList task attributes into which the CSV field value will be imported.  
+* **maps to Task Attribute**\
+ The available ToDoList task attributes into which the CSV field value will be imported.  
 
 -----
 

@@ -45,39 +45,56 @@ Does not support:
 
 The following graphs are available:
 
-**Time Series**\\ Plots task attributes against time as layered [area charts](https://en.wikipedia.org/wiki/Area_chart).
+**Time Series**\
+ Plots task attributes against time as layered [area charts](https://en.wikipedia.org/wiki/Area_chart).
 
-* **Days Remaining**\\ Plots 'Expected Days Remaining' based on 'Task Duration', together with 'Actual Days Remaining' between 'Start Date' and 'Today'.  
+* **Days Remaining**\
+ Plots 'Expected Days Remaining' based on 'Task Duration', together with 'Actual Days Remaining' between 'Start Date' and 'Today'.  
 
-* **Estimate/Spent Days**\\ Plots the expected time spent based on 'Time Estimate' values against actual 'Time Spent'.  
+* **Estimate/Spent Days**\
+ Plots the expected time spent based on 'Time Estimate' values against actual 'Time Spent'.  
 
-* **Incomplete Tasks**\\ TODO  
+* **Incomplete Tasks**\
+ TODO  
 
-* **Started/Completed Tasks**\\ TODO  
+* **Started/Completed Tasks**\
+ TODO  
 
-**Frequency Distribution**\\ Plots task attributes by frequency of occurrence.
+**Frequency Distribution**\
+ Plots task attributes by frequency of occurrence.
 
-* **Allocated By Frequency**\\ Plots the number of tasks having the same 'Allocated By' value  
+* **Allocated By Frequency**\
+ Plots the number of tasks having the same 'Allocated By' value  
 
-* **Allocated To Frequency**\\ Plots the number of tasks having the same 'Allocated To' value(s)  
+* **Allocated To Frequency**\
+ Plots the number of tasks having the same 'Allocated To' value(s)  
 
-* **Category Frequency**\\ Plots the number of tasks having the same 'Category' value(s)  
+* **Category Frequency**\
+ Plots the number of tasks having the same 'Category' value(s)  
 
-* **Priority Frequency**\\ Plots the number of tasks having the same 'Priority' value  
+* **Priority Frequency**\
+ Plots the number of tasks having the same 'Priority' value  
 
-* **Risk Frequency**\\ Plots the number of tasks having the same 'Risk' value  
+* **Risk Frequency**\
+ Plots the number of tasks having the same 'Risk' value  
 
-* **Status Frequency**\\ Plots the number of tasks having the same 'Status' value  
+* **Status Frequency**\
+ Plots the number of tasks having the same 'Status' value  
 
-* **Tags Frequency**\\ Plots the number of tasks having the same 'Tags' value(s)  
+* **Tags Frequency**\
+ Plots the number of tasks having the same 'Tags' value(s)  
 
-* **Version Frequency**\\ Plots the number of tasks having the same 'Allocated By' value  
+* **Version Frequency**\
+ Plots the number of tasks having the same 'Allocated By' value  
 
-**Min Max**\\ Displays each task as a vertical bar, whose ends are two related attribute values.
+**Min Max**\
+ Displays each task as a vertical bar, whose ends are two related attribute values.
 
-* **Due/Completion Dates**\\ Displays 'Completion > Due' in a different colour to 'Completion <= Due'.
+* **Due/Completion Dates**\
+ Displays 'Completion > Due' in a different colour to 'Completion <= Due'.
 
-* **Estimated/Spent Days**\\ Displays 'Spent > Estimate' in a different colour to 'Spent <= Estimate'.
+* **Estimated/Spent Days**\
+ Displays 'Spent > Estimate' in a different colour to 'Spent <= Estimate'.
 
 -----
 

@@ -53,9 +53,11 @@ Does not support:
 Cell represent the entirety of an individual's contribution to a task over its entire duration.
 Cells with a red background indicate that // TODO
 
-**Right-clicking a cell**\\ Right-clicking a cell displays the application-provided [Task Context Menu](task-context-menu) with more opportunities for editing the task.  
+**Right-clicking a cell**\
+ Right-clicking a cell displays the application-provided [Task Context Menu](task-context-menu) with more opportunities for editing the task.  
 
-**Double-clicking a cell**\\ Double-clicking open the [Edit Allocations Dialog](workload-view-edit-alloc-dialog). to edit that person's contribution.
+**Double-clicking a cell**\
+ Double-clicking open the [Edit Allocations Dialog](workload-view-edit-alloc-dialog). to edit that person's contribution.
 
 -----
 

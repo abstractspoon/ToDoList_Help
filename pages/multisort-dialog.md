@@ -22,15 +22,18 @@ Method:
 
 **Sort by**  
 Specifies the first task attribute to sort by.
-* **Ascending**\\ Sort 'low' attribute values at the top and 'high' attribute values at the bottom.
+* **Ascending**\
+ Sort 'low' attribute values at the top and 'high' attribute values at the bottom.
 
 **Then by**  
 Specifies the second task attribute to sort by.
-* **Ascending**\\ Sorts 'low' attribute values at the top and 'high' attribute values at the bottom.
+* **Ascending**\
+ Sorts 'low' attribute values at the top and 'high' attribute values at the bottom.
 
 **Then by**  
 Specifies the third task attribute to sort by.
-* **Ascending**\\ Sorts 'low' attribute values at the top and 'high' attribute values at the bottom, or vice versa.
+* **Ascending**\
+ Sorts 'low' attribute values at the top and 'high' attribute values at the bottom, or vice versa.
 
 -----
 

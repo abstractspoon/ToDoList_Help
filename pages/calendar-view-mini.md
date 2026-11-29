@@ -28,9 +28,11 @@ Clicking on a day selects that day in the [Calendar View](calendar-view) and scr
 **Hovering the mouse over a day number**  
 If the heat-map functionally is enabled, hovering the mouse over a day number will display a tooltip with the number of tasks occurring on that day.
 
-**Double-clicking a day number**\\ Same effect as single-clicking.
+**Double-clicking a day number**\
+ Same effect as single-clicking.
 
-**Right-clicking**\\ Not currently supported.
+**Right-clicking**\
+ Not currently supported.
 
 -----
 

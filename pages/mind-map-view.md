@@ -41,11 +41,14 @@ Does not support:
 
 **Mouse-Wheel**  
 
-* **Zooming**\\ Holding `<Ctrl>` down whilst wheeling will zoom the view in and out.
+* **Zooming**\
+ Holding `<Ctrl>` down whilst wheeling will zoom the view in and out.
 
-* **Horizontal Scrolling**\\ Holding `<Shift>` down whilst wheeling will will scroll the view horizontally.
+* **Horizontal Scrolling**\
+ Holding `<Shift>` down whilst wheeling will will scroll the view horizontally.
 
-* **Vertical Scrolling**\\ Scrolling the mouse-wheel without pressing a modifier-key will scroll the view vertically.
+* **Vertical Scrolling**\
+ Scrolling the mouse-wheel without pressing a modifier-key will scroll the view vertically.
 
 -----
 
