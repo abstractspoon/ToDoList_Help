@@ -15,6 +15,7 @@ Provides options for configuring the [Gantt Chart View](gantt-view).
 ### General
 
 **Decades start on year '1' instead of year '0'.**  
+// TODO
 
 **Display 'Allocated To' after task's gantt bar**  
 Displays the name of the person allocated to a task after the gantt 'bar' in the right-hand pane.
