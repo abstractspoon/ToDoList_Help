@@ -10,7 +10,7 @@ eg. from viewing **All** Tasks to just viewing **Incomplete** Tasks.
 
 Match any task having the specified text somewhere in its title. eg. Typing 'fix' would match with 'fix', 'suffix', 'fixed' and 'fixing'.
 
-Note: You can also have this text matched against a task's comments or indeed any text attribute via the [Filtering Preferences](/ToDoList_Help/pages/user-interface-gen-prefs).
+**Note**: You can also have this text matched against a task's comments or indeed any text attribute via the [Filtering Preferences](/ToDoList_Help/pages/user-interface-gen-prefs).
 
 -----
 
@@ -57,7 +57,7 @@ The exception is '\<none\>', which specifically matches tasks with no assigned R
 
 Matches any task whose 'Allocated To' matches any or all of the specified people.
 
-Note: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
+**Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
 -----
 
@@ -77,7 +77,7 @@ Matches any task whose 'Status' matches **any** of the specified values.
 
 Matches any task whose 'Categories' match any or all of the specified values.
 
-Note: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
+**Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
 -----
 
