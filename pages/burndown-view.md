@@ -24,16 +24,25 @@ Does not support:
 
 1. Specifies the graph to display. See [Active Graph](#active-graph) below for more information.
 2. Specifies an option to enhance/style the active graph.
-| Time Series             | 7 Day Rolling Average   | Displays a dotted line representing an average of the previous 7 days at every data point.         |
-|  --- | --- | --- |
-|                         | 30 Day Rolling Average  | Displays a dotted line representing an average of the previous 30 days at every data point.        |
-|                         | 90 Day Rolling Average  | Displays a dotted line representing an average of the previous 90 days at every data point.        |
-|                         | Line of Best Fit        | Displays a dotted line representing a best fit line through the data.                              |
-|                         |                         |                                                                                                    |
-| Frequency Distribution  | Bar Style               | Displays data as a vertical bar chart.                                                           |
-|                         | Doughnut Style          | Displays data as a pie chart but with a blank centre.  |
-|                         | Line Style              | Displays data as a filled line graph.                                          |
-|                         | Pie Style               | Displays data as a pie chart.                          |
+    * Time Series
+        * **7 Day Rolling Average**\
+          Displays a dotted line representing an average of the previous 7 days at every data point.
+        * **30 Day Rolling Average**\
+          Displays a dotted line representing an average of the previous 30 days at every data point.
+        * **90 Day Rolling Average**\
+          Displays a dotted line representing an average of the previous 90 days at every data point.
+        * **Line of Best Fit**\
+          Displays a dotted line representing a best fit line through the data.
+     
+    * Frequency Distribution
+        * **Bar Style**\
+          Displays data as a vertical bar chart.
+        * **Doughnut Style**\
+          Displays data as a pie chart but with a blank centre.
+        * **Line Style**\
+          Displays data as a filled line graph.
+        * **Pie Style**\
+          Displays data as a pie chart.
 
 1. Opens the [Graphs Preferences Dialog](burndown-view-prefs-dialog).
 2. Opens this page.
