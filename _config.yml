@@ -1,6 +1,7 @@
 title: ToDoList Help
 name: ToDoList_Help
 favicon: true
+hide_project_page: true
 color-scheme: auto 
 logo: logo.png
 
