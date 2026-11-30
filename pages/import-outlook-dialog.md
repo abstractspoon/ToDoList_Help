@@ -17,7 +17,7 @@ Allows specific Outlook items to be imported.
 The Outlook folder from which to import tasks.
 
 **Change...**  
-Opens Outlook's **Select Folder** dialog to change the current folder.
+Opens Outlook's **Select Folder** dialog to change the current folder.\
 ![import-outlook-folder-dialog](/ToDoList_Help/images/screenshots/import-outlook-folder-dialog.png)
 
 **Refresh**  
