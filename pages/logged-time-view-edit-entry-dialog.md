@@ -21,7 +21,7 @@ Modifies an existing log entry.
  Specifies the ID of the task associated with the log entry. Readonly.
 
 **Time Spent**\
- Specifies the time spent value of the log entry.\
+ Specifies the time spent value of the log entry.
   
 * **Also modify task 'Time Spent' by 'n' hours**\
  Updates the [task Time Spent](task Time Spent) with the difference between the original and modified time spent values.
