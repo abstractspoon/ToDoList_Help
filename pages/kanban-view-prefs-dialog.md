@@ -37,16 +37,16 @@ Maintains a visual relationship between subtasks and their parents when sorting.
  Choose the attribute to which the columns will relate.
 
 * **Grid**\
- The column definitions \
+ Specifies the custom columns to display.
   
   * **Column Title**\
- Specifies the title to be shown at the head of the column \
+ Specifies the title to be shown at the head of the column.
   
   * **Attribute Values Column**\
- Specifies one or more values defining what tasks will appear in the column \
+ Specifies one or more values defining what tasks will appear in the column.
   
   * **Max Count**\
- Specifies an optional maximum number of allowable items after which dragging to the column will be disabled.\
+ Specifies an optional maximum number of allowable items after which dragging to the column will be disabled.
   
   * **Colour**\
  Specifies an optional colour for the background of the column
