@@ -459,7 +459,7 @@ A number of days can be added or subtracted to the date field by appending a + o
 
 When using the Transform functionality, a new XML tasklist file is created which is a subset of the currently selected list. This subset is filtered and sorted as required. The .xslt transform is then run against this intermediate file, and then the file is deleted. It's often helpful to see this temporary file to diagnose issues in a transformation. The -si switch will cause any transform-generated temporary tasklists to be saved to your Temp folder so that you can inspect them.
 
-To see this file, after setting the -si option, opening the application, and doing a transform: In the Windows Explorer address bar, type "%temp%" and press the `\<Enter\>` key to open the folder. There you should find `nameOfYourTasklist.intermediate.txt`. You can also find this from `C:\Users\yourname\AppData\Local\Temp`.
+To see this file, after setting the -si option, opening the application, and doing a transform: In the Windows Explorer address bar, type "%temp%" and press the `<Enter>` key to open the folder. There you should find `nameOfYourTasklist.intermediate.txt`. You can also find this from `C:\Users\yourname\AppData\Local\Temp`.
 
 ### -st
 

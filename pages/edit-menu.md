@@ -121,7 +121,7 @@ Copies the selected task to the Windows clipboard.
  **Note**: Following task links in the comments field requires the CTRL key to be pressed when you click.
 
 * **Task Link (full)**\
- Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?\<task ID\>`, for creating links to tasks **in a different tasklist**.
+ Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?\<task ID>`, for creating links to tasks **in a different tasklist**.
 
 * **Task Dependency**\
  Copies the selected task ID to the Windows clipboard for pasting into the [Attribute Editor](ui-attrib-editor) > Dependency field, to create a dependency **within the same tasklist**. \
