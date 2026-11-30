@@ -26,12 +26,16 @@ Does not support:
 
 ![mind-map-view-bar-parts](/ToDoList_Help/images/screenshots/mind-map-view-bar-parts.png)  
 
-1. Specifies the position of the 'root' node as **Centre**, **Left**, or **Right**.
+1. The position of the 'root' node:
+    * Centre
+    * Left
+    * Right
+      
 2. Provides the following display options:
-| Show Dependencies | Displays [Dependencies](Dependencies) between tasks as dotted lines|
-|  --- | --- |
-| Straight-line connections | Displays parent-child links as straight lines|
-
+    * **Show Dependencies**\
+      Displays [Dependencies](Dependencies) between tasks as dotted lines.
+    * **Straight-line connections**\
+      Displays parent-child links with straight lines.
 
 -----
 
