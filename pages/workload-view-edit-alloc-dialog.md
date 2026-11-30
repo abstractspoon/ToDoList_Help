@@ -1,4 +1,4 @@
-### ==Workload > Edit Allocations Dialog
+# Workload > Edit Allocations Dialog
 
 ![workload-view-edit-alloc-dialog](/ToDoList_Help/images/screenshots/workload-view-edit-alloc-dialog.png)
 

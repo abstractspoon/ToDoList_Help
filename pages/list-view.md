@@ -18,7 +18,7 @@ Presents the tasklist as a single 'flat' list without the hierarchical indentati
 
 -----
 
-### Toolbar=
+### Toolbar
 
 ![list-view-bar-parts](/ToDoList_Help/images/screenshots/list-view-bar-parts.png)  
 

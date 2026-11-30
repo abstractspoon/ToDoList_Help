@@ -73,7 +73,7 @@ Click this button to turn off visibility for every attribute.
 
 -----
 
-##### Other Fields==
+##### Other Fields
 
 ![help](/ToDoList_Help/images/buttons/help.png)  
 Opens this page.

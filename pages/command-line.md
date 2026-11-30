@@ -185,7 +185,9 @@ The text following the -cm switch is added to the Comment field. This is very us
 * There is currently no mechanism to get the app to generate the Date and Time into a comment. The command-line processor must generate this value and insert it into the text being assigned to the comment.
 * There is currently no mechanism to clear comments. This -cm switch is used to Append text, not replace it.
 
-#### -cmd = Execute a menu command
+### -cmd
+
+#### Executes the specfied menu command
 
 When ToDoList is opened it can be set to go directly to any command offered in the menu system. Every menu option has an ID which is used with this command. To find the ID for a specific menu item, go to menu > Tools > Preferences > Keyboard Shortcuts. At the bottom of the form, check "Show menu item IDs". The ID number displays next to every menu option. So to open ToDoList and force it to go to Transform Tasklist (under Tools), use :    
 `-cmd 33024`  

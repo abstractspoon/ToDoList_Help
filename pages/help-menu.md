@@ -17,7 +17,7 @@ Provides resources for using ToDoList.
 ### Menu Items
 
 **Online Help**  
-Takes you to the [Welcome page]([https://abstractspoon.com/wiki/doku.php?id=start](https://github.com/abstractspoon/ToDoList_Help/)) of this wiki.
+Takes you to the [Welcome page](https://abstractspoon.github.io/ToDoList_Help/) of this wiki.
 
 **Feedback and Support**  
 Takes you to our [Dedicated Forums](https://www.abstractspoon.com/phpBB), where you can ask questions, report issues, and contribute suggestions for new features and other improvements.

@@ -10,7 +10,7 @@ Provides options for configuring colours and fonts used in displaying tasks and 
 
 -----
 
-### General=
+### General
 
 ![ui-fonts-colours-prefs](/ToDoList_Help/images/screenshots/ui-fonts-colours-prefs.png)
 
