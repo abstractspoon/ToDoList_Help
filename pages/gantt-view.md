@@ -29,20 +29,20 @@ Does not support:
 
 ![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)  
 
-1. Specifies the horizontal scale of the right-hand pane.
-2. Specifies the snapping mode when dragging in the right-hand pane. 
+1. The horizontal scale of the right-hand pane.
+2. The snapping mode when dragging in the right-hand pane. 
     * Day
     * Half-day
     * Week
     * No snapping
 	
-1. Scrolls 'Today' into view.
-2. Opens the [Create Task Dependency Dialog](gantt-view-new-depends-dialog) for creating a new dependency between two tasks.
-3. Opens the [Edit Task Dependency Dialog](gantt-view-edit-depends-dialog).
-4. Opens the [Delete Task Dependency Dialog](gantt-view-delete-depends-dialog).
-5. Opens the [Preferences Dialog](gantt-view-prefs-dialog) for configuring the view.
-6. Opens this page.
-7. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
+3. Scrolls 'Today' into view.
+4. Opens the [Create Task Dependency Dialog](gantt-view-new-depends-dialog) for creating a new dependency between two tasks.
+5. Opens the [Edit Task Dependency Dialog](gantt-view-edit-depends-dialog).
+6. Opens the [Delete Task Dependency Dialog](gantt-view-delete-depends-dialog).
+7. Opens the [Preferences Dialog](gantt-view-prefs-dialog) for configuring the view.
+8. Opens this page.
+9. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
 
 **Note**: Some large datasets may need their date range reduced (item 9.) before all scale options (item 1.) are available. This is due a limitation in Windows.
 
