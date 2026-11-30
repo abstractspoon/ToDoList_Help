@@ -41,7 +41,7 @@ See 'Start Date' above for options.
 
 Match any task whose Priority attribute *greater than or equal to* the specified value.
 
-The exception is '\<none\>', which specifically matches tasks with no assigned Priority.
+The exception is `<none>`, which specifically matches tasks with no assigned Priority.
 
 -----
 
@@ -49,7 +49,7 @@ The exception is '\<none\>', which specifically matches tasks with no assigned P
 
 Match any task whose Risk attribute if *greater than or equal to* the specified value.
 
-The exception is '\<none\>', which specifically matches tasks with no assigned Risk.
+The exception is `<none>`, which specifically matches tasks with no assigned Risk.
 
 -----
 

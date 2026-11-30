@@ -13,12 +13,12 @@ Provides options for configuring the [Graphs Task View](burndown-view).
 ### Related Fields
 
 * **Include 'empty' values in Frequency Distribution graphs**\
- Shows values corresponding to '\<none\>', '\<nobody\>', or empty text values, in the diplayed graph.
+ Shows values corresponding to `<none>`, `<nobody>`, or empty text values, in the diplayed graph.
 
 * **Graph Colours**\
  Displays all the available graphs and their current colour schemes. Click the ![ellipsis](/ToDoList_Help/images/buttons/ellipsis.png) button for a cell to change its colour.\
- \
- **Note**: The columns have no specific meaning beyond their association with a particular graph.
+\
+**Note**: The columns have no specific meaning beyond their association with a particular graph.
 
 -----
 

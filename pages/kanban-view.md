@@ -29,7 +29,7 @@ Does not support: // TODO
        TODO
     * **Hide subtasks**\
       TODO
-    * **Sort `<none>` group below other groups**\
+    * **Sort \<none\> group below other groups**\
        TODO
     * **Sort groups ascending**\
       TODO

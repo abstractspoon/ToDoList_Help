@@ -31,10 +31,11 @@ Presents the tasklist as a single 'flat' list without the hierarchical indentati
     * **Hide parent tasks**\
       Hides all parent tasks
     * **Sort \<none\> group below other groups**\
-      Sorts the \<empty\> group at the very bottom of all other groups
+      Sorts the `<empty>` group at the very bottom of all other groups
     * **Sort groups ascending**\
       Sorts groups from 'low' values at the top, to high values at the bottom.
 
+-----
 
 ### Creating Tasks
 

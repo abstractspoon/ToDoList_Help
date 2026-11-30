@@ -53,7 +53,7 @@ Sets the selected tasks' priority to `<none>` (no priority) or between 0 (lowest
 Increases the selected tasks' priority by 1 up to a maximum of 10
 
 **Decrement Task Priority**  
-Decreases the selected tasks' priority by 1 to a minimum of 0 and then `<none>'.
+Decreases the selected tasks' priority by 1 to a minimum of 0 and then `<none>`.
 
 -----
 
