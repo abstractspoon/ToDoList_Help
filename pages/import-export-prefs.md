@@ -18,7 +18,9 @@ This is useful if certain columns are not relevant to your usage of ToDoList.
 This is useful where parent tasks are effectively just containers for their subtasks ie. You are not interested in the attributes of the parent tasks.
 
 **Provide a space below each task for notes**  
-Useful if you are going to print out your exported tasklists and then add notes eg in a meeting. Only applies to [Web Page](impexp-web-page) and [Plain Text](impexp-plain-text) exporters.
+Useful if you are going to print out your exported tasklists and then add notes eg in a meeting. 
+
+**Note**: Only applies to [Web Page](impexp-web-page) and [Plain Text](impexp-plain-text) exporters.
 
 -----
 
@@ -30,7 +32,7 @@ Useful if you are going to print out your exported tasklists and then add notes 
 * **Size**\
  Specifies the default font size for exporting task titles and attributes
 
-Applies only to [Web Page](impexp-web-page) and [Report Builder](impexp-report) exporters.  
+**Note**: Only applies to [Web Page](impexp-web-page) and [Report Builder](impexp-report) exporters.  
 
 -----
 
@@ -42,7 +44,7 @@ Applies only to [Web Page](impexp-web-page) and [Report Builder](impexp-report) 
 * **Use 'n' spaces for indenting**\
  specifies a number of spaces to indent subtasks at each level.
 
-Applies only to the [Plain Text](impexp-plain-text) exporter.
+**Note**: Only applies to the [Plain Text](impexp-plain-text) exporter.
 
 -----
 
