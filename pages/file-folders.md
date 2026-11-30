@@ -6,21 +6,29 @@ In addition to these binary files you will find a Resources folder containing th
 
 ![file-folders](/ToDoList_Help/images/screenshots/file-folders.png)
 
+### Cursors
+// TODO
+
+### Examples
+// TODO
+
 ### Icons
+// TODO
 
 ### Misc
+// TODO
 
-### ReadMe
+### Scripts
+// TODO
 
 ### Stylesheets
-
-### Tasklists
-
-This is the default folder where task lists are stored. These are XML files with a .tdl extension. The location of the .tdl files can be changed after opening the software.
+// TODO
 
 ### Themes
+// TODO
 
 ### Translations
+// TODO
 
 -----
 
