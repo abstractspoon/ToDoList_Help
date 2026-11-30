@@ -2,7 +2,7 @@ title: ToDoList Help
 name: ToDoList_Help
 favicon: true
 color-scheme: auto 
-logo: MaskLogo.png
+logo: logo.png
 
 plugins:
   - jekyll-sitemap
