@@ -28,7 +28,7 @@ To move one or more pre-selected tasks to a different location (or parent) you h
   * **Move Task Right**\
  This makes the task a subtask of the task immediately above it
 * 'Drag and Drop' the selected tasks using only the mouse
-* 'Cut and Paste' the selected tasks using the keyboard and/or mouse (Ctrl+X, Ctrl+V)
+* 'Cut and Paste' the selected tasks using the keyboard and/or mouse (`<Ctrl+X>`, `<Ctrl+V>`)
 
 -----
 

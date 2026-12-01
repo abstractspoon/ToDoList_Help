@@ -47,7 +47,7 @@ Presents the tasklist as a single 'flat' list without the hierarchical indentati
 
 To move one or more pre-selected tasks to a different location (or parent) you have the following options:
 
-* 'Cut and Paste' the selected tasks using the keyboard and/or mouse (Ctrl+X, Ctrl+V)
+* 'Cut and Paste' the selected tasks using the keyboard and/or mouse (`<Ctrl+X>`, `<Ctrl+V>`)
 
 **Note**: Changing the task hierarchy is disabled in the List View via other means because the unstructured nature of the list makes the end results are very difficult to predict and impossible to represent.
 

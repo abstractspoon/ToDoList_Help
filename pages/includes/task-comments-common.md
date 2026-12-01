@@ -1,8 +1,8 @@
 **Pasting text**  
 If you copy text from another application and paste in to ToDoList, and the text does not come in as expected, try the following alternatives for that specific from/to pair:
-* Right-click for a context menu and Paste (should be same as Ctrl-V)
-* Shift-INS (that's the INSert key) This seems to remove web page HTML when pasting to plain text.
-* Ctrl-INS seems to paste only the text when the source is Microsoft Office Communicator 2007R2, or perhaps similar products.
+* Right-click for a context menu and Paste (should be same as `<Ctrl+V>`)
+* `<Shift+INS>` (that's the INSert key) This seems to remove web page HTML when pasting to plain text.
+* `<Ctrl+INS>` seems to paste only the text when the source is Microsoft Office Communicator 2007R2, or perhaps similar products.
 * Last resort: Paste into Notepad or another plain text editor, then copy that and paste to ToDoList. Do not use WordPad or another rich editor.
 
 **Auto-Linking to URLs**  

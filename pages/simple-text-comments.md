@@ -38,7 +38,7 @@ Runs the the [Spell Checker](spell-check-dialog).
 
 To insert an image (or other file) into the Simple Text comment area you have a number of choices:
 
-* 'Copy and Paste' the file(s) from Windows Explorer (Ctrl+C, Ctrl+V).
+* 'Copy and Paste' the file(s) from Windows Explorer (`<Ctrl+C>`, `<Ctrl+V>`).
 * 'Drag and Drop' the file(s) from Windows Explorer.
 * Right-click and select 'Insert File Link' from the popup menu.
 

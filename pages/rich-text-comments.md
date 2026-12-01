@@ -48,7 +48,7 @@ See [Rich Text Comments > Context Menu](rich-text-comments-context-menu) for mor
 
 Use any of the following methods to insert a file or image into comments:
 
-* 'Copy and Paste' one or more files from Windows Explorer (`Ctrl+C`, `Ctrl+V`).
+* 'Copy and Paste' one or more files from Windows Explorer (`<Ctrl+C>`, `<Ctrl+V>`).
 * 'Drag and Drop' one or more file(s) directly from Windows Explorer.
 * Right-click and select 'Insert File Link' from the [Context Menu](#context-menu).
 
