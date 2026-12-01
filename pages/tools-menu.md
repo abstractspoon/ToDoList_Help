@@ -8,7 +8,7 @@
 
 ### Description
 
-The Tools Menu contains commands for interfacing with 3rd-party apps via Import/Export/Transform, for editing and managing the application Preferences, and for managing the size and complexity of your tasklists via Archiving.
+Provides commands for interfacing with 3rd-party apps via [Import]()/[Export]()/[Transform](), for editing and managing the application [Preferences](), and for managing the size and complexity of your tasklists via [Archiving]().
 
 -----
 
@@ -51,7 +51,8 @@ This allows you to archive tasks irrespective of their completed status. This is
 -----
 
 **Show Tasks Due**  
-Open a window summarising all the tasks due on the current day, the following day, or on one of a number of longer time frames.  
+Opens a window summarising all tasks due on one of the following time-frames:\
+
 ![tools-due-tasks-submenu](/ToDoList_Help/images/screenshots/tools-due-tasks-submenu.png)
 
 -----
@@ -60,7 +61,7 @@ Open a window summarising all the tasks due on the current day, the following da
 Opens Windows Explorer to the folder containing the active tasklist.
 
 **Copy Tasklist Path**  
-Copies the full path of the active tasklist to the Windows Clipboard. This path is **not** quoted.
+Copies the full path of the active tasklist to the Windows Clipboard. This path is <ins>not</ins> quoted.
 
 -----
 
@@ -73,6 +74,7 @@ Displays the [Preferences Dialog](preferences-dialog) for configuring ToDoList.
 Displays the [Cleanup Ini Preferences Dialog](cleanup-ini-dialog) for deleting old or unwanted tasklist settings from the .ini file.
 
 -----
+
 **Import Preferences into Registry**  
 If for whatever reason you decide that you no longer wish to use an ini file for your preferences, this option allows you to import your existing ini file and all its settings into the registry and then switch to using the registry.
 
@@ -103,6 +105,7 @@ When The software developers determine that a reported problem might only be inv
 Likewise when the reported problem appears to be caused by issues within your Time Spent log files.
 
 **Note**: The process of anonymisation is not reversible and the developer will not be able to see your data.
+
 **Note**: You are under no obligation to provide your private data, encrypted or not, but it may hamper resolution if you do not!
 
 -----
