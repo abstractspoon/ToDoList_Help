@@ -38,7 +38,7 @@ Select this option if you want subtasks to continue to inherit these attributes 
 Specify lists of default attribute values for populating the relevant [Attribute Editor](ui-attrib-editor) droplists.
 
 **Make this list read-only**  
-Prevents modification of these attribute lists in the [Attribute Editor](ui-attrib-editor)
+Prevents modification of these attribute lists in the [Attribute Editor](ui-attrib-editor).
 
 -----
 

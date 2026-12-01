@@ -23,10 +23,13 @@ Brings the [Time Tracker](time-track-dialog) window to the foreground whenever t
 
 * **the task is not selected**\
  Untick this option if you want time tracking to stop when the tracked task loses its selection.
+
 * **the tasklist containing the task is not active**\
  Untick this option if you want time tracking to stop when you switch away from the tasklist containing the tracked task.
+
 * **a screensaver is running or the desktop is locked**\
- Untick this option if you want time tracking to stop when you lock your desktop (Windows Key + L) or when a screensaver is running ie You go to a meeting relating to the tracked task.
+ Untick this option if you want time tracking to stop when you lock your desktop (`<Win+L>`) or when a screensaver is running ie You go to a meeting relating to the tracked task.
+
 * **the computer is hibernated or in stand-by**\
  Untick this option if you want time tracking to stop when you hibernate your computer or put it into stand-by.
 
@@ -60,13 +63,13 @@ Displays a notification after the [Time Tracker](time-track-dialog) has been run
 ![time-period-prefs](/ToDoList_Help/images/screenshots/time-period-prefs.png)
 
 **Working Day**  
-* **Duration 'n' hours**\
+* **Duration `<value>` hours**\
  Specifies the length of the working day.
 
 * **Beginning at**\
  Specifies the start of the working day. The end time is automatically calculated.
 
-* **Lunch Break (add to duration)**\
+* **Lunch Break (added to duration)**\
  Specifies an optional period to allow for lunch. The end time is also automatically adjusted.
 
 **Working Week**  
