@@ -18,23 +18,12 @@ Fields are typically edited by double-clicking the text portion, or single-click
 
 1. Requires only a single-click on the text portion of the field to initiate editing.
 2. Groups attributes by their type. Types are:
-    * **Date/Time**\
- Completion, Due, Start, Last Modified, Creation, Reminder.
-  
-    * **Numeric**\
- Color, Comments Size, Cost, Parent Task ID, Percent Complete, Priority, Risk, Subtask Completion, Task ID.
-  
-    * **Other**\
- Dependency, Flag, Icon, Lock, Position.
-  
-    * **Text (Multi)**\
- Allocated To, Category, File Link, Tags.
-  
-    * **Text (Single)**\
- Allocated By, Comments Format, Created By, External ID, Last Modified By, Path, Status, Title, Version.
-  
-    * **Time Period**\
- Time Estimate, Time Remaining, Time Spent
+    * **Date/Time** Completion, Due, Start, Last Modified, Creation, Recurrence, Reminder.
+    * **Numeric** Color, Comments Size, Cost, Parent Task ID, Percent Complete, Priority, Risk, Subtask Completion, Task ID.
+    * **Other** Dependency, Flag, Icon, Lock, Position.
+    * **Text (Multi)** Allocated To, Category, File Link, Tags.
+    * **Text (Single)** Allocated By, Comments Format, Created By, External ID, Last Modified By, Path, Status, Title, Version.
+    * **Time Period** Time Estimate, Time Remaining, Time Spent
   
 3. Toggles toggles the direction of alphabetic sorting.
 4. Moves the selected attribute (row) up one place.
