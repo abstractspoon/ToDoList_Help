@@ -24,16 +24,16 @@ The following types are currently available:
 ![comments-bar-parts](/ToDoList_Help/images/screenshots/comments-bar-parts.png)
 
 1. **Comments**\
- Specifies the type used by the currently selected tasks.\
+Specifies the type used by the currently selected tasks.
   
 2. **Insert Date**\
- Inserts the current date into the Task Comments if it is focused. \
+Inserts the current date into the Task Comments if it is focused.
   
 3. **Insert Time**\
- Inserts the current time into the Task Comments if it is focused. \
+Inserts the current time into the Task Comments if it is focused.
   
 4. **Insert Date and Time**\
- Inserts the current date and time into the Task Comments if it is focused.
+Inserts the current date and time into the Task Comments if it is focused.
 
 -----
 
