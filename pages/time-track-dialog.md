@@ -22,7 +22,7 @@ You can also double-click the title bar of the Timer Tracker window to collapse 
 
 1. Keeps the Time Tracker dialog in front of all other windows on the Windows Desktop.
 2. Opens this page,
-3. Typing in this field selects the first matching task, after which `<F3>` and `<Shift\> + \<F3>` will cycle forwards or backwards through any other matches.
+3. Typing in this field selects the first matching task, after which `<F3>` and `<Shift>+<F3>` will cycle forwards or backwards through any other matches.
 
 -----
 
