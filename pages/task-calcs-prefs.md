@@ -10,7 +10,7 @@ Configures various task attribute calculations offered by the core application.
 
 **Note**: The use of the word 'Calculation' here should not be confused with the 'Custom Attributes > Calculation' data type. They are wholly distinct concepts.
 
-Note; Calculated values are typically rendered in a lighter colour to distinguish them from user-assigned data values.
+**Note**: Calculated values are typically rendered in a lighter colour to distinguish them from user-assigned data values.
 
 **Note**: Enabling some of these preferences will disable the corresponding 'Attribute Editor' fields and show a 'Calculated' tooltip.
 
@@ -70,9 +70,7 @@ No further explanation required.
  Whether or not completed subtasks should be included in this calculation.
 
 **Keep a task's time estimate synchronised with its start and due dates (and vice versa)**  
-Auto-calculates a task's 'Time Estimate' as 'Due Date - Start Date' whenever either of those dates changes.  
-
-Also recalculate a task's 'Due Date' as 'Start Date' + 'Time Estimate' whenever the 'Time Estimate' changes.
+Auto-calculates a task's 'Time Estimate' as 'Due Date - Start Date' whenever either of those dates changes, and also recalculates a task's 'Due Date' as 'Start Date' + 'Time Estimate' whenever the 'Time Estimate' changes.
 
 **Automatically adjust a task's start and due dates when its dependency's dates changes**  
 Propagates date changes to dependent tasks.
@@ -85,22 +83,22 @@ Specifies the period of time within which the 'Task Tree' and 'List View' will s
 
 **Calculate a task's 'Remaining Time' as:**  
 No further explanation required.
-* **Due date - Current date**  
-* **Time estimate - Time spent**  
-* **Time estimate x (1 - % Completion)**  
+* Due date - Current date  
+* Time estimate - Time spent  
+* Time estimate x (1 - % Completion)  
 
 **Display a task's 'Due' date as:**  
 Specifies how to to sort and display the 'Due Date' of parent tasks.
-* **The earliest of its due date and all its subtasks' due dates**
-* **The latest of its due date and all its subtasks' due dates**
-* **Its assigned date**
+* The earliest of its due date and all its subtasks' due dates
+* The latest of its due date and all its subtasks' due dates
+* Its assigned date
 
 **Display a task's 'Start' date as:**  
 Specifies how to to sort and display the 'Start Date' of parent tasks.
 
-* **The earliest of its start date and all its subtasks' start dates**
-* **The latest of its start date and all its subtasks' start dates**
-* **Its assigned date**
+* The earliest of its start date and all its subtasks' start dates
+* The latest of its start date and all its subtasks' start dates
+* Its assigned date
 
 -----
 
