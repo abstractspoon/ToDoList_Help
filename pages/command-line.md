@@ -342,7 +342,7 @@ tdl://
 
 1. Specify only the ID of the task to be selected in the currently active tasklist.
 
-Example: `tdl:%%//%%2`  
+Example: `tdl://2`  
 
 ### See Also
 
@@ -350,7 +350,7 @@ Edit > Copy As > Task Link
 
 2. Specify the fully qualified, and escaped, path of a tasklist to be opened/selected, followed by a question mark, and then the task ID of interest.
 
-Example: `tdl:%%//%%C:%%/%%My%20Tasklists%%/%%My%20Tasklist?3`
+Example: `tdl://C:/My%20Tasklists/My%20Tasklist?3`
 
 ### See Also
 
