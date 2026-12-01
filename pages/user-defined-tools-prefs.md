@@ -18,16 +18,15 @@ Allows the configuration of up to 50 tools, each of which can run an external sc
 
 ![udt-prefs-bar-parts](/ToDoList_Help/images/screenshots/udt-prefs-bar-parts.png)  
 
-1.  New External Tool | Creates a new tool for running external scripts or executables, and prompts for an identifiable name |
-| 2 | New ToDoList Tool | Creates a new tool for automating ToDoList itself (see screenshot), and prompts for an identifiable name |
-|  --- | --- | --- |
-| 3 | Edit Tool Label | Begins editing the selected tool's label|
-| 4 | Duplicate Tool | Duplicates the selected tool|
-| 5 | Delete Tool | Deletes the selected tool|
-| 6 | Move Tool Up | Moves the selected tool up one row|
-| 7 | Move Tool Down | Moves the selected tool down one row|
-| 8 | Display in toolbar | Inserts the tools into the Main Toolbar (or the Custom Toolbar if the Main Toolbar has been hidden|
-| 9 | Import UDTs... | Allows you to import existing UDTs that are stored elsewhere in another Preferences file. This can be helpful if you work in a team or have backed up your Preferences and want to restore just the UDTs.|
+1. Creates a new tool for running external scripts or executables, and prompts for an identifiable name
+2. Creates a new tool for automating ToDoList itself (see screenshot), and prompts for an identifiable name
+3. Begins editing the selected tool's label
+4. Duplicates the selected tool (row)
+5. Deletes the selected tool (row)
+6. Moves the selected tool (row) up one place
+7. Moves the selected tool down one row
+8. Inserts the tools into the Main Toolbar (or the Custom Toolbar if the Main Toolbar has been hidden) upon completion of the dialog.
+9. Imports existing UDTs that are stored in another Preferences file.
 
 -----
 
@@ -52,10 +51,9 @@ Displays the command-line arguments for the tool as specified below.
 **Arguments**\
  Specifies command-line arguments to be passed to the tool.
 
-To allow you to pass information about the active tasklist and/or the currently selected task, click the ![dropmenu](/ToDoList_Help/images/icons/dropmenu.png) (menu) button to display a menu of data-placeholders which ToDoList will substitute when you run the tool.\
- ![udt_args](/ToDoList_Help/images/screenshots/udt_args.png)
+To allow you to pass information about the active tasklist and/or the currently selected task, click the ![dropmenu](/ToDoList_Help/images/buttons/dropmenu.png) (menu) button to display a menu of data-placeholders which ToDoList will substitute when you run the tool.
 
-The following table contains all currently supported placeholders (which should always be in **lower-case**):
+![udt_args](/ToDoList_Help/images/screenshots/udt_args.png)
 
 |Menu Item|Placeholder|Comments|
 |  --- | --- | --- |
@@ -90,8 +88,8 @@ The following table contains all currently supported placeholders (which should 
 **Icon**  
 Specifies an identifying image used in the [Tools Menu](tools-menu) and toolbar.
 
-* The ![icon](/ToDoList_Help/images/icons/icon.png) (icon) button selects from ToDoList's built-in icons
-* The ![folder](/ToDoList_Help/images/icons/folder.png) (browse) button selects an image file (.ico, .bmp, .png, .jpg) or a executable file from which the the primary icon  will be used.
+* The ![icon](/ToDoList_Help/images/buttons/icon.png) (icon) button selects from ToDoList's built-in icons
+* The ![folder](/ToDoList_Help/images/buttons/folder.png) (browse) button selects an image file (.ico, .bmp, .png, .jpg) or a executable file from which the the primary icon  will be used.
 
 **Test Tool**  
 This allows you to run the selected tool using the currently selected task for data if the arguments require it. On clicking the button, a "Test Tool" window displays to tell you "Tool 'path\name.ext' will be run using the following commandline arguments: '-your args'. It will prompt "Do you want to continue?" with a 'Yes' or 'No' button. The arguments will be filled in with currently available data - you will be prompted if required for user data.
