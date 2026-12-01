@@ -10,7 +10,7 @@ Exports only those tasks matching the current filter (or all tasks if no filter 
 Exports only the currently selected tasks.
 
 * **Including parent task**\
-Includes the parents of the selected tasks if they are not selected.\
+Includes the parents of the selected tasks if they are not selected.
 
 * **Including subtask**\
 Includes the subtasks of the selected tasks if they are not selected.

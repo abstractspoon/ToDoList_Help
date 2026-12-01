@@ -15,7 +15,7 @@ This comments type presents as a simple text editor, and stores comments in [Mar
 
 ### Left (or Top) Pane
 
-// TODO
+Provides a basic text editor.
 
 -----
 

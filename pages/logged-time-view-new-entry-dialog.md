@@ -18,10 +18,10 @@ Creates a new log entry.
  Specifies the task associated with the log entry.
 
 **Task ID**\
- Specifies the ID of the task associated with the log entry. Readonly.
+ Displays the ID of the task associated with the log entry. (Readonly)
 
 **Time Spent**\
- Specifies the elapsed time of the log entry.\
+ Specifies the elapsed time of the log entry.
   
 * **Also add time to task 'Time Spent'**\
  Update the [task Time Spent](task Time Spent) with the elapsed time value.

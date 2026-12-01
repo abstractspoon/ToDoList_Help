@@ -27,7 +27,6 @@ Specifies which date types to offset.
 * Due Date
 * Completion Date
 * Reminder
-* (zero or more [Custom Date Attributes](custom-attributes#date))
 
 **Direction**  
 Specifies the direction in which the dates will be offset.
@@ -36,7 +35,7 @@ Specifies the direction in which the dates will be offset.
 Specifies the amount, and in what units, by which each date will be offset.
 
 **Offset subtask dates by same amount**  
-Also offsets all other **unselected** subtasks' dates.
+Also offsets all other <ins>unselected</ins> subtasks' dates.
 
 * **Including 'Reference' subtasks**\
  Also offsets such subtasks which are [Task References](reference-tasks).

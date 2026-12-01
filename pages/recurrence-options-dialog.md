@@ -51,7 +51,7 @@ Task repeats after the specified interval in months.
 **Day** `<1-31>` **of every** `<interval>` **months**  
 Task repeats on the specified day of the month, after the specified interval in months.
 
-**The** `<first/second/third/fourth/fifth\> \<Monday-Sunday>` **of every** `<interval>` **months**  
+**The** `<first/second/third/fourth/fifth> <Monday-Sunday>` **of every** `<interval>` **months**  
 Task repeats on the specified day of the week, after the specified interval in months.
 
 -----
@@ -63,10 +63,10 @@ Task repeats on the specified day of the week, after the specified interval in m
 **Every** `<interval>` **years**  
 Task repeats after the specified interval in years.
 
-**Every** `<January-December\> \<1-31>`  
+**Every** `<January-December> <1-31>`  
 Task repeats on the specified day of the year, every year.
 
-**The** `<first/second/third/fourth/fifth\> \<Monday-Sunday>` **of** `<January-December>`  
+**The** `<first/second/third/fourth/fifth> <Monday-Sunday>` **of** `<January-December>`  
 Task repeats on the specified day of the week, of the specified month of the year, every year.
 
 -----
@@ -79,13 +79,13 @@ Task stops repeating after the specified number of completions.
 **Calculate next occurrence**  
 
 * **From Due Date**\
- The task's new due date is calculated from its old due date regardless of when the task is actually completed.
-
+ The task's new due date is calculated from its old due date regardless of when the task is actually completed.\
+\
 ie. Whether you complete the task early, late, or on-time, the next occurrence will always be the same.
 
 * **From Completion Date**\
- The task's new due date is calculated from its completion date.
-
+The task's new due date is calculated from its completion date.\
+\
 eg. You had scheduled a monthly task to get a haircut but you were 2 weeks late on one occasion.
 Your following haircut would be scheduled a month from the date you actually received your haircut, not from the date you were scheduled to get it.
 
@@ -95,23 +95,20 @@ Your following haircut would be scheduled a month from the date you actually rec
 **When I complete this task**  
 
 * **Reuse the existing task**\
- 
 This is the default. The existing task is reverted to an incomplete state:  
-* Completion date is cleared
-* Time Spent is cleared
-* Percentage Completion is cleared
-* Status is set to its default state
-* Comments are cleared if **Preserve Comments** is not set\
-  
-
+    * Completion date is cleared
+    * Time Spent is cleared
+    * Percentage Completion is cleared
+    * Status is set to its default state
+    * Comments are cleared if **Preserve Comments** is not set
+\
 **Note**: If the task is a parent then its subtasks are also reverted to an incomplete state.
 
 * **Create a new task**\
- 
-A copy of the completed task is inserted below the existing task and is initialised to an incomplete state as above.
-
-If the task contains subtasks then these are also copied and initialised to an incomplete state.
-
+A copy of the completed task is inserted below the existing task and is initialised to an incomplete state as above.\
+\
+If the task contains subtasks then these are also copied and initialised to an incomplete state.\
+\
 Furthermore, any tasks which were dependent on the 'old' task are updated to reference the newly created task.
 
 * **Ask me what to do**\

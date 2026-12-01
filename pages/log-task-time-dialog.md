@@ -1,9 +1,11 @@
 # Add Time to Task Log File Dialog
 
 ([Menu Bar > Edit > Other Task Attributes](edit-other-attrib-menu) > Add Time to Task Log File)
+
 ![add-task-time-dialog](/ToDoList_Help/images/screenshots/add-task-time-dialog.png)
 
 ([Menu Bar > Edit > Other Task Attributes](edit-other-attrib-menu) > Start/Stop Time Tracking)
+
 ![log-task-time-dialog](/ToDoList_Help/images/screenshots/log-task-time-dialog.png)
 
 -----
@@ -44,7 +46,7 @@ Closes the dialog and updates the log file (and Time Spent).
 Closes the dialog without taking any action.
 
 **Apply**  
-Updates the log file (and Time Spent) **without closing the dialog** (if you have multiple entries to add). This field only appears for manual log additions.
+Updates the log file (and Time Spent) <ins>without closing the dialog</ins> (if you have multiple entries to add). This field only appears for manual log additions.
 
 -----
 

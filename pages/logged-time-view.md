@@ -23,8 +23,8 @@ Does not support:
 
 ![logged-time-view-bar-parts](/ToDoList_Help/images/screenshots/logged-time-view-bar-parts.png)  
 
-1. Specifies the active month, for quick navigation. Remains synchronised as you scroll the view.
-2. Specifies the active year, for quick navigation. Remains synchronised as you scroll the view.
+1. Specifies the active month, for quick navigation. Remains synchronised as the view is scrolled.
+2. Specifies the active year, for quick navigation. Remains synchronised as the view is scrolled.
 3. Scrolls 'Today' into view.
 4. Changes the view to show a single day.
 5. Changes the view to show three days.
@@ -47,6 +47,7 @@ Does not support:
 
 **Dragging the middle of a log entry**\
  Dragging an entry anywhere other than its ends will move the entire entry without changing its duration.  
+ 
 **Note**: An entry can also be dragged horizontally to another day (column).
 
 **Double-clicking a log entry**\

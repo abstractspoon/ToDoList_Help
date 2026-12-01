@@ -10,10 +10,12 @@
 
 Selectively pastes the attributes of a task previously copied to the Windows Clipboard to the selected tasks.
 
+-----
+
 ### Related Fields
 
 **All attributes, including:**  
-Pastes the values of all attributes, optionally excluding the following attributes:
+Pastes the values of all attributes, optionally excluding the following:
 * Task Title
 * Comments
 * Custom Attributes
