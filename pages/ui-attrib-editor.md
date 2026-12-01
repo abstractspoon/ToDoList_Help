@@ -16,11 +16,8 @@ Fields are typically edited by double-clicking the text portion, or single-click
 
 ![task-attributes-bar-parts](/ToDoList_Help/images/screenshots/task-attributes-bar-parts.png)  
 
-1. **Single-click Editing**\
- Requires only a single-click on the text portion of the field to initiate editing.
-  
-2. **Group Attributes**\
- Groups attributes by their type. Types are:
+1. Requires only a single-click on the text portion of the field to initiate editing.
+2. Groups attributes by their type. Types are:
     * **Date/Time**\
  Completion, Due, Start, Last Modified, Creation, Reminder.
   
@@ -39,23 +36,12 @@ Fields are typically edited by double-clicking the text portion, or single-click
     * **Time Period**\
  Time Estimate, Time Remaining, Time Spent
   
-1. **Toggle Sort Direction**\
- Repeated clicking toggles the direction of alphabetic sorting.\
-  
-2. **Move Attribute Up**\
- Moves the selected attribute (row) up one place.\
-  
-3. **Move Attribute Down**\
- Moves the selected attribute (row) down one place.\
-  
-4. **Reset Attribute Moves**\
- Restores the default attribute (row) positions.\
-  
-5. **Set Label Background Colour**\
- Opens the Windows Color dialog for picking a colour to identify the selected attribute's label.\
-  
-6. **Clear Label Background Colour**\
- Clears the selected attribute's label background colour.
+3. Toggles toggles the direction of alphabetic sorting.
+4. Moves the selected attribute (row) up one place.
+5. Moves the selected attribute (row) down one place.
+6. Restores the default attribute (row) positions.
+7. Prompts to choose a colour to identify the selected attribute's label.
+8. Clears the selected attribute's label background colour.
 
 -----
 
