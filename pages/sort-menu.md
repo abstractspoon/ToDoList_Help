@@ -63,7 +63,7 @@ Sorts tasks by their icon index. Essentially this just separates and groups task
 **Modified Date**  
 Sorts tasks by their last modified date and time.
 
-**% Completion**  
+**Percent Complete**  
 Sorts tasks by their degree of completion.
 
 **Priority**  
@@ -102,9 +102,11 @@ Sorts tasks by the amount of time that has been spent on them.
 **Version**  
 Sorts tasks by their version.
 
-**Note**: Selecting one of these operations has the same effect as clicking on the tasklist column headers.  
-**Note**: Sorting twice on the same column will toggle the search direction.  
-**Note**: Custom Attributes which have the 'Sortable' Feature will may also appear here.
+**Note**: Selecting one of these operations has the same effect as clicking on the tasklist column headers.
+
+**Note**: Sorting twice on the same column will toggle the search direction.
+
+**Note**: Custom Attributes which have the 'Sortable' Feature will also appear here.
 
 -----
 
