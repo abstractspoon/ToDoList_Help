@@ -46,7 +46,7 @@ To insert an image (or other file) into the Simple Text comment area you have a 
 
 In all cases, this will result in a URL link to the chosen file(s), unlike the [Rich Text Comments](rich-text-comments) which allows files and images to be embedded alongside the text content.
 
-`[Ctrl]` + Clicking the URL will open the file/image from its original file location.
+`<Ctrl>` + Clicking the URL will open the file/image from its original file location.
 
 -----
 
