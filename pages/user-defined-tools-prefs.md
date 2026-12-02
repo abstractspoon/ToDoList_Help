@@ -70,12 +70,13 @@ To allow you to pass information about the active tasklist and/or the currently 
 |Selected Task Alloc By|$(seltallocby)|Name of the person who allocated the current selected task|
 |Selected Task Alloc To|$(seltallocto)|Name of the person to whom the current selected task is allocated|
 |Selected Task Custom Attribute|$(seltcustom, var_cust1)|Value of the custom attribute with an ID of 'var_cust1' for the current selected task|
-|User Date|$(userdate, var_date1, "Date Prompt", default_date)|(see 'User placeholders' below)|
+|User Date|$(userdate, var_date1, "Date Prompt", default_date)|(see [User placeholders](#user-placeholders) below)|
 |User Filepath|$(userfile, var_file1, "File Prompt", default_path)|(see 'User placeholders' below)|
 |User Folder|$(userfolder, var_folder1, "Folder Prompt", default_folder)|(see 'User placeholders' below)|
 |User Text|$(usertext, var_text1, "Text Prompt", default_text)|(see 'User placeholders' below)|
 |Today's Date|$(todaysdate)|Date in ISO format|
 
+<a id="user-placeholders"></a>
 \> **User placeholders**\
  These placeholders (prefixed by 'user') will cause the user (you) to be prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes.
 \>
