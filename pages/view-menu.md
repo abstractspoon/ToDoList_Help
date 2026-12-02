@@ -33,22 +33,15 @@ Reverts any 'Maximise' commands currently in effect.
 -----
 
 **Set Focus**\
-![view-set-focus-submenu](/ToDoList_Help/images/screenshots/view-set-focus-submenu.png)\
+Moves the keyboard focus to the specified user-interface element (if visible).
 
-* **Task View**\
-Moves the keyboard focus to the active task view (if visible).
+![view-set-focus-submenu](/ToDoList_Help/images/screenshots/view-set-focus-submenu.png)
 
-* **Task Comments**\
-Moves the keyboard focus to the Task Comments (if visible).
-
-* **Task Attributes**\
-Moves the keyboard focus to the Attribute Editor (if visible).
-
-* **Project Name**\
-Moves the keyboard focus to the Project Name field (if visible).
-
-* **Filter Bar**\
-Moves the keyboard focus to the first field in the Filter Bar (if visible).
+* Task View
+* Task Comments
+* Task Attributes
+* Project Name
+* Filter Bar
 
 -----
 
@@ -56,19 +49,22 @@ Moves the keyboard focus to the first field in the Filter Bar (if visible).
 Activates the next task Task View in the order shown in the Task View Tab Bar. When the last tab is reached, activation returns to the the Task Tree.
 
 **Activate Task View**\
-Displays a list of available task views for activation.\
-![view-activate-view-submenu](/ToDoList_Help/images/screenshots/view-activate-view-submenu.png)\
+Displays a list of available task views for activation.
+
+![view-activate-view-submenu](/ToDoList_Help/images/screenshots/view-activate-view-submenu.png)
 {% include_relative includes/task-views-common.md %}
 
 **Task View Visibility**\
-Enables selected task views to be hidden.\
-![view-task-view-vis-submenu](/ToDoList_Help/images/screenshots/view-task-view-vis-submenu.png)\
+Enables selected task views to be hidden.
+
+![view-task-view-vis-submenu](/ToDoList_Help/images/screenshots/view-task-view-vis-submenu.png)
 {% include_relative includes/task-views-common.md %}
 
 -----
 
-**Task View Font**\
-![view-task-font-submenu](/ToDoList_Help/images/screenshots/view-task-font-submenu.png)\
+**Task View Font**
+
+![view-task-font-submenu](/ToDoList_Help/images/screenshots/view-task-font-submenu.png)
 
 * **Increment Font Size**\
 Increases the size of the font by 1 point and updates the Preferences.
@@ -89,7 +85,8 @@ Activates the next tasklist in the order shown in the Tasklist Tab Bar.
 
 -----
 
-**Expand / Collapse**\
+**Expand / Collapse**
+
 ![view-expand-collapse-submenu](/ToDoList_Help/images/screenshots/view-expand-collapse-submenu.png)
 
 * **All Tasks**\
@@ -142,8 +139,10 @@ Updates the filter on the active tasklist. Useful if you have made a change to t
 **Note**: this action is only necessary if you have turned off automatic re-filtering in the preferences.
 
 **Activate Filter**\
-Displays a list of available filters for activation.\
-![view-activate-filter-submenu](/ToDoList_Help/images/screenshots/view-activate-filter-submenu.png)\
+Displays a list of available filters for activation.
+
+![view-activate-filter-submenu](/ToDoList_Help/images/screenshots/view-activate-filter-submenu.png)
+
 -----
 
 **Show Time Tracker**\
@@ -156,6 +155,7 @@ Displays the [Task Reminders](show-reminder-dialog) window and brings it to the 
 
 **Bar Visibility**\
 Allows the visibility of any (or all) of the 'bars' (except the Menu Bar) to be toggled.
+
 ![view-bar-vis-submenu](/ToDoList_Help/images/screenshots/view-bar-vis-submenu.png)
 
 * **Show All**\
