@@ -2,12 +2,6 @@
 
 -----
 
-### Description
-
-// TODO
-
------
-
 [Afrikaans (South Afrika)](/ToDoList_Help/dictionaries\Afrikaans%20(South%20Afrika).zip)\
 [Bulgarian](/ToDoList_Help/dictionaries\Bulgarian.zip)\
 [Catalan](/ToDoList_Help/dictionaries\Catalan.zip)\
@@ -49,11 +43,10 @@
 [Swedish](/ToDoList_Help/dictionaries\Swedish.zip)\
 [Ukrainian](/ToDoList_Help/dictionaries\Ukrainian.zip)\
 [Welsh](/ToDoList_Help/dictionaries\Welsh.zip)\
-[Zulu (South Africa)](/ToDoList_Help/dictionaries\Zulu%20(South%20Africa).zip)\
-
+[Zulu (South Africa)](/ToDoList_Help/dictionaries\Zulu%20(South%20Africa).zip)
 
 -----
 
 ### See Also
 
-[Spell Checking](spell-check-dialog)
+[Spell Check Dialog](spell-check-dialog)
