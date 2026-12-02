@@ -14,60 +14,60 @@ Provides options for configuring the [Workload View](workload-view).
 
 ### Related Fields
 
-**Column Visibility**  
+**Column Visibility**\
 Specifies which columns to show in the left hand pane (tree part) after the task title.
 
-**Allocations**  
+**Allocations**
 
 * **Use 'Time Estimate' in preference to 'Duration' when calculating allocations**\
- // TODO  
+// TODO\
 
 * **Auto-calculate missing allocations**\
- // TODO  
+// TODO\
 
 * **Recalculate allocations when the 'Time Estimate' or 'Duration' changes**\
- // TODO \
-  
+// TODO \
+
   * **Adjust allocations equally**\
- // TODO \
-  
+// TODO \
+
   * **Adjust allocations in proportion to their existing values**\
- // TODO  
+// TODO\
 
 * **Include tasks without dates in calculations for 'Current Period'**\
- // TODO  
+// TODO\
 
 * **Enable 'Overload' display**\
- // TODO  
+// TODO\
 
 * **Enable 'Underload' display**\
- // TODO  
+// TODO\
 
 * **'Overlapping' tasks colour**\
- // TODO  
+// TODO\
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and updates the [Workload View](workload-view).
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Workload View](workload-view)  
-[Workload > Edit Allocations Dialog](workload-view-edit-alloc-dialog)  
+[Workload View](workload-view)\
+[Workload > Edit Allocations Dialog](workload-view-edit-alloc-dialog)\
 
-[View Menu](view-menu)  
+[View Menu](view-menu)\
 [Task Views](views)

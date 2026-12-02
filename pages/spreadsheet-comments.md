@@ -16,41 +16,41 @@ This comments type presents as a spreadsheet, and stores comments in XML.
 
 ### Menu Bar
 
-![spreadsheet-comments-menubar](/ToDoList_Help/images/screenshots/spreadsheet-comments-menubar.png)  
+![spreadsheet-comments-menubar](/ToDoList_Help/images/screenshots/spreadsheet-comments-menubar.png)\
 
-**File**  
+**File**\
 ![spreadsheet-comments-file-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-file-menu.png)
 
-**Edit**  
+**Edit**\
 ![spreadsheet-comments-edit-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-edit-menu.png)
 
-**View**  
+**View**\
 ![spreadsheet-comments-view-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-view-menu.png)
 
-**Cells**  
+**Cells**\
 ![spreadsheet-comments-cells-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-cells-menu.png)
 
-**Sheet**  
+**Sheet**\
 ![spreadsheet-comments-sheet-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-sheet-menu.png)
 
-**Formula**  
+**Formula**\
 ![spreadsheet-comments-formula-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-formula-menu.png)
 
-**Help**  
+**Help**\
 ![spreadsheet-comments-help-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-help-menu.png)
 
 -----
 
 ### Toolbar
 
-![spreadsheet-comments-toolbar](/ToDoList_Help/images/screenshots/spreadsheet-comments-toolbar.png)  
+![spreadsheet-comments-toolbar](/ToDoList_Help/images/screenshots/spreadsheet-comments-toolbar.png)\
 // TODO
 
 -----
 
 ### Formula Bar
 
-![spreadsheet-comments-formula-bar](/ToDoList_Help/images/screenshots/spreadsheet-comments-formula-bar.png)  
+![spreadsheet-comments-formula-bar](/ToDoList_Help/images/screenshots/spreadsheet-comments-formula-bar.png)\
 // TODO
 
 -----

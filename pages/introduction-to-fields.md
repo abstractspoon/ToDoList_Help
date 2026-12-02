@@ -9,7 +9,7 @@ ToDoList has a number of built-in fields for every task. The following is not a 
 
 As you select each task (a row in the grid) the Edit Field area of the main window will change to display fields in editable controls. The task Title is the only field which can be changed in the grid. Almost all other fields are modified with the edit controls outside of the grid. (Icons are an exception.)
 
-You can change the fields that you see in the grid and in the edit area by right-clicking the column-header, and selecting Task Attribute Visibility.  
+You can change the fields that you see in the grid and in the edit area by right-clicking the column-header, and selecting Task Attribute Visibility.\
 ![atbvis0](/ToDoList_Help/images/screenshots/atbvis0.png)
 
 In the editor which gets displayed you will find that you can display a field in the grid and not have it editable, and you can have a field that is editable without the data showing in the grid. For details on this, see [Task Attribute Visibility](task-attribute-visibility).

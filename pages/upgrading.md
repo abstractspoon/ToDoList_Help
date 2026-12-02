@@ -8,10 +8,10 @@ ToDoList is very good about not corrupting data between releases. However, preca
 
 ## Checking for updates
 
-To check for updates automatically. See the checkbox:  
+To check for updates automatically. See the checkbox:\
 menu > Preferences > General > Automatically check for updates on startup
 
-To check for an update manually for your current release, go to:  
+To check for an update manually for your current release, go to:\
 menu > Help > Check for Updates...
 
 ToDoList makes a network connection to the update server. When checking manually, a short message confirms if an update is not available.

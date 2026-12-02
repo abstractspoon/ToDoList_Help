@@ -16,7 +16,7 @@ Edits an existing connection's visual attributes.
 
 {% include_relative includes/evidence-board-conn-common.md %}
 
-**Modify all connections of the same type**  
+**Modify all connections of the same type**\
 Choose this option to modify all connections having the same 'Type' attribute value.
 
 **Note**: Choosing this option will display checkboxes alongside the attribute fields to control what attribute values to update.
@@ -27,17 +27,17 @@ Choose this option to modify all connections having the same 'Type' attribute va
 
 ### Other Fields
 
-**OK**  
+**OK**\
 Closes the dialog and updates the specified connection attributes.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 ### See Also
 
-[Evidence Board View](evidence-board-view)  
-[Evidence Board > New Connection Dialog](evidence-board-view-new-conn-dialog)  
-[Evidence Board > Preferences Dialog](evidence-board-view-prefs-dialog)  
-[View Menu](view-menu)  
+[Evidence Board View](evidence-board-view)\
+[Evidence Board > New Connection Dialog](evidence-board-view-new-conn-dialog)\
+[Evidence Board > Preferences Dialog](evidence-board-view-prefs-dialog)\
+[View Menu](view-menu)\
 [Task Views](views)

@@ -15,32 +15,32 @@ Creates dependencies between the selected task and one or more others.
 
 ### Related Fields
 
-**Grid**  
+**Grid**
 
 * **Dependency Column**\
- Lists the tasks upon which the selected task is dependent. The droplist allows tasks to be searched by 'Title' or 'ID'.
+Lists the tasks upon which the selected task is dependent. The droplist allows tasks to be searched by 'Title' or 'ID'.
 
 * **Lead In (Days) Column**\
- Specifies an offset between the 'Due Date' of the dependency and the 'Start Date' of the selected task.
+Specifies an offset between the 'Due Date' of the dependency and the 'Start Date' of the selected task.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page
 
-**OK**  
+**OK**\
 Closes the dialog and updates the selected task's dependencies.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Edit > Other Task Attributes Menu](edit-other-attrib-menu)  
-[All Dialogs](other-dialogs)  
-[Task Dependencies](dependencies)  
+[Edit > Other Task Attributes Menu](edit-other-attrib-menu)\
+[All Dialogs](other-dialogs)\
+[Task Dependencies](dependencies)\
 [Gantt Chart View](gantt-view)

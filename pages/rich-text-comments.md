@@ -33,7 +33,7 @@ This comments type presents as an advanced text editor, and stores comments in [
 
 ### Ruler
 
-Shows the position of all tabstops and allows their repositioning.  
+Shows the position of all tabstops and allows their repositioning.\
 
 ![rich-text-comments-ruler](/ToDoList_Help/images/screenshots/rich-text-comments-ruler.png)
 -----
@@ -72,11 +72,11 @@ Use any of the following methods to insert a file or image into comments:
 
 ### See Also
 
-[Rich Text Comments Preferences Dialog](rich-text-comments-prefs-dialog)  
-[Rich Text Comments > Create Link to File Dialog](rich-text-comments-link-choice-dialog)  
-[Rich Text Comments > Context Menu](rich-text-comments-context-menu)  
-[Rich Text Comments > Find in Comments Dialog](rich-text-comments-find-dialog)  
-[Rich Text Comments > Insert Table Dialog](rich-text-comments-table-dialog)  
-[Rich Text Comments > Replace in Comments Dialog](rich-text-comments-replace-dialog)  
+[Rich Text Comments Preferences Dialog](rich-text-comments-prefs-dialog)\
+[Rich Text Comments > Create Link to File Dialog](rich-text-comments-link-choice-dialog)\
+[Rich Text Comments > Context Menu](rich-text-comments-context-menu)\
+[Rich Text Comments > Find in Comments Dialog](rich-text-comments-find-dialog)\
+[Rich Text Comments > Insert Table Dialog](rich-text-comments-table-dialog)\
+[Rich Text Comments > Replace in Comments Dialog](rich-text-comments-replace-dialog)\
 
 {% include_relative includes/task-comments-see-also.md %}

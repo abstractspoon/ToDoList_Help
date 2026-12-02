@@ -22,25 +22,25 @@ Check the boxes of those attribute values that you want displayed as columns in 
 ### Manage edit/filter field visibility
 
 **Always show all available fields**\
- This option will display all edit and filter bar fields regardless of which columns 'rows' are ticked.\
- \
- **Note**: The edit and filter bar 'columns' are disabled in this option.
+This option will display all edit and filter bar fields regardless of which columns 'rows' are ticked.
+
+**Note**: The edit and filter bar 'columns' are disabled in this option.
 
 **Show fields whose corresponding column is visible**\
- This option results in the display of only those edit and filter bar fields whose corresponding column 'row' is ticked.\
- \
- **Note**: The edit and filter bar 'columns' are disabled in this option.
+This option results in the display of only those edit and filter bar fields whose corresponding column 'row' is ticked.
+
+**Note**: The edit and filter bar 'columns' are disabled in this option.
 
 **Control each field individually**\
- This option gives you total control over which edit and filter bar fields will be visible in the user interface.
+This option gives you total control over which edit and filter bar fields will be visible in the user interface.
 
 -----
 
 ### See Also
 
-[Task Tree View](tree-view)  
-[List View](list-view)  
-[Attribute Editor](ui-attrib-editor)  
-[Filter Bar](filter-bar)  
-[Preferences Dialog](preferences-dialog)  
+[Task Tree View](tree-view)\
+[List View](list-view)\
+[Attribute Editor](ui-attrib-editor)\
+[Filter Bar](filter-bar)\
+[Preferences Dialog](preferences-dialog)\
 [Attribute Visibility Dialog](attribute-visibility-dialog)

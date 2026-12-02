@@ -14,35 +14,35 @@ Allows one or more tasks to be imported from another ToDoList tasklist.
 
 ### Related Fields
 
-**Tasklist**  
+**Tasklist**\
 The full path of the tasklist to be imported.
 
-**Grid**  
+**Grid**\
 Choose which tasks to import using the [Shift] and [Ctrl] keys.
 
-**Select All**  
+**Select All**\
 Selects all tasks.
 
-**Select None**  
+**Select None**\
 Deslects all tasks.
 
-**Import subtasks of selected tasks**  
+**Import subtasks of selected tasks**\
 Imports the selected parent tasks and all their subtasks.
 
-**Reset creation date to today**  
+**Reset creation date to today**\
 Overwrites the imported task's original Creation Date with the date of importing.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and imports the selected tasks.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----

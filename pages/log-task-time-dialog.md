@@ -20,40 +20,40 @@ Adds time to the task log file, whether manually or as a result of Time Tracking
 
 ### Related Fields
 
-**Time Spent**  
+**Time Spent**\
 Specifies the amount and units to be added. Negative values are supported for manual log additions.
 
 * **Also add time to task 'Time Spent'**\
- Adds the elapsed time to the task's 'Time Spent' attribute. This field is only enabled for manual log additions.
+Adds the elapsed time to the task's 'Time Spent' attribute. This field is only enabled for manual log additions.
 
 **When**\
- The date and time of the log entry.
+The date and time of the log entry.
 
 **Comment**\
- An optional comment explaining the log entry.
+An optional comment explaining the log entry.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and updates the log file (and Time Spent).
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
-**Apply**  
+**Apply**\
 Updates the log file (and Time Spent) <ins>without closing the dialog</ins> (if you have multiple entries to add). This field only appears for manual log additions.
 
 -----
 
 ### See Also
 
-[Analyse Logged Time Dialog](analyse-logged-time-dialog)  
-[Logged Time View](logged-time-view)  
-[Task Time Preferences](task-time-tracking-prefs)  
-[Time Tracker Dialog](time-track-dialog)  
+[Analyse Logged Time Dialog](analyse-logged-time-dialog)\
+[Logged Time View](logged-time-view)\
+[Task Time Preferences](task-time-tracking-prefs)\
+[Time Tracker Dialog](time-track-dialog)\
 [Tracking Task Time](time-tracking)

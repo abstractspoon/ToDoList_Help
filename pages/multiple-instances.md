@@ -7,8 +7,8 @@ More than one instance of ToDoList can be run at the same time. This allows for 
 * Running different versions simultaneously for testing or comparison.
 * Running with different .ini configuration files.
 
-To choose the desired behavior go to   
-menu > Preferences > General > Allow multiple instances of ToDoList  
+To choose the desired behavior go to \
+menu > Preferences > General > Allow multiple instances of ToDoList\
 Close all instances of ToDoList and restart after changing this flag.
 
 To execute a different ToDoList.exe or to use a different .ini, create [desktop shortcuts](command-line#desktop-shortcuts) with unique targets. For example:

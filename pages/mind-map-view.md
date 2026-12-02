@@ -24,18 +24,18 @@ Does not support:
 
 ### Toolbar
 
-![mind-map-view-bar-parts](/ToDoList_Help/images/screenshots/mind-map-view-bar-parts.png)  
+![mind-map-view-bar-parts](/ToDoList_Help/images/screenshots/mind-map-view-bar-parts.png)\
 
 1. The position of the 'root' node:
     * Centre
     * Left
     * Right
-      
+    \
 2. Provides the following display options:
     * **Show Dependencies**\
-      Displays [Dependencies](Dependencies) between tasks as dotted lines.
+     Displays [Dependencies](Dependencies) between tasks as dotted lines.
     * **Straight-line connections**\
-      Displays parent-child links with straight lines.
+     Displays parent-child links with straight lines.
 
 -----
 
@@ -43,20 +43,20 @@ Does not support:
 
 {% include_relative includes/basic-tree-ops-common.md %}
 
-**Mouse-Wheel**  
+**Mouse-Wheel**
 
 * **Zooming**\
- Holding `<Ctrl>` down whilst wheeling will zoom the view in and out.
+Holding `<Ctrl>` down whilst wheeling will zoom the view in and out.
 
 * **Horizontal Scrolling**\
- Holding `<Shift>` down whilst wheeling will will scroll the view horizontally.
+Holding `<Shift>` down whilst wheeling will will scroll the view horizontally.
 
 * **Vertical Scrolling**\
- Scrolling the mouse-wheel without pressing a modifier-key will scroll the view vertically.
+Scrolling the mouse-wheel without pressing a modifier-key will scroll the view vertically.
 
 -----
 
 ### See Also
 
-[View Menu](view-menu)  
+[View Menu](view-menu)\
 [Task Views](views)

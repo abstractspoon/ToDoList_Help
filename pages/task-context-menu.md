@@ -33,21 +33,21 @@ See the [Edit Menu](edit-menu) for more detail.
 
 ![task-context-misc-menu](/ToDoList_Help/images/screenshots/task-context-misc-menu.png)
 
-**Scroll to Selected Task**  
+**Scroll to Selected Task**\
 See the [Move Menu](move-menu) for more detail.
 
-**Archive Selected Tasks**  
+**Archive Selected Tasks**\
 See the [Tools Menu](tools-menu) for more detail.
 
-**Email Selected Tasks**  
+**Email Selected Tasks**\
 See the [File Menu](file-menu) for more detail.
 
 -----
 
 ### See Also
 
-[Edit Menu](edit-menu)  
-[Move Menu](move-menu)  
-[Tools Menu](tools-menu)  
-[File Menu](file-menu)  
+[Edit Menu](edit-menu)\
+[Move Menu](move-menu)\
+[Tools Menu](tools-menu)\
+[File Menu](file-menu)\
 [New Task Menu](new-task-menu)

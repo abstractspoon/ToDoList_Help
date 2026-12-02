@@ -12,36 +12,36 @@ Inserts an image at the cursor position.
 
 ### Related Fields
 
-**Text**  
+**Text**\
 The 'alt' text to be assigned to the \<IMG\> definition.
 
-**URL**  
+**URL**\
 The URL to the image.
 
-**Alignment**  
+**Alignment**\
 How to align the image on the page: Left, Centre, or Right.
 
-**Width in pixels**  
+**Width in pixels**\
 Optionally specify the image width.
 
 -----
 
 ### Other Fields
 
-**OK**  
+**OK**\
 Closes the dialog and inserts the image.
 
-**Cancel**  
+**Cancel**\
 Close the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[HTML Comments](html-comments)  
-[HTML Comments Preferences Dialog](html-comments-prefs-dialog)  
-[HTML Comments > Context Menu](html-comments-context-menu)  
-[HTML Comments > Edit HTML Dialog](html-comments-edit-dialog)  
-[HTML Comments > Find/Replace Dialog](html-comments-find-replace-dialog)  
-[HTML Comments > Insert Link Dialog](html-comments-link-dialog)  
+[HTML Comments](html-comments)\
+[HTML Comments Preferences Dialog](html-comments-prefs-dialog)\
+[HTML Comments > Context Menu](html-comments-context-menu)\
+[HTML Comments > Edit HTML Dialog](html-comments-edit-dialog)\
+[HTML Comments > Find/Replace Dialog](html-comments-find-replace-dialog)\
+[HTML Comments > Insert Link Dialog](html-comments-link-dialog)\
 [HTML Comments > Insert Table Dialog](html-comments-table-dialog)

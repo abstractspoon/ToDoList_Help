@@ -14,14 +14,14 @@ Provides access to all currently open tasklists.
 
 ### Menu Commands
 
-**Close All**  
+**Close All**\
 Closes all the open tasklists, prompting you to save any edits as required.
 
 **Note**: If you have disabled 'prompting to save' then your edits will be saved automatically.
 
 -----
 
-**Window List**  
+**Window List**\
 Lists all open tasklists allowing easy keyboard switching.
 
 **Note**: The active tasklist is marked with a tick.
@@ -30,5 +30,5 @@ Lists all open tasklists allowing easy keyboard switching.
 
 ### See Also
 
-[File Menu](file-menu)  
+[File Menu](file-menu)\
 [Tasklist Tab Bar](ui-tasklist-bar)

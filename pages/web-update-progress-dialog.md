@@ -16,27 +16,27 @@ Displays progress in the currently installed version to the latest.
 
 ### Progress
 
-**1. Downloading latest update...**  
+**1. Downloading latest update...**\
 Downloads the zip file of the latest available version to a temporary location.
 
-**2. Unzipping update...**  
+**2. Unzipping update...**\
 Unzips the downloaded zip file to a temporary location.
 
-**3. Backing-up installation folder...**  
+**3. Backing-up installation folder...**\
 Backs up the currently installed version to a temporary location.
 
-**4. Copying updated files to installation folder...**  
+**4. Copying updated files to installation folder...**\
 Overwrites the currently installed version with the downloaded version.
 
-**5. Removing backup files...**  
+**5. Removing backup files...**\
 Deletes all temporary files and restarts ToDoList.
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**Cancel**  
+**Cancel**\
 1. Cancels the install
 2. Restores the original installed version
 3. Displays a confirmation message
@@ -48,5 +48,5 @@ Opens this page.
 
 ### See Also
 
-[Web Update Prompt Dialog](web-update-prompt-dialog)  
+[Web Update Prompt Dialog](web-update-prompt-dialog)\
 [Help Menu](help-menu)

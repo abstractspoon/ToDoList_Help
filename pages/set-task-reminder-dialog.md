@@ -34,42 +34,42 @@ The reminder sound can be changed from the default to play any sound file on the
 
 ### Related Fields
 
-**At this date and time**  
+**At this date and time**
 
 * **Date**\
- Specifies the date on which to be notified.
+Specifies the date on which to be notified.
 
 * **Time**\
- Specifies the time at which to be notified
+Specifies the time at which to be notified
 
-**Relative to due/start date**  
-Calculates the reminder by subtracting an offset from the Start or Due Date.  
+**Relative to due/start date**\
+Calculates the reminder by subtracting an offset from the Start or Due Date.\
 
 * **Remind me**\
- Specifies the offset
+Specifies the offset
 
 * **Before this task**\
- Specifies whether to offset time period from the
+Specifies whether to offset time period from the
 
-**Play this sound**  
+**Play this sound**\
 Optionally plays the specified sound file when the reminder occurs.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and updates the selected tasks' reminders.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Edit Menu](edit-menu)  
+[Edit Menu](edit-menu)\
 [Reminder Notification Window](show-reminder-dialog)

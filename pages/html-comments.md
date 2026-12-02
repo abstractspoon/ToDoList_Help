@@ -10,7 +10,7 @@
 
 This comments type presents as an advanced text editor, and stores comments as raw HTML, which provides excellent support for tables, hyperlinks, and images.
 
-**Note**: This also allows editing of the underlying raw HTML, should the editor fall short of requirements.  
+**Note**: This also allows editing of the underlying raw HTML, should the editor fall short of requirements.\
 **Note**: This plugin builds on the excellent [WinForms HTML Editor](https://github.com/Shadow-Cipher/msdn-code-gallery-community-s-z/tree/157b8a713d702e7e4b860a0b7cbc625340d00ad4/WinForms%20HTML%20Editor/[C%23]-WinForms%20HTML%20Editor) by Microsoft.
 
 -----
@@ -45,12 +45,12 @@ See [HTML Comments > Context Menu](html-comments-context-menu) for more detail.
 
 ### See Also
 
-[HTML Comments Preferences Dialog](html-comments-prefs-dialog)  
-[HTML Comments > Context Menu](html-comments-context-menu)  
-[HTML Comments > Edit HTML Dialog](html-comments-edit-dialog)  
-[HTML Comments > Find/Replace Dialog](html-comments-find-replace-dialog)  
-[HTML Comments > Insert Image Dialog](html-comments-image-dialog)  
-[HTML Comments > Insert Link Dialog](html-comments-link-dialog)  
-[HTML Comments > Insert Table Dialog](html-comments-table-dialog)  
+[HTML Comments Preferences Dialog](html-comments-prefs-dialog)\
+[HTML Comments > Context Menu](html-comments-context-menu)\
+[HTML Comments > Edit HTML Dialog](html-comments-edit-dialog)\
+[HTML Comments > Find/Replace Dialog](html-comments-find-replace-dialog)\
+[HTML Comments > Insert Image Dialog](html-comments-image-dialog)\
+[HTML Comments > Insert Link Dialog](html-comments-link-dialog)\
+[HTML Comments > Insert Table Dialog](html-comments-table-dialog)\
 
 {% include_relative includes/task-comments-see-also.md %}

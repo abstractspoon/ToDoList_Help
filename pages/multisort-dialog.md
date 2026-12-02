@@ -20,37 +20,37 @@ Method:
 
 ### Related Fields
 
-**Sort by**  
+**Sort by**\
 Specifies the first task attribute to sort by.
 * **Ascending**\
- Sort 'low' attribute values at the top and 'high' attribute values at the bottom.
+Sort 'low' attribute values at the top and 'high' attribute values at the bottom.
 
-**Then by**  
+**Then by**\
 Specifies the second task attribute to sort by.
 * **Ascending**\
- Sorts 'low' attribute values at the top and 'high' attribute values at the bottom.
+Sorts 'low' attribute values at the top and 'high' attribute values at the bottom.
 
-**Then by**  
+**Then by**\
 Specifies the third task attribute to sort by.
 * **Ascending**\
- Sorts 'low' attribute values at the top and 'high' attribute values at the bottom, or vice versa.
+Sorts 'low' attribute values at the top and 'high' attribute values at the bottom, or vice versa.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and sorts the active view as specified.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Sort By Menu](sort-menu)  
+[Sort By Menu](sort-menu)\
 [Sorting Preferences](user-interface-gen-prefs#sorting)

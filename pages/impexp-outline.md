@@ -14,16 +14,16 @@
 
 ![import-outline-dialog](/ToDoList_Help/images/screenshots/import-outline-dialog.png)
 
-**Import the first line as the project name**  
+**Import the first line as the project name**\
 // TODO
 
-**Subtasks are indented at each level with**  
+**Subtasks are indented at each level with**\
 // TODO
 
-**OK**  
+**OK**\
 // TODO
 
-**Cancel**  
+**Cancel**\
 // TODO
 
 -----
@@ -32,16 +32,16 @@
 
 ![export-outline-dialog](/ToDoList_Help/images/screenshots/export-outline-dialog.png)
 
-**Export the project name as the first line**  
+**Export the project name as the first line**\
 // TODO
 
-**Indent subtasks at each level with**  
+**Indent subtasks at each level with**\
 // TODO
 
-**OK**  
+**OK**\
 // TODO
 
-**Cancel**  
+**Cancel**\
 // TODO
 
 -----

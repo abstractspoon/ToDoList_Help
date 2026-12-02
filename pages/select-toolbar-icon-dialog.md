@@ -20,22 +20,22 @@ Prompts for an icon to identify a button in the [Custom Toolbar](ui-custom-toolb
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and sets the specified icon.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Select Task Icon Dialog](select-task-icon-dialog)  
-[Select Tool Icon Dialog](select-tool-icon-dialog)  
-[Select Toolbar Icon Dialog](select-toolbar-icon-dialog)  
-[Tools Menu](tools-menu)  
-[Main Toolbar](ui-toolbar)  
+[Select Task Icon Dialog](select-task-icon-dialog)\
+[Select Tool Icon Dialog](select-tool-icon-dialog)\
+[Select Toolbar Icon Dialog](select-toolbar-icon-dialog)\
+[Tools Menu](tools-menu)\
+[Main Toolbar](ui-toolbar)\
 [Custom Toolbar](ui-custom-toolbar)

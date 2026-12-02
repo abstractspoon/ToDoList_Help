@@ -16,7 +16,7 @@ Allows the configuration of up to 50 tools, each of which can run an external sc
 
 ### Toolbar
 
-![udt-prefs-bar-parts](/ToDoList_Help/images/screenshots/udt-prefs-bar-parts.png)  
+![udt-prefs-bar-parts](/ToDoList_Help/images/screenshots/udt-prefs-bar-parts.png)\
 
 1. Creates a new tool for running external scripts or executables, and prompts for an identifiable name
 2. Creates a new tool for automating ToDoList itself (see screenshot), and prompts for an identifiable name
@@ -32,13 +32,13 @@ Allows the configuration of up to 50 tools, each of which can run an external sc
 
 ### Grid
 
-**Tool Name Column**  
+**Tool Name Column**\
 Specified the identifying name of the tool used in the [Tools Menu](tools-menu) and toolbar tooltips. This name can be edited via its toolbar item, by single-clicking an already selected tool name, or by pressing `<F2>` when the selected item has the focus.
 
-**File Path Column**  
+**File Path Column**\
 Displays the path to the tool as specified below.
 
-**Arguments Column**  
+**Arguments Column**\
 Displays the command-line arguments for the tool as specified below.
 
 -----
@@ -46,10 +46,10 @@ Displays the command-line arguments for the tool as specified below.
 ### Tool Details
 
 **Path**\
- Specifies the full path to the application, batch file, or script that you wish to run.
+Specifies the full path to the application, batch file, or script that you wish to run.
 
 **Arguments**\
- Specifies command-line arguments to be passed to the tool.
+Specifies command-line arguments to be passed to the tool.
 
 To allow you to pass information about the active tasklist and/or the currently selected task, click the ![dropmenu](/ToDoList_Help/images/buttons/dropmenu.png) (menu) button to display a menu of data-placeholders which ToDoList will substitute when you run the tool.
 
@@ -86,23 +86,23 @@ User placeholders typically take 3 additional arguments:
 2. An optional prompt string (eg. `"Enter your username"`) which should be quoted
 3. An optional default value to display (eg. `"anonymous"`) which should be quoted
 
-**Icon**  
+**Icon**\
 Specifies an identifying image used in the [Tools Menu](tools-menu) and toolbar.
 
 * The ![icon](/ToDoList_Help/images/buttons/icon.png) (icon) button selects from ToDoList's built-in icons
 * The ![folder](/ToDoList_Help/images/buttons/folder.png) (browse) button selects an image file (.ico, .bmp, .png, .jpg) or a executable file from which the the primary icon  will be used.
 
-**Test Tool**  
+**Test Tool**\
 This allows you to run the selected tool using the currently selected task for data if the arguments require it. On clicking the button, a "Test Tool" window displays to tell you "Tool 'path\name.ext' will be run using the following commandline arguments: '-your args'. It will prompt "Do you want to continue?" with a 'Yes' or 'No' button. The arguments will be filled in with currently available data - you will be prompted if required for user data.
 
-**Run Minimised**  
+**Run Minimised**\
 Runs the tool as a minimised task. Useful for batch files having no user interface.
 
 -----
 
 ### See Also
 
-[User Defined Tools](user-defined-tools)  
-[Preferences Dialog](preferences-dialog)  
-[Tools Menu](tools-menu)  
+[User Defined Tools](user-defined-tools)\
+[Preferences Dialog](preferences-dialog)\
+[Tools Menu](tools-menu)\
 [Application Toolbar](ui-toolbar)

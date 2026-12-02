@@ -14,92 +14,92 @@ This menu allows sorting of the active view by one or more visible columns.
 
 ### Menu Commands
 
-**Sort Tasks**  
+**Sort Tasks**\
 Re-sorts the active view by its currently active sort attribute. This is equivalent to re-selecting the currently active sort attribute below.
 
 -----
 
-**Multi-Sort...**  
+**Multi-Sort...**\
 Opens the [Multi-Sort Dialog](multisort-dialog), which supports sorting by more than one column.
 
 -----
 
-**Allocated To**  
+**Allocated To**\
 Sorts tasks by the person to whom they have been allocated. Alphabetically and case-insensitively.
 
-**Allocated By**  
+**Allocated By**\
 Sorts tasks by the person who allocated them. Alphabetically and case-insensitively.
 
-**Category**  
+**Category**\
 Sorts tasks by their category. Alphabetically and case-insensitively.
 
-**Completion Date**  
+**Completion Date**\
 Sorts tasks by their completion dates.  Incomplete tasks are ignored.
 
-**Completion Status**  
+**Completion Status**\
 Sorts tasks based on their completed state without taking account of completion date.
 
-**Cost**  
+**Cost**\
 Sorts tasks by their associated costs.
 
-**Created By**  
+**Created By**\
 Sorts tasks by the person who created them. Alphabetically and case-insensitively.
 
-**Creation Date**  
+**Creation Date**\
 Sorts tasks by their creation dates. Completed tasks are ignored.
 
-**Due Date**  
+**Due Date**\
 Sorts tasks by their due dates. Completed tasks are ignored.
 
-**External ID**  
+**External ID**\
 Sorts tasks by their assigned external IDs. Alphabetically and case-insensitively.
 
-**Flag**  
+**Flag**\
 Sorts tasks by their flagged status.
 
-**Icon**  
+**Icon**\
 Sorts tasks by their icon index. Essentially this just separates and groups tasks by their icons.
 
-**Modified Date**  
+**Modified Date**\
 Sorts tasks by their last modified date and time.
 
-**Percent Complete**  
+**Percent Complete**\
 Sorts tasks by their degree of completion.
 
-**Priority**  
+**Priority**\
 Sorts tasks by their Priority. If so specified in the preferences, completed tasks are sorted with a priority of -1 and due tasks are sorted with a priority of 11.
 
-**Recently Modified**  
+**Recently Modified**\
 Sorts tasks according to whether they have been recently (within the last hour) modified or not.
 
-**Recurrence**  
+**Recurrence**\
 Sorts tasks by their recurrence attributes. ie it will separate and group daily, weekly, monthly and yearly recurring tasks.
 
-**Remaining Time**  
+**Remaining Time**\
 Sort tasks by the time remaining between the current day and the task's due date.
 
-**Risk**  
+**Risk**\
 Sort tasks by their Risk.  If so specified in the preferences, completed tasks are sorted with a risk of -1.
 
-**Start Date**  
+**Start Date**\
 Sorts tasks by their start dates.
 
-**Status**  
+**Status**\
 Sorts tasks by their status. Alphabetically and case-insensitively.
 
-**Task ID**  
+**Task ID**\
 Sorts tasks by their unique identifying number.
 
-**Task Name**  
+**Task Name**\
 Sorts tasks alphabetically and case-insensitively by their titles.
 
-**Time Estimate**  
+**Time Estimate**\
 Sorts tasks by the amount of time they still require to be completed.
 
-**Time Spent**  
+**Time Spent**\
 Sorts tasks by the amount of time that has been spent on them.
 
-**Version**  
+**Version**\
 Sorts tasks by their version.
 
 **Note**: Selecting one of these operations has the same effect as clicking on the tasklist column headers.
@@ -110,7 +110,7 @@ Sorts tasks by their version.
 
 -----
 
-**Unsorted**  
+**Unsorted**\
 Returns tasks to an unsorted state.
 
 **Note**: This is the default sort state for new tasklists.
@@ -119,5 +119,5 @@ Returns tasks to an unsorted state.
 
 ### See Also
 
-[Multi-Sort Dialog](multisort-dialog)  
+[Multi-Sort Dialog](multisort-dialog)\
 [Application Menu Bar](ui-menubar)

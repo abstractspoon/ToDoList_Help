@@ -21,7 +21,7 @@ Does not support:
 
 ### Toolbar
 
-![logged-time-view-bar-parts](/ToDoList_Help/images/screenshots/logged-time-view-bar-parts.png)  
+![logged-time-view-bar-parts](/ToDoList_Help/images/screenshots/logged-time-view-bar-parts.png)\
 
 1. Specifies the active month, for quick navigation. Remains synchronised as the view is scrolled.
 2. Specifies the active year, for quick navigation. Remains synchronised as the view is scrolled.
@@ -43,29 +43,29 @@ Does not support:
 ### Operations
 
 **Dragging the ends of a log entry**\
- Dragging the ends will adjust the entry's start or end time, and change its duration.  
+Dragging the ends will adjust the entry's start or end time, and change its duration.\
 
 **Dragging the middle of a log entry**\
- Dragging an entry anywhere other than its ends will move the entire entry without changing its duration.  
+Dragging an entry anywhere other than its ends will move the entire entry without changing its duration.\
  
 **Note**: An entry can also be dragged horizontally to another day (column).
 
 **Double-clicking a log entry**\
- Double-clicking an entry will open the [Edit Log Entry Dialog](logged-time-view-edit-entry-dialog).
+Double-clicking an entry will open the [Edit Log Entry Dialog](logged-time-view-edit-entry-dialog).
 
-**Right-clicking a log entry**  
+**Right-clicking a log entry**\
 Not currently supported.
 
 ### See Also
 
-[Logged Time Edit Log Entry Dialog](logged-time-view-edit-entry-dialog)  
-[Logged Time New Log Entry Dialog](logged-time-view-new-entry-dialog)  
-[Logged Time Preferences Dialog](logged-time-view-prefs-dialog)  
+[Logged Time Edit Log Entry Dialog](logged-time-view-edit-entry-dialog)\
+[Logged Time New Log Entry Dialog](logged-time-view-new-entry-dialog)\
+[Logged Time Preferences Dialog](logged-time-view-prefs-dialog)\
 
-[Add Time to Task Log File Dialog](log-task-time-dialog)  
-[Analyse Logged Time Dialog](analyse-logged-time-dialog)  
-[Task Time Preferences](task-time-prefs)  
-[Time Tracker Dialog](time-track-dialog)  
-[Tracking Task Time](time-tracking)  
-[View Menu](view-menu)  
+[Add Time to Task Log File Dialog](log-task-time-dialog)\
+[Analyse Logged Time Dialog](analyse-logged-time-dialog)\
+[Task Time Preferences](task-time-prefs)\
+[Time Tracker Dialog](time-track-dialog)\
+[Tracking Task Time](time-tracking)\
+[View Menu](view-menu)\
 [Task Views](views)

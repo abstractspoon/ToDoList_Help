@@ -13,37 +13,37 @@ Allows specific Outlook items to be imported.
 
 ### Related Fields
 
-**Current folder**  
+**Current folder**\
 The Outlook folder from which to import tasks.
 
-**Change...**  
+**Change...**\
 Opens Outlook's **Select Folder** dialog to change the current folder.\
-\
+
 ![import-outlook-folder-dialog](/ToDoList_Help/images/screenshots/import-outlook-folder-dialog.png)
 
-**Refresh**  
+**Refresh**\
 Refreshs the items list.
 
-**Select items to import**  
+**Select items to import**\
 Choose which specific items to import. Only items from the current folder are imported.
 
-**Hide unflagged email items**  
+**Hide unflagged email items**\
 Hides unflagged items when the folder is email-related (eg. 'Inbox' or 'Sent Items')
 
-**Remove items from Outlook after importing**  
+**Remove items from Outlook after importing**\
 Deletes the selected items from Outlook once the importing is complete.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and imports the selected items.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----

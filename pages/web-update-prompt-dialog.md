@@ -20,18 +20,18 @@ Lists the bug fixes and feature additions for this an all previous minor release
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**Yes**  
+**Yes**\
 Closes the dialog and begins the update process.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Web Update Progress Dialog](web-update-progress-dialog)  
+[Web Update Progress Dialog](web-update-progress-dialog)\
 [Help Menu](help-menu)

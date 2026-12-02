@@ -20,20 +20,20 @@ Presents the tasklist as a single 'flat' list without the hierarchical indentati
 
 ### Toolbar
 
-![list-view-bar-parts](/ToDoList_Help/images/screenshots/list-view-bar-parts.png)  
+![list-view-bar-parts](/ToDoList_Help/images/screenshots/list-view-bar-parts.png)\
 
 1. Groups tasks by the unique values of the specified attribute.
 2. Options for configuring the List View:
     * **Hide `<none>` group**\
-      Hides the tasks whose 'Group By' value is empty (eg. Undefined Status)
+     Hides the tasks whose 'Group By' value is empty (eg. Undefined Status)
     * **Hide collapsed tasks**\
-      Hides the subtasks whose parent is collapsed in the [Task Tree](tree-view)
+     Hides the subtasks whose parent is collapsed in the [Task Tree](tree-view)
     * **Hide parent tasks**\
-      Hides all parent tasks
+     Hides all parent tasks
     * **Sort \<none\> group below other groups**\
-      Sorts the `<empty>` group at the very bottom of all other groups
+     Sorts the `<empty>` group at the very bottom of all other groups
     * **Sort groups ascending**\
-      Sorts groups from 'low' values at the top, to high values at the bottom.
+     Sorts groups from 'low' values at the top, to high values at the bottom.
 
 -----
 
@@ -67,6 +67,6 @@ To move one or more pre-selected tasks to a different location (or parent) you h
 
 ### See Also
 
-[View Menu](view-menu)  
-[Task Views](views)  
+[View Menu](view-menu)\
+[Task Views](views)\
 [Task Tree](tree-view)

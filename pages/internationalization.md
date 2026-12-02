@@ -101,18 +101,18 @@ To create a dialect of an existing language file, copy the original .CSV file an
 
 It may look like some of the lines to be translated are the same, but they are almost always not the same. The first field might only be different in capitalization, or with a trailing colon, or Special Characters (see below) like %d or \t.
 
-All of these lines must be translated, with the punctuation and placeholders in the same _order_ as in the English version. The _position_ of special characters may be different between the English and translated versions, but the _order_ must have the same context.  
-For example: `"Downloading '%s' from '%s'"` becomes `"'%s' wird von '%s' heruntergeladen"`  
+All of these lines must be translated, with the punctuation and placeholders in the same _order_ as in the English version. The _position_ of special characters may be different between the English and translated versions, but the _order_ must have the same context.\
+For example: `"Downloading '%s' from '%s'"` becomes `"'%s' wird von '%s' heruntergeladen"`\
 The software fills in the data in a specific _order_. The first %s is replaced with the current byte count and the second %s is replaced with the total byte count. It doesn't matter where the words are relevant to that as long as it makes sense at run-time.
 
-If it's appropriate, copy translated words into each of the lines. But please be certain that the tense of the term does not change depending on the context. And where it's valid for the current language, please ensure capitalization is also consistent between the English version (first column) and your translated version (second column).  
-For example: `"%d% Completed:\t"` becomes `"%d% Komplita:\t"` The special characters remain in the same position and the word remains capitalized.  
+If it's appropriate, copy translated words into each of the lines. But please be certain that the tense of the term does not change depending on the context. And where it's valid for the current language, please ensure capitalization is also consistent between the English version (first column) and your translated version (second column).\
+For example: `"%d% Completed:\t"` becomes `"%d% Komplita:\t"` The special characters remain in the same position and the word remains capitalized.\
 
 However, note from the above example that because "Downloading" is no longer the first word in the translation, the translator made a decision to not capitalize that word. And in the above images you may notice that the translator did change the capitalisation and added a character, from "%Complete" to "%erledigt:". While translators "should" be very careful to only translate exactly what is in the source field, you are welcome to employ "artistic license" to make small modifications if it improves readability.
 
 In some cases an English term is used internationally, like HTML, RTF, PDF, or a brand name like "My Life Organized". For such cases, if you leave the item untranslated the English term will be used. However, it's better to copy/paste the English text into the translated text, to be explicit and clear that you intend, for example, HTML to really be HTML in your language.
 
-There are lines in the file used for opening and saving files. Change the description so that the meaning is clear to the user, but do not change the extension, since the same extensions are usually used globally. In the following example, the .dic file extension does not change to something like .wör:  
+There are lines in the file used for opening and saving files. Change the description so that the meaning is clear to the user, but do not change the extension, since the same extensions are usually used globally. In the following example, the .dic file extension does not change to something like .wör:\
 "Dictionaries (*.dic)"	"Wörterbücher (*.dic)"
 
 Similarly, where you see an elipsis "..." following text, leave that in the translation (in the appropriate location for RTL text). The elipsis is used as a visual cue in menus and elsewhere to indicate something else follows, perhaps sub-menus.
@@ -137,14 +137,14 @@ Another special character is not a placeholder. The ampersand "&amp;" is used in
 
 ### Clean Up
 
-In Preferences next to the language selector there is a Clean Up button.  
+In Preferences next to the language selector there is a Clean Up button.
 * Work in Progress. * **As of v7.0.12.1 The Clean Up button is not working. This will be fixed ASAP.**
 
 * When an update is available from Dan, the new YourLanguage.csv file will have changes.
 * Click the Clean Up button to modify your active language file:
   * New lines are imported to the active language file under NEED_TRANSLATION.
-  * Unused lines in the active language file are removed and saved into a file under \Resources\Translations\backups with a name like  
-  `"German (Germany).removed.2016-01-21_13-22-10.csv"`  
+  * Unused lines in the active language file are removed and saved into a file under \Resources\Translations\backups with a name like\
+  `"German (Germany).removed.2016-01-21_13-22-10.csv"`\
 
 Now you can edit the language file and change the new lines under NEED_TRANSLATION. Save the file and restart ToDoList - this moves your translations under TRANSLATED. Check to make sure your changes are correct. Fix if required. Restart the application between each update. Post your changes back to the community.
 

@@ -14,33 +14,33 @@ Selectively pastes the attributes of a task previously copied to the Windows Cli
 
 ### Related Fields
 
-**All attributes, including:**  
+**All attributes, including:**\
 Pastes the values of all attributes, optionally excluding the following:
 * Task Title
 * Comments
 * Custom Attributes
 * Dates
 
-**Specific**  
+**Specific**\
 Only pastes the values of explicitly chosen attributes.
 
-**Only overwrite empty destination values**  
+**Only overwrite empty destination values**\
 Only pastes a value where it would not replace an existing value.
 
-**Only overwrite with non-empty source values**  
+**Only overwrite with non-empty source values**\
 Only pastes a value if that value is not empty.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and pastes the selected attributes.
 
-**Cancel**  
+**Cancel**\
 Close the dialog without taking any action.
 
 -----

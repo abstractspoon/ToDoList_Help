@@ -10,30 +10,30 @@ Provides simple 'Find/Replace' functionality in text comments.
 
 ### Related Fields
 
-**Find What**  
+**Find What**\
 Specifies the text to search for.
 
-**Replace With**  
+**Replace With**\
 Specifies the text to replace the found matches.
 
-**Match case**  
+**Match case**\
 Whether or not the search should be case-sensitive.
 
-**Match whole word only**  
+**Match whole word only**\
 Whether or not the search should match whole words only.
 
-**Find Next**  
+**Find Next**\
 Highlights the next match within the comments.
 
-**Replace**  
+**Replace**\
 Replaces the current match with the replacement text.
 
-**Replace All**  
+**Replace All**\
 Replaces all matches in the comments with the replacement text.
 
 -----
 
 ### Other Fields
 
-**Cancel**  
+**Cancel**\
 Closes the dialog.

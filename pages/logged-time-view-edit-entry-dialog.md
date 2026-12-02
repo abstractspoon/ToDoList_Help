@@ -15,46 +15,46 @@ Modifies an existing log entry.
 ### Related Fields
 
 **Task**\
- Specifies the title of the task associated with the log entry. Readonly.
+Specifies the title of the task associated with the log entry. Readonly.
 
 **Task ID**\
- Specifies the ID of the task associated with the log entry. Readonly.
+Specifies the ID of the task associated with the log entry. Readonly.
 
 **Time Spent**\
- Specifies the time spent value of the log entry.
-  
+Specifies the time spent value of the log entry.
+
 * **Also modify task 'Time Spent' by 'n' hours**\
- Updates the [task Time Spent](task Time Spent) with the difference between the original and modified time spent values.
+Updates the [task Time Spent](task Time Spent) with the difference between the original and modified time spent values.
 
 **Start**\
- Specifies the date and time of the beginning of the log entry.
+Specifies the date and time of the beginning of the log entry.
 
 **End**\
- Specifies the end time of the log entry. Log entries cannot cross day boundaries.
+Specifies the end time of the log entry. Log entries cannot cross day boundaries.
 
 **Comment**\
- Specifies the optional comment explaining the log entry.
+Specifies the optional comment explaining the log entry.
 
 **Fill Colour**\
- Specifies a background colour for the log entry in the [Logged Time View](logged-time-view).
+Specifies a background colour for the log entry in the [Logged Time View](logged-time-view).
 
 -----
 
 ### Other Fields
 
-**OK**  
+**OK**\
 Closes the dialog and updates the log file.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Logged Time View](logged-time-view)  
-[Logged Time New Log Entry Dialog](logged-time-view-new-entry-dialog)  
-[Logged Time Preferences Dialog](logged-time-view-prefs-dialog)  
+[Logged Time View](logged-time-view)\
+[Logged Time New Log Entry Dialog](logged-time-view-new-entry-dialog)\
+[Logged Time Preferences Dialog](logged-time-view-prefs-dialog)\
 
-[Task Views](views)  
+[Task Views](views)\
 [View Menu](view-menu)

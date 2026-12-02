@@ -20,19 +20,19 @@
 
 ![export-ical-dialog](/ToDoList_Help/images/screenshots/export-ical-dialog.png)
 
-**Export tasks as 'event' items**  
+**Export tasks as 'event' items**\
 // TODO
 
-**Export tasks as 'to-do' items**  
+**Export tasks as 'to-do' items**\
 // TODO
 
-**Export tasks as 'appointment' items**  
+**Export tasks as 'appointment' items**\
 // TODO
 
-**OK**  
+**OK**\
 // TODO
 
-**Cancel**  
+**Cancel**\
 // TODO
 
 -----

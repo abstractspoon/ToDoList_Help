@@ -15,25 +15,25 @@ Summarises the supported [Command-Line](command-line) options for use when invok
 ### Grid
 
 * **Option Column**\
- The syntax for the particular switch showing any required arguments.
+The syntax for the particular switch showing any required arguments.
 
 * **Description Column**\
- A description of the effect of applying the switch.
+A description of the effect of applying the switch.
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**Copy All**  
+**Copy All**\
 Copies the list to the Windows Clipboard, in tab-delimited format.
 
-**Close**  
+**Close**\
 Closes the dialog.
 
 -----
 
 ### See Also
 
-[Command Line Options](command-line)  
+[Command Line Options](command-line)\
 [User Defined Tool (UDT) Preferences](user-defined-tools-prefs)

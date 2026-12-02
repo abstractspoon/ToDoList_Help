@@ -1,6 +1,6 @@
 # HTML Comments > Context Menu
 
-![html-comments-context-menu](/ToDoList_Help/images/screenshots/html-comments-context-menu.png)  
+![html-comments-context-menu](/ToDoList_Help/images/screenshots/html-comments-context-menu.png)\
 
 -----
 
@@ -16,10 +16,10 @@ This context menu provides access to all available commands for [HTML Comments](
 
 ![html-comments-edit-context-menu](/ToDoList_Help/images/screenshots/html-comments-edit-context-menu.png)
 
-**Find/Replace**  
+**Find/Replace**\
 Opens the [Find / Replace Dialog](html-comments-find-replace-dialog)
 
-**Edit Html**  
+**Edit Html**\
 Opens the [Edit HTML Dialog](html-comments-edit-dialog) to edit the raw underying HTML code.
 
 -----
@@ -28,20 +28,20 @@ Opens the [Edit HTML Dialog](html-comments-edit-dialog) to edit the raw underyin
 
 ![html-comments-format-context-menu](/ToDoList_Help/images/screenshots/html-comments-format-context-menu.png)
 
-**Font Attributes**  
+**Font Attributes**\
 Displays the following dialog for modifying the selected text's font attributes.
 ![html-comments-font-dialog](/ToDoList_Help/images/screenshots/html-comments-font-dialog.png)
 
-**Text Colour**  
+**Text Colour**\
 Displays the Windows Color Dialog for modifying the selected text's foreground colour.
 
-**Clear Formatting**  
+**Clear Formatting**\
 Clears all colour and font attributes from the selected text.
 
-**Numbered List**  
+**Numbered List**\
 Formats the currently selected lines of text as a list starting at '1'.
 
-**Bullet List**  
+**Bullet List**\
 Formats the currently selected lines of text as a bulleted list.
 
 -----
@@ -56,13 +56,13 @@ Formats the currently selected lines of text as a bulleted list.
 
 ![html-comments-style-context-menu](/ToDoList_Help/images/screenshots/html-comments-style-context-menu.png)
 
-**Normal**  
+**Normal**\
 Removes heading and formatted styles from the selected text.
 
-**Heading 1-5**  
+**Heading 1-5**\
 Formats the selected text as header line (Largest -\> Smallest).
 
-**Formatted**  
+**Formatted**\
 Formats the selected text in a monospace font.
 
 -----
@@ -71,29 +71,29 @@ Formats the selected text in a monospace font.
 
 ![html-comments-insert-context-menu](/ToDoList_Help/images/screenshots/html-comments-insert-context-menu.png)
 
-**Link**  
+**Link**\
 Opens the [Insert Link Dialog](html-comments-link-dialog).
 
-**Image**  
+**Image**\
 Opens the [Insert Image Dialog](html-comments-image-dialog).
 
-**Text**  
+**Text**\
 Prompts for content to be inserted as text.
 
-**Html**  
+**Html**\
 Prompts for content to be inserted as HTML.
 
-**Table**  
+**Table**\
 Opens the [Insert Table Dialog](html-comments-table-dialog).
 
 -----
 
 ### See Also
 
-[HTML Comments](html-comments)  
-[HTML Comments Preferences Dialog](html-comments-prefs-dialog)  
-[HTML Comments > Edit HTML Dialog](html-comments-edit-dialog)  
-[HTML Comments > Find/Replace Dialog](html-comments-find-replace-dialog)  
-[HTML Comments > Insert Image Dialog](html-comments-image-dialog)  
-[HTML Comments > Insert Link Dialog](html-comments-link-dialog)  
+[HTML Comments](html-comments)\
+[HTML Comments Preferences Dialog](html-comments-prefs-dialog)\
+[HTML Comments > Edit HTML Dialog](html-comments-edit-dialog)\
+[HTML Comments > Find/Replace Dialog](html-comments-find-replace-dialog)\
+[HTML Comments > Insert Image Dialog](html-comments-image-dialog)\
+[HTML Comments > Insert Link Dialog](html-comments-link-dialog)\
 [HTML Comments > Insert Table Dialog](html-comments-table-dialog)

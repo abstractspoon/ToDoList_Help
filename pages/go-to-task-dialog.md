@@ -14,23 +14,23 @@ Simple way to search and select a specific task.
 
 ### Related Fields
 
-**Task ID**  
+**Task ID**\
 Type the ID of the task. The title of the task matching that ID will appear in the 'Task Title' field for verification.
 
-**Task title**  
+**Task title**\
 Type one or more words and first matching task will appear in the 'Task ID' field for verification.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page
 
-**OK**  
+**OK**\
 Closes the dialog and selects the specified task.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----

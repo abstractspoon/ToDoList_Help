@@ -27,7 +27,7 @@ Does not support:
 
 ### Toolbar
 
-![week-planner-view-bar-parts](/ToDoList_Help/images/screenshots/week-planner-view-bar-parts.png)  
+![week-planner-view-bar-parts](/ToDoList_Help/images/screenshots/week-planner-view-bar-parts.png)\
 
 1. Specifies the active month. Remains synchronised as the view is scrolled.
 2. Specifies the active year. Remains synchronised as the view is scrolled.
@@ -65,9 +65,9 @@ Consider this simple example where time blocks have been created for three overl
 
 ### See Also
 
-[Week Planner Preferences Dialog](week-planner-view-prefs-dialog)  
-[Week Planner > New Time Block Dialog](week-planner-view-new-block-dialog)  
-[Week Planner > Edit Time Block Series Dialog](week-planner-view-mod-block-dialog)  
+[Week Planner Preferences Dialog](week-planner-view-prefs-dialog)\
+[Week Planner > New Time Block Dialog](week-planner-view-new-block-dialog)\
+[Week Planner > Edit Time Block Series Dialog](week-planner-view-mod-block-dialog)\
 
-[View Menu](view-menu)  
+[View Menu](view-menu)\
 [Task Views](views)

@@ -35,61 +35,61 @@ A tasklist can be searched for specific text or other data. The Find Tasks dialo
 
 ### Input Fields
 
-**Search**  
+**Search**\
 Specify whether to search just the active tasklist or all tasklists.
 
-**Including**  
+**Including**\
 Specify whether or not to include:
 * Completed tasks
 * Filtered out tasks
 * Parent tasks
 
-**For tasks matching the following rules**  
+**For tasks matching the following rules**\
 A ruleset comprising one or more individual rules, or groups of rules, combined using the logical operators 'and' and 'or'.
 
-* **Column 1**  
-  * **Grouping**\
- The beginning or end of a subset of rules, which are evaluated separately before combining their results with other rules or groups.
-  
+* **Column 1**\
+ * **Grouping**\
+The beginning or end of a subset of rules, which are evaluated separately before combining their results with other rules or groups.
+
   * **Attribute**\
- A task attribute to be matched against a value.
+A task attribute to be matched against a value.
 
 * **Column 2**\
- The manner (operator) in which the attribute will be matched against a value. Disabled for groups.
+The manner (operator) in which the attribute will be matched against a value. Disabled for groups.
 
 * **Column 3**\
- The value to match against the task's attribute value. Disabled for groups.
+The value to match against the task's attribute value. Disabled for groups.
 
 * **Column 4**\
- How to combine the rule or group with subsequent rules.
+How to combine the rule or group with subsequent rules.
 
 -----
 
 ### Results
 
-**Grid**  
+**Grid**\
 Lists all tasks matching the current ruleset. Requires the search to have been executed since the last change.
 
 * **Task**\
- Shows the title of the matching task
-  
-* **What Matched**\
- Shows what matched (or didn't match) to justify its inclusion.
-  
-* **Path**\
- The full path to the task within the tasklist hierarchy.
-  
+Shows the title of the matching task
 
-**Apply as Filter**  
+* **What Matched**\
+Shows what matched (or didn't match) to justify its inclusion.
+
+* **Path**\
+The full path to the task within the tasklist hierarchy.
+
+
+**Apply as Filter**\
 Applies the current ruleset as a filter to the active tasklist.
 
-**Select All**  
+**Select All**\
 Selects all matching tasks in the active tasklist.
 
 -----
 
 ### See Also
 
-[Edit Menu](edit-menu)  
-[Filter Tasks Dialog](filter-tasks-dialog)  
+[Edit Menu](edit-menu)\
+[Filter Tasks Dialog](filter-tasks-dialog)\
 [Filter Bar](filter-bar)

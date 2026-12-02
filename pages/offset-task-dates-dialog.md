@@ -20,7 +20,7 @@ The following date types are supported:
 
 ### Related Fields
 
-**Offset**  
+**Offset**\
 Specifies which date types to offset.
 
 * Start Date
@@ -28,40 +28,40 @@ Specifies which date types to offset.
 * Completion Date
 * Reminder
 
-**Direction**  
+**Direction**\
 Specifies the direction in which the dates will be offset.
 
-**By**  
+**By**\
 Specifies the amount, and in what units, by which each date will be offset.
 
-**Offset subtask dates by same amount**  
+**Offset subtask dates by same amount**\
 Also offsets all other <ins>unselected</ins> subtasks' dates.
 
 * **Including 'Reference' subtasks**\
- Also offsets such subtasks which are [Task References](reference-tasks).
+Also offsets such subtasks which are [Task References](reference-tasks).
 
-**Apply offset from**  
+**Apply offset from**\
 Specifies a user-defined date from which to offset the dates, rather than offsetting from the task's existing date value.
 
-**Preserve 'end of month' dates**  
+**Preserve 'end of month' dates**\
 Ensures that dates currently falling on the last day of the month will also fall on the last day of the month after offsetting. Disabled unless offsetting by 'Month' or 'Year'.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and modifies the selected tasks' dates.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Edit Menu > Other Task Attributes](edit-other-attrib-menu)  
+[Edit Menu > Other Task Attributes](edit-other-attrib-menu)\
 [Edit Menu](edit-menu)

@@ -105,15 +105,15 @@ The text following the -ab switch simply sets the Allocated By field to the valu
 
 The text following the -at switch sets the Allocated To field to the value(s) following the switch. This is the person (company, department, entity) to whom the task is being assigned. Multiple Allocated To values can be specified, where more than one entity is responsible for completion of the task. Examples:
 
-`todolist.exe -at Sales`  
-`todolist -at "Dave Jones"`  
-`todolist -at Connie Dave`  
-`todolist "C:\path\list.tdl" -tid 4 -at "Dave Jones" "Connie Smith"`  
+`todolist.exe -at Sales`\
+`todolist -at "Dave Jones"`\
+`todolist -at Connie Dave`\
+`todolist "C:\path\list.tdl" -tid 4 -at "Dave Jones" "Connie Smith"`\
 
 To **set** all values, removing prior values, just follow the switch with the name(s) as seen above. To **add** entities, see [Adding Values](#adding_values).
 
-To clear all values, use two consecutive double quotes ( "" ):    
-`-at ""`  
+To clear all values, use two consecutive double quotes ( "" ):  \
+`-at ""`\
 
 ### -bid
 
@@ -127,15 +127,15 @@ Used with the [-nt](#-nt) switch to create a New Task, the -bid switch causes th
 
 The -c switch must be followed by a category name. Multiple categories are separated by spaces (prior to 7.0.1 the delimiter was comma). If a category includes a space, enclose the value(s) in quotes. Examples:
 
-`todolist.exe -c MyCategory`  
-`todolist -c "My Category"`  
-`todolist -c First Second`  
-`todolist "C:\path\list.tdl" -tid 4 -c "Cat 1" "Cat 2"`  
+`todolist.exe -c MyCategory`\
+`todolist -c "My Category"`\
+`todolist -c First Second`\
+`todolist "C:\path\list.tdl" -tid 4 -c "Cat 1" "Cat 2"`\
 
 To **set** all values, removing prior values, just follow the switch with the name(s) as seen above. To **add** entities, see [Adding Values](#adding_values).
 
-To clear all values, use two consecutive double quotes ( "" ):    
-`-c ""`  
+To clear all values, use two consecutive double quotes ( "" ):  \
+`-c ""`\
 
 Concerns...
 * Category names are case-INsensitive. If you specify the "docs" category, and the "Docs" category already exists, the field will be set to "docs" and the tasklist-wide list of available categories will then include the lower-case version. This could present issues with case-sensitive use of data outside of the application.
@@ -150,17 +150,17 @@ See [Dates and Times](#dates-and-times) for specifics on formatting of date and 
 
 Here are examples for using the -cd switch:
 
-`todolist -tid 6 -cd 8/18`  
-`todolist -cd 2015-8-18`  
-`todolist -cd "8/18/15 14:15"`  
-`todolist -cd "7-31-15 4:20pm"`  
-`todolist -i ".\myconfig.ini" "mylist.tdl" -tid 3 -cd ""`  
-`todolist -tid 6 -cd 2015-07-30T08:19`  
+`todolist -tid 6 -cd 8/18`\
+`todolist -cd 2015-8-18`\
+`todolist -cd "8/18/15 14:15"`\
+`todolist -cd "7-31-15 4:20pm"`\
+`todolist -i ".\myconfig.ini" "mylist.tdl" -tid 3 -cd ""`\
+`todolist -tid 6 -cd 2015-07-30T08:19`\
 
 A number of days can be added or subtracted to the date field by appending a + or - to the value:
 
-`-cd +7`  
-`-cd -1`  
+`-cd +7`\
+`-cd -1`\
 
 Relative dates can also be used:
 
@@ -178,8 +178,8 @@ The specs for this -cd command are exactly the same as for the [-dd](#-dd) switc
 
 #### Adds to Comments for the currently selected task
 
-The text following the -cm switch is added to the Comment field. This is very useful in automation which logs task activity. Line breaks are specified with **\n**, which is a common way to add a line feed or x0A value. So to add 3 lines to the current Comment field :    
-`-cm "Line 1\nLine 2\nLine 3"`  
+The text following the -cm switch is added to the Comment field. This is very useful in automation which logs task activity. Line breaks are specified with **\n**, which is a common way to add a line feed or x0A value. So to add 3 lines to the current Comment field :  \
+`-cm "Line 1\nLine 2\nLine 3"`\
 
 * There is currently no mechanism to change the comment format between plain and rich text.
 * There is currently no mechanism to get the app to generate the Date and Time into a comment. The command-line processor must generate this value and insert it into the text being assigned to the comment.
@@ -189,8 +189,8 @@ The text following the -cm switch is added to the Comment field. This is very us
 
 #### Executes the specfied menu command
 
-When ToDoList is opened it can be set to go directly to any command offered in the menu system. Every menu option has an ID which is used with this command. To find the ID for a specific menu item, go to menu > Tools > Preferences > Keyboard Shortcuts. At the bottom of the form, check "Show menu item IDs". The ID number displays next to every menu option. So to open ToDoList and force it to go to Transform Tasklist (under Tools), use :    
-`-cmd 33024`  
+When ToDoList is opened it can be set to go directly to any command offered in the menu system. Every menu option has an ID which is used with this command. To find the ID for a specific menu item, go to menu > Tools > Preferences > Keyboard Shortcuts. At the bottom of the form, check "Show menu item IDs". The ID number displays next to every menu option. So to open ToDoList and force it to go to Transform Tasklist (under Tools), use :  \
+`-cmd 33024`\
 
 At this time text and other selections cannot be forced to a dialog/window once it opens. So with the Transform example, the window will open but a user must enter specs and click OK to continue.
 
@@ -224,16 +224,16 @@ Examples:
 
 The task gets set with any valid integer or floating-point number (doesn't need to be dollars and cents or have two decimal places). Examples:
 
-`-cs 1050`  
-`-cs 899.98`  
-`-cs 123.4567`  
-`-cs ""`  
-`-cs 0`  
+`-cs 1050`\
+`-cs 899.98`\
+`-cs 123.4567`\
+`-cs ""`\
+`-cs 0`\
 
 A value can be added or subtracted to the cost field by appending a + or - to the value:
 
-`-cs +250.25`  
-`-cs -1`  
+`-cs +250.25`\
+`-cs -1`\
 
 ### -ct
 
@@ -247,8 +247,8 @@ This switch does not currently support a +/- prefix to add/subtract to the time.
 
 #### Sets the 'Dependency(s)' for the currently selected task
 
-The task ID which follows the -dp switch must be complete before the current task can be flagged as completed. Stated another way, the specified task is a requirement/prerequisite for the current task. More than one such tasks can be specified by enclosing the task IDs in a single space-delimited, quoted value:    
-`todolist -tid 10 -dp "2 6 7"`  
+The task ID which follows the -dp switch must be complete before the current task can be flagged as completed. Stated another way, the specified task is a requirement/prerequisite for the current task. More than one such tasks can be specified by enclosing the task IDs in a single space-delimited, quoted value:  \
+`todolist -tid 10 -dp "2 6 7"`\
 
 ### -dd
 
@@ -278,10 +278,10 @@ If only one tasklist is required, the  \<filepath\>  spec parameter can be used.
 
 With the -f switch, two or more .tdl tasklists can be specified. While a single  \<filepath\>  doesn't require the -f switch, all other lists must be preceded by the -f switch. When opening more than one tasklist file, it's advisable to be consistent and use the -f switch for all files.
 
-For example:    
-`todolist "c:\path\list1.tdl" -f "c:\path\list2.tdl"`  
-`todolist -f "c:\path\list1.tdl" -f "c:\path\list2.tdl" -f "c:\path\list3.tdl"`  
-`todolist -i "c:\special.ini" -f "c:\path\list1.tdl" -f "c:\path\list2.tdl"`  
+For example:  \
+`todolist "c:\path\list1.tdl" -f "c:\path\list2.tdl"`\
+`todolist -f "c:\path\list1.tdl" -f "c:\path\list2.tdl" -f "c:\path\list3.tdl"`\
+`todolist -i "c:\special.ini" -f "c:\path\list1.tdl" -f "c:\path\list2.tdl"`\
 
 The INI governs the behaviour of all tasklists that are opened in this manner. Be careful about using more than one INI against a given tasklist, as the data could be confusing and might be modified in a manner that is inconsistent for someone using a different INI.
 
@@ -291,14 +291,14 @@ The INI governs the behaviour of all tasklists that are opened in this manner. B
 
 Each task can have one or more file links associated, for documents, web pages, etc. The -fr switch is followed by a filename to add the specified file to the File Link list. The path is converted from an absolute path to a path relative to the Resources folder of the ToDoList.exe install folder.  Verify. (Through v7.0.0, only one file link could be added per command-line. This was fixed in 7.0.1.)
 
-To set all file links, removing prior links, just follow the -fr flag with the file names:    
-`-fr "c:\path\file1.ext" file2.ext ..\file3.ext`  
+To set all file links, removing prior links, just follow the -fr flag with the file names:  \
+`-fr "c:\path\file1.ext" file2.ext ..\file3.ext`\
 
-To add file links to the existing list, prefix only the first link with a plus sign "+":    
-`-fr +additional_file.ext "d:\temp\some other additional file.ext"`  
+To add file links to the existing list, prefix only the first link with a plus sign "+":  \
+`-fr +additional_file.ext "d:\temp\some other additional file.ext"`\
 
-To clear all file links, use two consecutive double quotes ( "" ):    
-`-fr ""`  
+To clear all file links, use two consecutive double quotes ( "" ):  \
+`-fr ""`\
 
 Do not add a plus to all files, only the first one. The first file triggers the addition of file names - adding a plus to subsequent file names results in "undefined" behaviour.
 
@@ -322,8 +322,8 @@ With any of the three switches, -h, -help, or -?, a window opens to display a su
 
 #### Alternative INI File
 
-Multiple instances of ToDoList can be executed simultaneously, with each using a different .ini [Configuration](configuration) file. If not specified in the command-line, the default configuration file is ToDoList.ini, in the root folder along with the .exe and .dll files.    
-`C:\SpecialApps\ToDoList\ToDoList.exe -i "C:\Users\me\Documents\Tasks\ToDoListLive.ini"`  
+Multiple instances of ToDoList can be executed simultaneously, with each using a different .ini [Configuration](configuration) file. If not specified in the command-line, the default configuration file is ToDoList.ini, in the root folder along with the .exe and .dll files.  \
+`C:\SpecialApps\ToDoList\ToDoList.exe -i "C:\Users\me\Documents\Tasks\ToDoListLive.ini"`\
 
 The ini full path follows the -i option. The file name does not need to be the default ToDoList.ini.
 
@@ -342,7 +342,7 @@ tdl://
 
 1. Specify only the ID of the task to be selected in the currently active tasklist.
 
-Example: `tdl://2`  
+Example: `tdl://2`\
 
 ### See Also
 
@@ -366,8 +366,8 @@ Imports the specified file
 
 #### Sets the 'Creation Date' (and optionally the time) of the newly created task
 
-The creation date can only be specified on a new task created with the -nt switch. The creation date cannot be set on an existing task. Example:    
-`todolist.exe -i "my_default_config.ini" -nt "Tasks for Monday" -md 9/6`  
+The creation date can only be specified on a new task created with the -nt switch. The creation date cannot be set on an existing task. Example:  \
+`todolist.exe -i "my_default_config.ini" -nt "Tasks for Monday" -md 9/6`\
 
 See [Dates and Times](#dates-and-times) for specifics on formatting of date and time values.
 
@@ -377,8 +377,8 @@ See [Dates and Times](#dates-and-times) for specifics on formatting of date and 
 
 Creates a new task in the active tasklist with the specified title. Use the [-bid](#-bid) switch along with -nt to add the task as a sibling of another. Use with the [-pid](#-pid) switch to create a sub-task. Defaults not set from the command-line will be set according to the currently active .ini preferences and tasklist-specific defaults.
 
-Example:    
-`todolist.exe -i "my_default_config.ini" -nt "New Task Title"`  
+Example:  \
+`todolist.exe -i "my_default_config.ini" -nt "New Task Title"`\
 
 See the [-pid](#-pid) switch to specify the parent task ID for new tasks, or [-bid](#-bid) to specify a sibling task ID. When no other task is specified, a new task is added to the top of the tasklist tree.
 
@@ -390,8 +390,8 @@ Valid values are from 0 to 10 (lowest to highest), or "n" for None. If the value
 
 A value can be added or subtracted to the priority field by appending a + or - to the value:
 
-`-p +1`  
-`-p -1`  
+`-p +1`\
+`-p -1`\
 
 * The "n" value may not work correctly in 7.0.8.
 * There is currently no mechanism for reversing the order of the priority, for example so that the highest priority is #1.
@@ -405,8 +405,8 @@ Valid values are from 0 to 100. Do not use the percent sign in the value.
 
 A value can be added or subtracted to the priority field by appending a + or - to the value:
 
-`-pc +1`  
-`-pc -1`  
+`-pc +1`\
+`-pc -1`\
 
 * An attempt to set the value lower than 0 or higher than 100 results in the request being discarded. The min/max value is not set automatically.
 
@@ -424,8 +424,8 @@ Valid values are from 0 to 10 (lowest to highest), or "n" for None. If the value
 
 A value can be added or subtracted to the risk field by appending a + or - to the value:
 
-`-r +1`  
-`-r -1`  
+`-r +1`\
+`-r -1`\
 
 * The "n" value may not work correctly in 7.0.8.
 * An attempt to set the value lower than 0 or higher than 10 results in the request being discarded. The min/max value is not set automatically.
@@ -436,7 +436,7 @@ A value can be added or subtracted to the risk field by appending a + or - to th
 
 The specified value is assigned to the Status field.
 
-Cautions:    
+Cautions:  
 * The switch value will be used even if it is not defined in Preferences > Tasks > Defaults > Task Attributes > Dynamic Droplists, and with the "Make this list read-only" checkbox set. The application user interface (UI) does restrict entry when that option is set, but the command-line switch is not limited by the option.
 * Setting a status adds it to the list of selectable values for the specific tasklist. Once added these cannot be removed (at this time) without editing the .tdl file.
 
@@ -452,8 +452,8 @@ Setting the time without the date using -sd currently results in an erroneous da
 
 A number of days can be added or subtracted to the date field by appending a + or - to the value:
 
-`-sd +7`  
-`-sd -1`  
+`-sd +7`\
+`-sd -1`\
 
 ### -si
 
@@ -477,10 +477,10 @@ This switch does not currently support a +/- prefix to add/subtract to the time.
 
 The estimated time to complete the task gets set with any valid integer or floating-point number. See [-ts](#-ts) to set the actual time spent. Examples:
 
-`-te 12`  
-`-te 3.5`  
-`-te ""`  
-`-te 0`  
+`-te 12`\
+`-te 3.5`\
+`-te ""`\
+`-te 0`\
 
 As of 7.0.2, using this switch resets the Time Estimate Units to Hours. Do not use this switch yet to set days, months, or years.
 
@@ -494,14 +494,14 @@ This switch follows the same rules as the -c switch to set [Categories](#categor
 
 #### Specify a Task ID
 
-This executes ToDoList and forces the selection to move to the specified task so that subsequent editing operations can be performed. A task ID without a tasklist specification isn't useful. To open a specific tasklist add the path to the file to the end of the command-line. For example:    
-`C:\SpecialApps\ToDoList\ToDoList.exe -tid 291 "C:\Users\me\Documents\Tasks\HomeStuff.tdl"`  
+This executes ToDoList and forces the selection to move to the specified task so that subsequent editing operations can be performed. A task ID without a tasklist specification isn't useful. To open a specific tasklist add the path to the file to the end of the command-line. For example:  \
+`C:\SpecialApps\ToDoList\ToDoList.exe -tid 291 "C:\Users\me\Documents\Tasks\HomeStuff.tdl"`\
 
-To get a [UDT](user-defined-tools) to perform an operation on a specific task ID, set the argument as follows:    
-`-tid $(selTID)`  
+To get a [UDT](user-defined-tools) to perform an operation on a specific task ID, set the argument as follows:  \
+`-tid $(selTID)`\
 
-And to prompt for a task ID in a UDT:    
-`-tid $(userText, var, "Task ID")`  
+And to prompt for a task ID in a UDT:  \
+`-tid $(userText, var, "Task ID")`\
 
 Note that issues have been reported if -tid is used to specify a task that does not exist. Do not use -tid with [-nt](#-nt) to create a new task - the ID for a new task cannot be specified.
 
@@ -511,17 +511,17 @@ Note that issues have been reported if -tid is used to specify a task that does 
 
 The actual time spent on the task gets set with any valid integer or floating-point number. See [-te](#-te) to set the estimated time versus the actual time. Examples:
 
-`-ts 12`  
-`-ts 3.5`  
-`-ts ""`  
-`-ts 0`  
+`-ts 12`\
+`-ts 3.5`\
+`-ts ""`\
+`-ts 0`\
 
 Time can be added or subtracted to the time spent field by appending a + or - to the value:
 
-`-ts +2.5`  
-`-ts -1`  
+`-ts +2.5`\
+`-ts -1`\
 
-Cautions:   
+Cautions: 
 * From v7.0.2 to v7.0.7, using this switch resets the Time Spent Units to Hours. This was fixed in v7.0.8.
 * The time value is always hours, even if the time spent units is not. For example, if the units is Days, -ts +1 adds one hour, not one day. Calculate the desired units from hours when setting the value. 5 minutes = 5/60 etc.
 * Setting this value via the command-line can conflict with the Preference to aggregate (calculate) the time spent value from child tasks.
@@ -568,23 +568,23 @@ The time can follow the date if the entire value is surrounded by quotes, or wit
 
 Without a specified time, the time for a Start date defaults to 12:00am, while the default for a Completed date is 11:59PM (prior to v7.0.x this was also 12:00AM). Without a specified date, the date should remain unchanged though as of v7.0.2 there are still examples of this not being the case. Use an explicit date wherever possible.
 
-Examples:    
-`8/1 13:30`  
-`1-aug 7:15`  
-`jan-1 12pm`  
-`2015-07-30T08:19 `  
+Examples:  \
+`8/1 13:30`\
+`1-aug 7:15`\
+`jan-1 12pm`\
+`2015-07-30T08:19 `\
 
 ## Adding Values
 
-To add values to an existing list, prefix only the first value with a plus sign "+". This applies to Allocated To, Categories, Tags, and perhaps other alpha fields:    
-`-at +Sales`  
-`-c +additional_category "some other additional name"`  
-`-tg +london sydney`  
+To add values to an existing list, prefix only the first value with a plus sign "+". This applies to Allocated To, Categories, Tags, and perhaps other alpha fields:  \
+`-at +Sales`\
+`-c +additional_category "some other additional name"`\
+`-tg +london sydney`\
 The "+" sign is only required on the first value. Other values do not need a +sign but will be added to the list of values.
 
-When a name is quoted, the plus can be inside or outside of the quotes:    
-`-c +"add this" and_this`  
-`-c "+add this" and_this`  
+When a name is quoted, the plus can be inside or outside of the quotes:  \
+`-c +"add this" and_this`\
+`-c "+add this" and_this`\
 
 * Currently, the entry field does not immediately reflect a +change but the value is changed.
 * Do not add a plus to all categories, only the first one.

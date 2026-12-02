@@ -8,7 +8,7 @@ Filtering is one of ToDoList's most powerful features, allowing you to view only
 
 The Filter Bar sits immediately below the Toolbar and offers the most convenient to this functionality.
 
-**Note**: Similar functionality is also offered using the [Filter Tasks Dialog](filter-tasks-dialog), though without access to Custom Attributes.  
+**Note**: Similar functionality is also offered using the [Filter Tasks Dialog](filter-tasks-dialog), though without access to Custom Attributes.
 
 **Note**: You can hide the Filter Bar by deselecting '[View Menu](view-menu) > Bar Visibility > Filter Bar'.
 
@@ -41,9 +41,9 @@ This shows the Filter Bar when a custom filter has been applied via the [Find Ta
 
 ### See Also
 
-[Application Main Window](ui-main-window)  
-[View Menu](view-menu)  
-[Filter Preferences](user-interface-gen-prefs)  
-[Filter Tasks Dialog](filter-tasks-dialog)  
-[Find Tasks Dialog](find-tasks-dialog)  
+[Application Main Window](ui-main-window)\
+[View Menu](view-menu)\
+[Filter Preferences](user-interface-gen-prefs)\
+[Filter Tasks Dialog](filter-tasks-dialog)\
+[Find Tasks Dialog](find-tasks-dialog)\
 [Attribute Visibility Dialog](attribute-visibility-dialog)

@@ -1,9 +1,9 @@
 Selecting tasks works very much like in Windows Explorer, on which ToDoList was modelled.
 
-**Individual Tasks**  
+**Individual Tasks**\
 Single tasks can be be very easily selected using either the mouse, with the left button, or the keyboard, using the `<Up>` and `<Down>` keys.
 
-**Multiple Tasks**  
+**Multiple Tasks**\
 Selecting multiple tasks is most easily done using both the mouse and the keyboard together, whilst selecting multiple tasks using only the keyboard is much more limited.
 
 **1. Using the mouse and keyboard**\
@@ -13,7 +13,7 @@ This method works by holding down none or more modifier keys at the same time as
   1. Select the first task of the group with a simple mouse click
   2. Hold down the `<Ctrl>` key and click each task of interest to add it to the group
 
-* To select an adjacent (contiguous) range of tasks:  
+* To select an adjacent (contiguous) range of tasks:\
   1. Select the first task in the range with a simple mouse click
   2. Hold down the `<Shift>` key and click the last task in the range
 

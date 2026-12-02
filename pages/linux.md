@@ -27,17 +27,17 @@ Run the following commands...
 
 ... on deb based systems:
 
-` sudo apt-get install wine winetricks `  
-` winetricks comctl32  `  
-` winetricks mfc42  `  
-` winetricks vcrun6  `  
+` sudo apt-get install wine winetricks `\
+` winetricks comctl32  `\
+` winetricks mfc42  `\
+` winetricks vcrun6  `\
 
 ... on rpm based systems:
 
-` sudo yum install wine winetricks `  
-` winetricks comctl32 `  
-` winetricks mfc42 `  
-` winetricks vcrun6 `  
+` sudo yum install wine winetricks `\
+` winetricks comctl32 `\
+` winetricks mfc42 `\
+` winetricks vcrun6 `\
 
 If winetricks is not part of the repository, it cannot be installed via GUI or CLI. Instead, see here for download and execution/installation:
 http://wiki.winehq.org/winetricks
@@ -83,9 +83,9 @@ Content of ToDoList.desktop:
 
 ### using the terminal/ CLI
 
-''  
+''\
 wine ~/todolist/ToDoList.exe
-''  
+''\
 
 ## Linux specific settings/ limitations/ issues
 

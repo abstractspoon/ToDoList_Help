@@ -22,28 +22,28 @@ Exports one or all open tasklists to a 3rd-party format.
 
 ![export-dialog-export-tab](/ToDoList_Help/images/screenshots/export-dialog-export-tab.png)
 
-**Export**  
+**Export**
 * **The active tasklist**\
- Exports just the active tasklist.
+Exports just the active tasklist.
 
 * **All open tasklists**\
- Exports all open tasklists.\
-  
-  * **Export to one file**\
- Combines all open tasklists into one output file.
+Exports all open tasklists.\
 
-**Format**  
-Select from any of the following formats  
+  * **Export to one file**\
+Combines all open tasklists into one output file.
+
+**Format**\
+Select from any of the following formats\
 {% include_relative includes/export-format-common.md %}
 
-**Export To**  
+**Export To**
 * **File**\
- Exports to the specified file path. \
- \
- **Note**: When exporting multiple tasklists to separate files, this will change to a folder selector.
+Exports to the specified file path. \
+\
+**Note**: When exporting multiple tasklists to separate files, this will change to a folder selector.
 
 * **Windows Clipboard**\
- Exports to the Windows Clipboard.
+Exports to the Windows Clipboard.
 
 -----
 
@@ -57,19 +57,19 @@ Select from any of the following formats
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**Export**  
+**Export**\
 Closes the dialog and exports the tasks to the selected format.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without exporting the tasks.
 
 -----
 
 ### See Also
 
-[Import Tasks Dialog](import-tasks-dialog)  
-[Importing/Exporting Preferences](import-export-prefs)  
+[Import Tasks Dialog](import-tasks-dialog)\
+[Importing/Exporting Preferences](import-export-prefs)\
 [Tools Menu](tools-menu)

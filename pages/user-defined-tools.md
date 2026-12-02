@@ -23,20 +23,20 @@ c:\path\to\program\name.exe -switch1 -switch2 "data1" -switch3 "data2"
 
 The switches and data are whatever is required for the 'name.exe' program to work. These are the tool's 'Arguments'.
 
-**Arguments**  
+**Arguments**\
 A set switches and/or data that will be passed to the tool via its command-line. The down-arrow button attached to this field will display a list of "placeholder" variables for data that ToDoList will substitute when you run the tool. For example an argument might be set as follows:
 
 /taskid=$(selTID)
 
 The $(selTID) is inserted by ToDoList after clicking the down-arrow button to show a list of available data.
-![udt_args](/ToDoList_Help/images/screenshots/udt_args.png)  
+![udt_args](/ToDoList_Help/images/screenshots/udt_args.png)\
 In that list is "Selected Task ID". When clicked, the placeholder "$(selTID)" is inserted into the arguments field. So with the above argument set, at runtime, the value of the current selected task will be substituted, maybe #217, and the final command will look something like this.
 
 c:\path\my_script.bat /taskid=217
 
 Whatever happens in that command is outside the scope of ToDoList and this documentation. It's up to you to find or create scripts or programs which do things that you want, and then to get ToDoList to provide those programs with required data to provide the results you seek.
 
-**User Placeholders**  
+**User Placeholders**\
 Placeholders prefixed by 'user' will result in the user (you) being prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes. User placeholders typically take 3 additional arguments:
 
 * a unique variable name (eg. var_text1)

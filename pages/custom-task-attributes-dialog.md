@@ -35,53 +35,53 @@ All custom fields display in the grid and in edit fields. This cannot be changed
 ### Grid
 
 * **Attribute Label Column**\
- // TODO
+// TODO
 
 * **Data Type Column**\
- // TODO
+// TODO
 
 * **Column Title Column**\
- // TODO
+// TODO
 
 * **Alignment Column**\
- // TODO
+// TODO
 
 * **Features Column**\
- // TODO
+// TODO
 
 * **List Type Column**\
- // TODO
+// TODO
 
 ### Attribute Details
 
-**Unique ID**  
+**Unique ID**\
 After entering the label for a new attribute, a Unique ID name is suggested. This begins with "cust_" (for Custom) and ends with a lowercase version of the attribute label. So "Received Date" generates "cust_receiveddate". This is the internal ID for the field that will be used in all task detail. You will probably never see it unless you're transforming or exporting data. You can change this to anything else, but it's best to follow the 'cust_' pattern.  Do not enter a space character in this field.
 
-**Data Type**  
+**Data Type**\
 Currently supported types are:
 
 * **Text**\
- Any entered text is allowed but remember that the entry/display width for a field is only about 14 characters.
+Any entered text is allowed but remember that the entry/display width for a field is only about 14 characters.
 * **Number (whole)**\
- This is an integer, for fields like a number of people, number of books, or other solid objects.
+This is an integer, for fields like a number of people, number of books, or other solid objects.
 * **Number (fractional)**\
- Floating point currency, hours and minutes (2.5 hours = 2 hours 30 minutes), etc.
+Floating point currency, hours and minutes (2.5 hours = 2 hours 30 minutes), etc.
 * **Date**\
- Causes a calendar to display for date entry. Dates also have a checkbox, when left unchecked the date does not appear in the grid. (See Features [below](#below) for Time.)
+Causes a calendar to display for date entry. Dates also have a checkbox, when left unchecked the date does not appear in the grid. (See Features [below](#below) for Time.)
 * **Checkbox**\
- Simple yes/no value for data like "Emailed", "In Production", "Verified", etc.
+Simple yes/no value for data like "Emailed", "In Production", "Verified", etc.
 * **Icon**\
- Works just like standard ToDoList [icons](select-task-icon-dialog).
+Works just like standard ToDoList [icons](select-task-icon-dialog).
 
-**Column Title**  
+**Column Title**\
 The Attribute Label provides the default text for the grid column header and for the edit field label. The Column Title field is an override just for the grid. Column widths in the grid might need to be optimized and one way to do this is by changing the size of the title/header.
 
 The Column Title field includes a dropdown selector for special characters. Only a small list is provided here but here is a tip to get more special characters in that field: Find a [special symbol](http://www.w3schools.com/html/html_symbols.asp) in a web page, copy/paste it into this field. So for example, the star symbol isn't in the list, but if you enter or find the &amp;#9734; code in a web page you can copy the resulting "&#9734;" into this field. There may be limitations to this...
 
-**Alignment**  
+**Alignment**\
 Set to Left, Centre, or Right to justify your field.
 
-**Features**  
+**Features**\
 This setting allows for some customization of a specific Data Type.
 
 * The Sortable option can be selected for All data types. This activates the column header to allow for clickable sorting. Note that even when this is disabled, you can still sort a custom column from menu\>Sort By.
@@ -90,7 +90,7 @@ This setting allows for some customization of a specific Data Type.
 * Dates also have a Minimum and Maximum setting for parent tasks.
 * Dates also have a Show Time checkbox. When this is not set, the time still displays in the grid but always as 12:00am. When set, a new field displays next to the edit field, simply labeled "Time". This field is inactive until a date is entered and that field is checked/active. The time value clears if a new date is entered. There is not yet an option for a Time-Only data type.
 
-**List Type**  
+**List Type**\
 Any field can be selected from a dropdown list, or the field can be "Not a list". There are four kinds of lists
 
 * Fixed Data, Single Selection
@@ -104,7 +104,7 @@ With custom attribute data types, Text and Nummber can have Fixed or Dynamic lis
 
 By default, custom attributes are Single-Selection; they can only have one value. But for those that support a list type, the Multi-Selection option can be selected to allow more than one data value to be assigned to the field.
 
-**Default Data**  
+**Default Data**\
 This is only active for Lists. Fixed Data lists are maintained here. Dynamic Data lists are also maintained here, but dynamic data added to a list is not available here for review. That data can only be modified in the tasklist itself. The special character button (&sum; icon) is the same as for the Column Title field, described above.
 
 The icon button is only active for the Icon Data Type. Select multiple consecutive icons by clicking one, then holding the shift key and clicking another one - all icons in that range are selected. Select multiple non-consecutive icons by selecting one and then holding the control key to select each of the others. Optionally type text after each button to have this appear in the droplist. eg. `27:My Category`
@@ -113,10 +113,10 @@ The icon button is only active for the Icon Data Type. Select multiple consecuti
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**Import...**  
+**Import...**\
 To copy custom attributes from one tasklist to another:
 
 * Save the list with the fields.
@@ -128,10 +128,10 @@ To copy custom attributes from one tasklist to another:
 
 Only the custom fields are retrieved into the current list. Modify the fields or click OK to accept as-is and update the grid and edit area.
 
-**OK**  
+**OK**\
 Closes the dialog and updates the Custom Attributes.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----

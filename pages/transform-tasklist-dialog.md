@@ -16,7 +16,7 @@ Transforms (converts to HTML) the active tasklist using a stylesheet written in 
 
 {% include_relative includes/report-details-common.md %}
 
-**Stylesheet**  
+**Stylesheet**\
 Specifies the path to a user-authored XSL stylesheet.
 
 -----
@@ -29,19 +29,19 @@ Specifies the path to a user-authored XSL stylesheet.
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and transforms the active tasklist.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Export Tasks Dialog](export-tasks-dialog)  
-[Print (and Print Preview) Tasks Dialogs](print-tasks-dialog)  
+[Export Tasks Dialog](export-tasks-dialog)\
+[Print (and Print Preview) Tasks Dialogs](print-tasks-dialog)\
 [Tools Menu](tools-menu)

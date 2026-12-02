@@ -15,24 +15,22 @@ Creates very simple tables.
 
 ### Related Fields
 
-**Number of rows**  
+**Number of rows**\
 Specifies the initial number of rows in the table.
 
-
-**Note**: New rows can be added (or inserted) by clicking outside the table for a specific row and pressing the `<Enter>` key.  
+**Note**: New rows can be added (or inserted) by clicking outside the table for a specific row and pressing the `<Enter>` key.
 
 **Note**: Rows can be resized by dragging vertically on the row separators.
 
 
-
-**Number of columns**  
+**Number of columns**\
 Specifies the initial number of rows in the table.
 
 
 **Note**: The number of columns cannot be altered after creation.
 
 
-**Column Width**  
+**Column Width**\
 Specifies the minimum width of each column in tab-stops.
 
 
@@ -43,22 +41,22 @@ Specifies the minimum width of each column in tab-stops.
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and inserts the specified table.
 
-**Cancel**  
+**Cancel**\
 Close the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Rich Text Comments](rich-text-comments)  
-[Rich Text Comments Preferences Dialog](rich-text-comments-prefs-dialog)  
-[Rich Text Comments > Create Link to File Dialog](rich-text-comments-link-choice-dialog)  
-[Rich Text Comments > Context Menu](rich-text-comments-context-menu)  
-[Rich Text Comments > Find in Comments Dialog](rich-text-comments-find-dialog)  
+[Rich Text Comments](rich-text-comments)\
+[Rich Text Comments Preferences Dialog](rich-text-comments-prefs-dialog)\
+[Rich Text Comments > Create Link to File Dialog](rich-text-comments-link-choice-dialog)\
+[Rich Text Comments > Context Menu](rich-text-comments-context-menu)\
+[Rich Text Comments > Find in Comments Dialog](rich-text-comments-find-dialog)\
 [Rich Text Comments > Replace in Comments Dialog](rich-text-comments-replace-dialog)

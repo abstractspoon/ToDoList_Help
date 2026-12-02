@@ -32,5 +32,5 @@ This bar sits below the active view and provides easy activation of the views. T
 
 ### See Also
 
-[View Menu](view-menu)  
+[View Menu](view-menu)\
 [Application Main Window](ui-main-window)

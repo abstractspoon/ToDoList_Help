@@ -19,33 +19,33 @@ It appears when you:
 
 ### Related Fields
 
-**Select your preferred display language**  
+**Select your preferred display language**
 
 * **Language Column**\
- The English name of the language.
+The English name of the language.
 
 * **Country Column**\
- The country in which the language dialect is spoken.
+The country in which the language dialect is spoken.
 
 * **Completion Column**\
- How finished the translation is.
+How finished the translation is.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and updates the user interface language.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[General Preferences](general-prefs)  
+[General Preferences](general-prefs)\
 [Welcome Dialog](welcome-dialog)

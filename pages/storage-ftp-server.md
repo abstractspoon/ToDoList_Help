@@ -15,25 +15,25 @@ Allows tasklists to be stored on a server which supports the [File Transfer Prot
 
 ![ftp-login-dialog](/ToDoList_Help/images/screenshots/ftp-login-dialog.png)
 
-**Server**  
+**Server**\
 // TODO
 
-**Username**  
+**Username**\
 // TODO
 
-**Password**  
+**Password**\
 // TODO
 
-**Anonymous Login**  
+**Anonymous Login**\
 // TODO
 
-**Proxy & Port**  
+**Proxy & Port**\
 // TODO
 
-**OK**  
+**OK**\
 Closes the dialog and attempts a server connection.
 
-**Cancel**  
+**Cancel**\
 Close the dialog without taking any action.
 
 -----
@@ -42,31 +42,31 @@ Close the dialog without taking any action.
 
 ![ftp-download-dialog](/ToDoList_Help/images/screenshots/ftp-download-dialog.png)
 
-**Server**  
+**Server**\
 // TODO
 
-**Modify...**  
+**Modify...**\
 // TODO
 
-**Current Folder**  
+**Current Folder**\
 // TODO
 
-**Toolbar**  
+**Toolbar**\
 // TODO
 
-**Grid**  
+**Grid**\
 // TODO
 
-**Remote file name**  
+**Remote file name**\
 // TODO
 
-**Files of type**  
+**Files of type**\
 // TODO
 
-**OK**  
+**OK**\
 Closes the dialog and attempts to download the selected tasklist.
 
-**Cancel**  
+**Cancel**\
 Close the dialog without taking any action.
 
 -----

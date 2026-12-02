@@ -14,29 +14,29 @@
 
 ![export-pdf-dialog](/ToDoList_Help/images/screenshots/export-pdf-dialog.png)
 
-**Content Font**  
+**Content Font**
 * **Installed font**\
- // TODO
+// TODO
 
 * **Other font**\
- // TODO
+// TODO
 
-**Font Options**  
+**Font Options**
 * **Apply font to all content**\
- // TODO
+// TODO
 
 * **Only apply font to unformatted content**\
- // TODO
+// TODO
 
-**Watermark**  
+**Watermark**\
 // TODO
 * **Display an image behind content pages**\
- // TODO
-
-**OK**  
 // TODO
 
-**Cancel**  
+**OK**\
+// TODO
+
+**Cancel**\
 // TODO
 
 -----

@@ -10,26 +10,26 @@ Provides simple 'Find/Replace' functionality for task comments.
 
 ### Related Fields
 
-**Find What**  
+**Find What**\
 Specifies the text to search for.
 
-**Match case**  
+**Match case**\
 Whether or not the search should be case-sensitive.
 
-**Match whole word only**  
+**Match whole word only**\
 Whether or not the search should match whole words only.
 
-**Find Next**  
+**Find Next**\
 Highlights the next match within the comments.
 
-**Direction**  
+**Direction**\
 Whether to search backwards or forwards through the comments.
 
 -----
 
 ### Other Fields
 
-**Cancel**  
+**Cancel**\
 Closes the dialog.
 
 -----

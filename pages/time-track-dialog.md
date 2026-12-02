@@ -28,29 +28,29 @@ You can also double-click the title bar of the Timer Tracker window to collapse 
 
 ### Related Fields
 
-**Tasklist**  
+**Tasklist**\
 Specifies the containing tasklist of the task to be tracked. Click the ![goto](/ToDoList_Help/images/buttons/goto.png) (Go To Tasklist) button to activate the specified tasklist in the main application window.
 
-**Task**  
+**Task**\
 Specifies the task to be tracked. Click the ![goto](/ToDoList_Help/images/buttons/goto.png) (Go To Task) button to select the specified task within the specified tasklist.
 
-**Start / Stop Button**  
+**Start / Stop Button**\
 Starts and stops the timer.
 
-**Time Estimate : Spent**  
+**Time Estimate : Spent**\
 Displays the Time Estimate and Spent of the specified task, and updates the Time Spent as time is tracked.
 
-**Elapsed Time**  
+**Elapsed Time**\
 Displays the amount of time tracking the specified task. Click the ![clear](/ToDoList_Help/images/icons/clear.png) (Reset Elapsed Time) button at any time to clear this field.
 
 -----
 
 ### See Also
 
-[Tracking Task Time](time-tracking)  
-[Time Tracking Preferences](task-time-prefs)  
-[Logged Time View](logged-time-view)  
-[Add Time to Task Log File Dialog](log-task-time-dialog)  
-[Preferences Dialog](preferences-dialog)  
-[Tools Menu](tools-menu)  
+[Tracking Task Time](time-tracking)\
+[Time Tracking Preferences](task-time-prefs)\
+[Logged Time View](logged-time-view)\
+[Add Time to Task Log File Dialog](log-task-time-dialog)\
+[Preferences Dialog](preferences-dialog)\
+[Tools Menu](tools-menu)\
 [Application Toolbar](ui-toolbar)

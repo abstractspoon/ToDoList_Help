@@ -22,7 +22,7 @@ Stretches the full width of the application window, immediately below the [Appli
 
 ### Icons
 
-Each tab may display one of the following icons:  
+Each tab may display one of the following icons:\
 
 * ![delayloaded](/ToDoList_Help/images/icons/delayloaded.png) Indicates a delay-loaded tasklist which will only be loaded fully when activated.
 * ![readonly](/ToDoList_Help/images/icons/readonly.png) Indicates a read-only tasklist which cannot be edited.
@@ -68,7 +68,7 @@ The context menu appears after right-clicking on any tab, and combines various t
 
 ### See Also
 
-[Application Main Window](ui-main-window)  
-[Application Menu Bar](ui-menubar)  
-[Main Toolbar](ui-toolbar)  
+[Application Main Window](ui-main-window)\
+[Application Menu Bar](ui-menubar)\
+[Main Toolbar](ui-toolbar)\
 [Tasklist Tab Bar Preferences](user-interface-gen-prefs#tasklist_tab_bar)

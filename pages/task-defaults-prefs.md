@@ -22,10 +22,10 @@ Specifies default attribute values for new tasks.
 
 ![task-attrib-inherit-prefs](/ToDoList_Help/images/screenshots/task-attrib-inherit-prefs.png)
 
-**Have subtasks inherit the following attibutes from their parent when they are created**  
+**Have subtasks inherit the following attibutes from their parent when they are created**\
 Select this option if you want a subtask to inherit attributes from its parent task. The options you select will override the defaults you specified above.
 
-**Continue to update subtasks as parent changes**  
+**Continue to update subtasks as parent changes**\
 Select this option if you want subtasks to continue to inherit these attributes as changes are made to the parent during its life.
 
 -----
@@ -34,10 +34,10 @@ Select this option if you want subtasks to continue to inherit these attributes 
 
 ![task-defaults-dynamic-prefs](/ToDoList_Help/images/screenshots/task-defaults-dynamic-prefs.png)
 
-**Default Categories (or Statuses, Versions, Allocated To, Allocated By, Tags**  
+**Default Categories (or Statuses, Versions, Allocated To, Allocated By, Tags**\
 Specify lists of default attribute values for populating the relevant [Attribute Editor](ui-attrib-editor) droplists.
 
-**Make this list read-only**  
+**Make this list read-only**\
 Prevents modification of these attribute lists in the [Attribute Editor](ui-attrib-editor).
 
 -----
@@ -45,5 +45,5 @@ Prevents modification of these attribute lists in the [Attribute Editor](ui-attr
 ### See Also
 
 [Preferences Dialog](preferences-dialog)\
-[Tools Menu](tools-menu)  
+[Tools Menu](tools-menu)\
 [Application Toolbar](ui-toolbar)

@@ -1,7 +1,7 @@
 # Spell Checking Dialog
 
-([Menu Bar > Edit](edit-menu) > Spell Check > Task Title)  
-([Menu Bar > Edit](edit-menu) > Spell Check > Task Comments)  
+([Menu Bar > Edit](edit-menu) > Spell Check > Task Title)\
+([Menu Bar > Edit](edit-menu) > Spell Check > Task Comments)\
 ([Menu Bar > Edit](edit-menu) > Spell Check > Active Tasklist)
 
 ![spell-check-dialog](/ToDoList_Help/images/screenshots/spell-check-dialog.png)
@@ -16,7 +16,7 @@ Checks the spelling of words against a dictionary of correct spellings.
 
 ### Related Fields
 
-**Active Dictionary**  
+**Active Dictionary**\
 Specifies a dictionary against which to check spelling correctness.
 
 
@@ -24,34 +24,34 @@ Before you can use the spell checker for the first time you will need to downloa
 
 
 * **Download More Dictionaries**\
- Navigates to https://github.com/abstractspoon/ToDoList_Downloads/tree/master/Dictionaries where more 40 dictionaries can be downloaded.
+Navigates to https://github.com/abstractspoon/ToDoList_Downloads/tree/master/Dictionaries where more 40 dictionaries can be downloaded.
 
-**Checking Text**  
+**Checking Text**\
 Specifies the body of text being checked.
 
-**Restart**  
+**Restart**\
 Restarts the check from the beginning of the text.
 
-**Replace**  
+**Replace**\
 Highlights the current word which is misspelled.
 
-**With**  
+**With**\
 Offers a range of suggested fixes, sorted alphabetically.
 
-**Replace Button**  
+**Replace Button**\
 Replaces the misspelled word with the selected suggested fix.
 
-**Next Word**  
+**Next Word**\
 Find and selects the next misspelled word.
 
 -----
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**Close**  
+**Close**\
 Closes the dialog.
 
 -----

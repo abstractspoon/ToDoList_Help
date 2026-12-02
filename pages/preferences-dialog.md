@@ -61,18 +61,18 @@ Provides options to control the vast majority of ToDoList's appearance and behav
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens Online Help for the active category.
 
-**OK**  
+**OK**\
 Closes the dialog and updates the application, views and tasks as appropriate.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Tools Menu](tools-menu)  
+[Tools Menu](tools-menu)\
 [Application Toolbar](ui-toolbar)

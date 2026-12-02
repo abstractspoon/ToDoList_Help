@@ -25,7 +25,7 @@ The Menu Bar (aka Main Menu) stretches the full width of the application window,
 * [Window](window-menu)
 * [Help](help-menu)
 
-**Note**: At the far right of the menu bar is an icon displaying the currently active UI language. Clicking this icon will display the [Language Selection Dialog](language-selection-dialog) for changing the language.  
+**Note**: At the far right of the menu bar is an icon displaying the currently active UI language. Clicking this icon will display the [Language Selection Dialog](language-selection-dialog) for changing the language.
 
 **Note**: Changing the UI language requires ToDoList to be restarted.
 

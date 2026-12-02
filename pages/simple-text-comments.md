@@ -18,18 +18,18 @@ The context menu provides access to all available commands for [Simple Text Comm
 
 **Note**: Detailed descriptions of the most common word-processing features have been omitted.
 
-![simple-text-comments-context-menu](/ToDoList_Help/images/screenshots/simple-text-comments-context-menu.png)  
+![simple-text-comments-context-menu](/ToDoList_Help/images/screenshots/simple-text-comments-context-menu.png)\
 
-**Find...**  
+**Find...**\
 Opens the [Find in Comments Dialog](simple-text-comments-find-dialog).
 
-**Replace...**  
+**Replace...**\
 Opens the [Replace in Comments Dialog](simple-text-comments-replace-dialog).
 
-**Insert File Link...**  
+**Insert File Link...**\
 Open a Windows Explorer dialog to browse for a local file to insert a link to.
 
-**Check Spelling...**  
+**Check Spelling...**\
 Runs the the [Spell Checker](spell-check-dialog).
 
 -----
@@ -58,7 +58,7 @@ In all cases, this will result in a URL link to the chosen file(s), unlike the [
 
 ### See Also
 
-[Simple Text Comments > Find in Comments Dialog](simple-text-comments-find-dialog)  
-[Simple Text Comments > Replace in Comments Dialog](simple-text-comments-replace-dialog)  
+[Simple Text Comments > Find in Comments Dialog](simple-text-comments-find-dialog)\
+[Simple Text Comments > Replace in Comments Dialog](simple-text-comments-replace-dialog)\
 
 {% include_relative includes/task-comments-see-also.md %}

@@ -27,7 +27,7 @@ Does not support:
 
 ### Toolbar
 
-![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)  
+![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)\
 
 1. The horizontal scale of the right-hand pane.
 2. The snapping mode when dragging in the right-hand pane. 
@@ -57,30 +57,30 @@ Does not support:
 ### Date Operations
 
 **Dragging the ends of a task**\
- Dragging the ends will adjust the task's start or due date, effectively changing its duration.
+Dragging the ends will adjust the task's start or due date, effectively changing its duration.
 
 
 **Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
 
 
 **Dragging the centre of a task**\
- Dragging a task anywhere other than its ends will move the entire task without changing its duration.
+Dragging a task anywhere other than its ends will move the entire task without changing its duration.
 
 
 **Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
 
 
 **Right-clicking on a task**\
- Right-clicking a task will display the application-provided [Task Context Menu](task-context-menu) with more editing opportunities.
+Right-clicking a task will display the application-provided [Task Context Menu](task-context-menu) with more editing opportunities.
 
 -----
 
 ### See Also
 
-[Gantt Chart Preferences Dialog](gantt-view-prefs-dialog)  
-[Gantt Chart > Delete Task Dependency Dialog](gantt-view-delete-depends-dialog)  
-[Gantt Chart > Edit Task Dependency Dialog](gantt-view-edit-depends-dialog)  
-[Gantt Chart > Create Task Dependency Dialog](gantt-view-new-depends-dialog)  
+[Gantt Chart Preferences Dialog](gantt-view-prefs-dialog)\
+[Gantt Chart > Delete Task Dependency Dialog](gantt-view-delete-depends-dialog)\
+[Gantt Chart > Edit Task Dependency Dialog](gantt-view-edit-depends-dialog)\
+[Gantt Chart > Create Task Dependency Dialog](gantt-view-new-depends-dialog)\
 
-[Task Views](views)  
+[Task Views](views)\
 [View Menu](view-menu)

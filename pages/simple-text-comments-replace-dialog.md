@@ -4,5 +4,5 @@
 
 ## See Also
 
-[Simple Text Task Comments](simple-text-comments)  
+[Simple Text Task Comments](simple-text-comments)\
 [Simple Text Comments > Find in Comments Dialog](simple-text-comments-find-dialog)

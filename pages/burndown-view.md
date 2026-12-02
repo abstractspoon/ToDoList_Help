@@ -20,29 +20,29 @@ Does not support:
 
 ### Toolbar
 
-![burndown-view-bar-parts](/ToDoList_Help/images/screenshots/burndown-view-bar-parts.png)  
+![burndown-view-bar-parts](/ToDoList_Help/images/screenshots/burndown-view-bar-parts.png)\
 
 1. Specifies the graph to display. See [Active Graph](#active-graph) below for more information.
 2. Specifies an option to enhance/style the active graph.
     * Time Series
         * **7 Day Rolling Average**\
-          Displays a dotted line representing an average of the previous 7 days at every data point.
+         Displays a dotted line representing an average of the previous 7 days at every data point.
         * **30 Day Rolling Average**\
-          Displays a dotted line representing an average of the previous 30 days at every data point.
+         Displays a dotted line representing an average of the previous 30 days at every data point.
         * **90 Day Rolling Average**\
-          Displays a dotted line representing an average of the previous 90 days at every data point.
+         Displays a dotted line representing an average of the previous 90 days at every data point.
         * **Line of Best Fit**\
-          Displays a dotted line representing a best fit line through the data.
-     
+         Displays a dotted line representing a best fit line through the data.
+   \
     * Frequency Distribution
         * **Bar Style**\
-          Displays data as a vertical bar chart.
+         Displays data as a vertical bar chart.
         * **Doughnut Style**\
-          Displays data as a pie chart but with a blank centre.
+         Displays data as a pie chart but with a blank centre.
         * **Line Style**\
-          Displays data as a filled line graph.
+         Displays data as a filled line graph.
         * **Pie Style**\
-          Displays data as a pie chart.
+         Displays data as a pie chart.
 
 1. Opens the [Graphs Preferences Dialog](burndown-view-prefs-dialog).
 2. Opens this page.
@@ -55,61 +55,61 @@ Does not support:
 The following graphs are available:
 
 **Time Series**\
- Plots task attributes against time as layered [area charts](https://en.wikipedia.org/wiki/Area_chart).
+Plots task attributes against time as layered [area charts](https://en.wikipedia.org/wiki/Area_chart).
 
 * **Days Remaining**\
- Plots 'Expected Days Remaining' based on 'Task Duration', together with 'Actual Days Remaining' between 'Start Date' and 'Today'.  
+Plots 'Expected Days Remaining' based on 'Task Duration', together with 'Actual Days Remaining' between 'Start Date' and 'Today'.\
 
 * **Estimate/Spent Days**\
- Plots the expected time spent based on 'Time Estimate' values against actual 'Time Spent'.  
+Plots the expected time spent based on 'Time Estimate' values against actual 'Time Spent'.\
 
 * **Incomplete Tasks**\
- TODO  
+TODO\
 
 * **Started/Completed Tasks**\
- TODO  
+TODO\
 
 **Frequency Distribution**\
- Plots task attributes by frequency of occurrence.
+Plots task attributes by frequency of occurrence.
 
 * **Allocated By Frequency**\
- Plots the number of tasks having the same 'Allocated By' value  
+Plots the number of tasks having the same 'Allocated By' value\
 
 * **Allocated To Frequency**\
- Plots the number of tasks having the same 'Allocated To' value(s)  
+Plots the number of tasks having the same 'Allocated To' value(s)\
 
 * **Category Frequency**\
- Plots the number of tasks having the same 'Category' value(s)  
+Plots the number of tasks having the same 'Category' value(s)\
 
 * **Priority Frequency**\
- Plots the number of tasks having the same 'Priority' value  
+Plots the number of tasks having the same 'Priority' value\
 
 * **Risk Frequency**\
- Plots the number of tasks having the same 'Risk' value  
+Plots the number of tasks having the same 'Risk' value\
 
 * **Status Frequency**\
- Plots the number of tasks having the same 'Status' value  
+Plots the number of tasks having the same 'Status' value\
 
 * **Tags Frequency**\
- Plots the number of tasks having the same 'Tags' value(s)  
+Plots the number of tasks having the same 'Tags' value(s)\
 
 * **Version Frequency**\
- Plots the number of tasks having the same 'Allocated By' value  
+Plots the number of tasks having the same 'Allocated By' value\
 
 **Min Max**\
- Displays each task as a vertical bar, whose ends are two related attribute values.
+Displays each task as a vertical bar, whose ends are two related attribute values.
 
 * **Due/Completion Dates**\
- Displays 'Completion > Due' in a different colour to 'Completion \<= Due'.
+Displays 'Completion > Due' in a different colour to 'Completion \<= Due'.
 
 * **Estimated/Spent Days**\
- Displays 'Spent > Estimate' in a different colour to 'Spent \<= Estimate'.
+Displays 'Spent > Estimate' in a different colour to 'Spent \<= Estimate'.
 
 -----
 
 ### See Also
 
-[Graphs Preferences Dialog](burndown-view-prefs-dialog)  
+[Graphs Preferences Dialog](burndown-view-prefs-dialog)\
 
-[Task Views](views)  
+[Task Views](views)\
 [View Menu](view-menu)

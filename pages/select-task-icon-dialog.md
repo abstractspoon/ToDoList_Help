@@ -20,24 +20,24 @@ Prompts for an icon to identify a task in all [Task Views](views).
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and applies the selected icon.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Task Attributes](task-attributes)  
-[Attribute Editor](ui-attrib-editor)  
-[Edit > Other Task Attributes Menu](edit-other-attrib-menu)  
-[Select Tool Icon Dialog](select-tool-icon-dialog)  
-[Select Toolbar Icon Dialog](select-toolbar-icon-dialog)  
-[Tools Menu](tools-menu)  
-[Main Toolbar](ui-toolbar)  
+[Task Attributes](task-attributes)\
+[Attribute Editor](ui-attrib-editor)\
+[Edit > Other Task Attributes Menu](edit-other-attrib-menu)\
+[Select Tool Icon Dialog](select-tool-icon-dialog)\
+[Select Toolbar Icon Dialog](select-toolbar-icon-dialog)\
+[Tools Menu](tools-menu)\
+[Main Toolbar](ui-toolbar)\
 [Custom Toolbar](ui-custom-toolbar)

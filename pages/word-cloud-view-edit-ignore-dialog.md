@@ -21,17 +21,17 @@ Lists the words to be excluded, separated with the `<Enter>` key.
 
 ### Other Fields
 
-**OK**  
+**OK**\
 Closes the dialog and applies the modified ignore list to the view.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[Word Cloud View](word-cloud-view)  
+[Word Cloud View](word-cloud-view)\
 
-[View Menu](view-menu)  
+[View Menu](view-menu)\
 [Task Views](views)

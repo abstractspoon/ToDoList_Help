@@ -16,29 +16,29 @@ Presents a vertically scrolling list of calendar months (beginning with the mont
 
 ### Operations
 
-**Scrolling**  
+**Scrolling**\
 Use the mouse-wheel for scrolling the months up and down.
 
-**Single-clicking a month header**  
+**Single-clicking a month header**\
 Clicking the header **text** and holding the mouse down displays a clickable popup of nearby months for precise navigation. Clicking the header **navigation buttons** increments or decrements the month and updates the [Calendar View](calendar-view).
 
-**Single-clicking a day number**  
+**Single-clicking a day number**\
 Clicking on a day selects that day in the [Calendar View](calendar-view) and scrolls it into view if necessary.
 
-**Hovering the mouse over a day number**  
+**Hovering the mouse over a day number**\
 If the heat-map functionally is enabled, hovering the mouse over a day number will display a tooltip with the number of tasks occurring on that day.
 
 **Double-clicking a day number**\
- Same effect as single-clicking.
+Same effect as single-clicking.
 
 **Right-clicking**\
- Not currently supported.
+Not currently supported.
 
 -----
 
 ### See Also
 
-[Calendar View](calendar-view)  
-[Calendar Preferences Dialog](calendar-view-prefs-dialog)  
-[View Menu](view-menu)  
+[Calendar View](calendar-view)\
+[Calendar Preferences Dialog](calendar-view-prefs-dialog)\
+[View Menu](view-menu)\
 [Task Views](views)

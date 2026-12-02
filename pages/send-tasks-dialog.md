@@ -16,13 +16,13 @@ There are considerations for moving a tasklist from one system to another. The t
 
 ### Related Fields
 
-**Send**  
+**Send**\
 Specifies how to send your tasks.
 * **As a tasklist**\
- Exports the active tasklist to the specified format and attaches the file to the email.
+Exports the active tasklist to the specified format and attaches the file to the email.
 
 * **As text in the email body**\
- Exports the active tasklist to the specified format and inserts the contents of the file into the body of the email.
+Exports the active tasklist to the specified format and inserts the contents of the file into the body of the email.
 
 **Format**
 
@@ -33,19 +33,19 @@ Specifies how to send your tasks.
 
 ### Other Fields
 
-![help](/ToDoList_Help/images/buttons/help.png)  
+![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**OK**  
+**OK**\
 Closes the dialog and passes the selected tasks to Windows for emailing.
 
-**Cancel**  
+**Cancel**\
 Closes the dialog without taking any action.
 
 -----
 
 ### See Also
 
-[File Menu](file-menu)  
-[Export Tasks Dialog](export-tasks-dialog)  
+[File Menu](file-menu)\
+[Export Tasks Dialog](export-tasks-dialog)\
 [Importing/Exporting Preferences](import-export-prefs)

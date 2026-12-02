@@ -1,7 +1,7 @@
 ### Show
 
 This droplist provides a set of simple built-in filters for quickly transitioning between broad sets of tasks.\
-eg. from viewing **All** Tasks to just viewing **Incomplete** Tasks.  
+eg. from viewing **All** Tasks to just viewing **Incomplete** Tasks.\
 ![default_filters](/ToDoList_Help/images/screenshots/default_filters.png)
 
 -----
@@ -97,8 +97,8 @@ Note: See the [Options](#options) droplist for changing how multiple selected va
 
 ### Options
 
-* **Any category can match**  
-* **Any person can match**  
+* **Any category can match**
+* **Any person can match**
 * **Any tag can match**\
 When filtering against multiple-value attributes (Allocated To, Category, Tags) you can to have the matching operate in one of two ways:
 
