@@ -21,7 +21,9 @@ This is just one of a number of options for reducing clutter and visiually separ
 Again this helps reduce visual clutter by not rendering the time or cost when it is zero.
 
 **Display dates in ISO format**  
-The ISO date format is non-locale specific format which ensures that no matter where you are, dates will always look identical. **Note**: ToDoList always stores dates in ISO format when saving them to disk or when exporting.
+The ISO date format is non-locale specific format which ensures that no matter where you are, dates will always look identical.
+
+**Note**: ToDoList always stores dates in ISO format when saving them to disk or when exporting.
 
 **Include the weekday when displaying dates**  
 This option displays the abbreviated weekday in front of the date.
@@ -57,7 +59,7 @@ This option moves the checkbox for marking a task as complete tight up against t
 **Strike-through completed tasks**  
 This useful for easily identifying which tasks are completed.
 
-Note If you use a high resolution display you might find that the default struck-through font used for completed tasks is virtually unreadable, in which case deselect this option.
+**Note**: If you use a high resolution display you might find that the default struck-through font used for completed tasks is virtually unreadable, in which case deselect this option.
 
 **Hide '% Complete' for completed tasks**  
 To help highlight incomplete tasks and to maintain a less cluttered task list you can have ToDoList not display '100%' for completed tasks.
@@ -68,8 +70,8 @@ As well as showing a task's completion status as a percentage, you can also disp
 **Hide zero '% Complete' (0%)**  
 No further explanation required.
 
-**Set '% Complete' increment to 'n'**  
-Specifies the amount by which to increment/decrement priority values.
+**Set '% Complete' increment to `<value>`**  
+Controls how much to vary the percent completion by when incrementing or decrementing.
 
 -----
 
@@ -80,7 +82,7 @@ Specifies the amount by which to increment/decrement priority values.
 **Hide 'Priority' number**  
 Prevent a task's Priority value being rendered over the coloured box.
 
-**Limit the number of 'Priority/Risk' levels to**
+**Limit the number of 'Priority/Risk' levels to `<value>`**\
 Restricts the allowable range for a task's Priority and Risk values. Does not affect values already assigned to tasks.
 
 **Show 'Reminders' as dates and times**  
@@ -92,16 +94,16 @@ Reduces the width of the splitter bar to 1 pixel.
 **Show task infotips**  
 Displays detailed summary of task attribute values when you move the mouse cursor over a task in the tasklist.
 
-* **Limit length of comments shown to 'n' characters**\
+* **Limit length of comments shown to `<value>` characters**\
  Without this option ToDoList would display the entirety of a task's comments in the infotip which would lead to large and unwieldy info-tips.
 
 **Display comments after a task's title**  
 This option renders any additional comments after a task's title text in the Task Tree and List View.
 
-**Note**: the task view horizontal scrollbar will not extend to accommodate this extra text so not all of the comment may be visible.
-
 * **Display only the first line of comments**\
  This is a useful device that you can use to selectively show and hide the comments that are displayed after the task title. To hide the comments simply make the fist line of the comments blank.
+
+**Note**: the task view horizontal scrollbar will not extend to accommodate this extra text so not all of the comment may be visible.
 
 **Show Parent tasks with a folder icon**  
 This helps to pick out parent tasks by associating a folder icon with them.
@@ -120,7 +122,7 @@ Moves focus the the current task view when the ToDoList is brought to the foregr
 **Display the selected task's path in header bar**  
 In task lists with many tasks, each of which has many subtasks, it is very easy to lose track of just where you are. This option will display the path of the currently selected task in the Task Tree and List View's header.
 
-**Limit width of columns to 'n' pixels**  
+**Limit width of columns to `<value>` pixels**  
 Prevents excessively wide text attributes columns.
 
 **Always hide parent task's in List View**  
