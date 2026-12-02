@@ -15,15 +15,22 @@ Provides options for configuring various high-level user-interface elements.
 ![ui-gen-prefs](/ToDoList_Help/images/screenshots/ui-gen-prefs.png)
 
 **Position edit fields**  
-Places the [Attribute Editor](ui-attrib-editor) either **Below** the active task-view, or to its **Right** or **Left**.
+Places the [Attribute Editor](ui-attrib-editor) relative to the active task-view:
+* Below
+* Right
+* Left
 
 **Position comments**  
-Places the [Task Comments](task-comments) either **Below** the active task-view, or to its **Right** or **Left**.
+Places the [Task Comments](task-comments) relative to the active task-view:
+* Below
+* Right
+* Left
 
 **'Stack' edit fields and comments when they occupy the same position (left, right, or below)**  
 This option only has effect when [Comments](task-comments) and [Attribute Fields](task-attributes) are both placed on the same side of the [Task View](views). As an example of how this affects the display:
 
 * When both are at the bottom, and this field is unchecked, the attribute Editor will appear above the Task Comments.
+
 * When both are at the bottom, and this field is checked, Task Comments will display on the bottom left and the Attribute Editor on the bottom right.
 
 **'Stack' comments above (or left of) edit fields**  
@@ -83,15 +90,15 @@ This can be handy if for instance you are filtering on incomplete tasks and then
 
 ![ui-gen-sort-prefs](/ToDoList_Help/images/screenshots/ui-gen-sort-prefs.png)
 
-**Always sort completed tasks below other tasks**  
+**Always sort completed tasks below other tasks**\
 This is handy if you want to collate all the completed tasks at the bottom of the parent task whilst sorting the rest by whatever field you have selected.
 
 **Note**: This option does not apply to 'Unsorted'.
 
-**Automatically resort after editing**
+**Automatically resort after editing**\
 Resorts the task view immediately after editing a task attribute which affects the sort.
 
-**Allow sorting by clicking on column headers**
+**Allow sorting by clicking on column headers**\
 Supports clicking on column headers to resort the active task view by that column.
 
 -----
