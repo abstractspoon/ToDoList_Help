@@ -33,7 +33,8 @@ Reverts any 'Maximise' commands currently in effect.
 -----
 
 **Set Focus**\
-Moves the keyboard focus to the specified user-interface element (if visible).\
+Moves the keyboard focus to the specified user-interface element (if visible).
+
 ![view-set-focus-submenu](/ToDoList_Help/images/screenshots/view-set-focus-submenu.png)
 
 * Task View
@@ -50,7 +51,7 @@ Activates the next task Task View in the order shown in the Task View Tab Bar. W
 **Activate Task View**\
 Displays a list of available task views for activation.
 
-![view-activate-view-submenu](/ToDoList_Help/images/screenshots/view-activate-view-submenu.png)\
+![view-activate-view-submenu](/ToDoList_Help/images/screenshots/view-activate-view-submenu.png)
 {% include_relative includes/task-views-common.md %}
 
 **Task View Visibility**\
@@ -63,7 +64,7 @@ Enables selected task views to be hidden.
 
 **Task View Font**
 
-![view-task-font-submenu](/ToDoList_Help/images/screenshots/view-task-font-submenu.png)\
+![view-task-font-submenu](/ToDoList_Help/images/screenshots/view-task-font-submenu.png)
 
 * **Increment Font Size**\
 Increases the size of the font by 1 point and updates the Preferences.
