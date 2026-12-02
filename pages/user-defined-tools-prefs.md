@@ -57,34 +57,34 @@ To allow you to pass information about the active tasklist and/or the currently 
 
 |Menu Item|Placeholder|Comments|
 |  --- | --- | --- |
-|ToDoList Pathname|$(todolist)|Full path to the ToDoList executable|
-|Tasklist Pathname|$(pathname)|Full path to the active tasklist|
-|Tasklist Folder|$(folder)|Full path to the folder containing the active task list|
-|Tasklist File Title|$(filetitle)|The filename of the active tasklist without the extension|
-|Tasklist Filename|$(filename)|The full filename of the active tasklist|
-|Selected Task ID|$(seltid)|ID of the current selected task|
-|Selected Task Title|$(selttitle)|Title of the current selected task|
-|Selected Task External ID|$(seltextid)|External ID of the current selected task|
-|Selected Task Comment|$(seltcomments)|Comments of the current selected task|
-|Selected Task File Link|$(seltfile)|File Link of the current selected task|
-|Selected Task Alloc By|$(seltallocby)|Name of the person who allocated the current selected task|
-|Selected Task Alloc To|$(seltallocto)|Name of the person to whom the current selected task is allocated|
-|Selected Task Custom Attribute|$(seltcustom, var_cust1)|Value of the custom attribute with an ID of 'var_cust1' for the current selected task|
-|User Date|$(userdate, var_date1, "Date Prompt", default_date)|(see [User placeholders](#user-placeholders) below)|
-|User Filepath|$(userfile, var_file1, "File Prompt", default_path)|(see 'User placeholders' below)|
-|User Folder|$(userfolder, var_folder1, "Folder Prompt", default_folder)|(see 'User placeholders' below)|
-|User Text|$(usertext, var_text1, "Text Prompt", default_text)|(see 'User placeholders' below)|
-|Today's Date|$(todaysdate)|Date in ISO format|
+|ToDoList Pathname|`$(todolist)`|Full path to the ToDoList executable|
+|Tasklist Pathname|`$(pathname)`|Full path to the active tasklist|
+|Tasklist Folder|`$(folder)`|Full path to the folder containing the active task list|
+|Tasklist File Title|`$(filetitle)`|The filename of the active tasklist without the extension|
+|Tasklist Filename|`$(filename)`|The full filename of the active tasklist|
+|Selected Task ID|`$(seltid)`|ID of the current selected task|
+|Selected Task Title|`$(selttitle)`|Title of the current selected task|
+|Selected Task External ID|`$(seltextid)`|External ID of the current selected task|
+|Selected Task Comment|`$(seltcomments)`|Comments of the current selected task|
+|Selected Task File Link|`$(seltfile)`|File Link of the current selected task|
+|Selected Task Alloc By|`$(seltallocby)`|Name of the person who allocated the current selected task|
+|Selected Task Alloc To|`$(seltallocto)`|Name of the person to whom the current selected task is allocated|
+|Selected Task Custom Attribute|`$(seltcustom, var_cust1)`|Value of the custom attribute with an ID of 'var_cust1' for the current selected task|
+|User Date|`$(userdate, var_date1, "Date Prompt", default_date)`|(see [User placeholders](#user-placeholders) below)|
+|User Filepath|`$(userfile, var_file1, "File Prompt", default_path)`|(see [User placeholders](#user-placeholders) below)|
+|User Folder|`$(userfolder, var_folder1, "Folder Prompt", default_folder)`|(see [User placeholders](#user-placeholders) below)|
+|User Text|`$(usertext, var_text1, "Text Prompt", default_text)`|(see [User placeholders](#user-placeholders) below)|
+|Today's Date|`$(todaysdate)`|Date in ISO format|
 
 <a id="user-placeholders"></a>
-\> **User placeholders**\
- These placeholders (prefixed by 'user') will cause the user (you) to be prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes.
-\>
-\> User placeholders typically take 3 additional arguments:
-\>
-\>  1. A unique variable name (eg. var_text1)
-\>  2. An optional prompt string (eg. "Enter your username") which should be quoted
-\>  3. An optional default value to display (eg. "anonymous") which should be quoted
+**User placeholders**\
+These placeholders (prefixed by `user`) will cause the user (you) to be prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes.
+
+User placeholders typically take 3 additional arguments:
+
+1. A unique variable name (eg. `var_text1`)
+2. An optional prompt string (eg. `"Enter your username"`) which should be quoted
+3. An optional default value to display (eg. `"anonymous"`) which should be quoted
 
 **Icon**  
 Specifies an identifying image used in the [Tools Menu](tools-menu) and toolbar.
