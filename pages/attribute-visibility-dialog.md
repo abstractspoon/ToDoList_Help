@@ -32,8 +32,6 @@ Displays the corresponding attribute field in the [Attribute Editor](ui-attrib-e
 * **Filter Bar Visibility Column**\
 Displays the corresponding attribute field in the [Filter Bar](filter-bar).
 
------
-
 **Defaults**\
 Click this button to revert the grid to the default state defined in the Preferences.
 
@@ -42,8 +40,6 @@ Click this button to turn on visibility for every attribute.
 
 **Clear All**\
 Click this button to turn off visibility for every attribute.
-
------
 
 **Manage edit/filter field visibility**
 
