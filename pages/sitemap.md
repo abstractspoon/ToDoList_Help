@@ -153,6 +153,7 @@
 [sort-menu](/ToDoList_Help/pages/sort-menu.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/sort-menu.md)\
 [source-control-menu](/ToDoList_Help/pages/source-control-menu.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/source-control-menu.md)\
 [spell-check-dialog](/ToDoList_Help/pages/spell-check-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/spell-check-dialog.md)\
+[spell-check-dictionaries](/ToDoList_Help/pages/spell-check-dictionaries.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/spell-check-dictionaries.md)\
 [spreadsheet-comments](/ToDoList_Help/pages/spreadsheet-comments.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/spreadsheet-comments.md)\
 [start](/ToDoList_Help/pages/start.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/start.md)\
 [steps-recorder](/ToDoList_Help/pages/steps-recorder.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/steps-recorder.md)\
