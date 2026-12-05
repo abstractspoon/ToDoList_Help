@@ -47,8 +47,8 @@ Specify whether or not to include:
 **For tasks matching the following rules**\
 A ruleset comprising one or more individual rules, or groups of rules, combined using the logical operators 'and' and 'or'.
 
-* **Column 1**\
- * **Grouping**\
+* **Column 1**
+  * **Grouping**\
 The beginning or end of a subset of rules, which are evaluated separately before combining their results with other rules or groups.
 
   * **Attribute**\
