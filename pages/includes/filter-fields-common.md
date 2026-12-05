@@ -1,24 +1,41 @@
-### Show
+**Show**
 
-This droplist provides a set of simple built-in filters for quickly transitioning between broad sets of tasks.\
-eg. from viewing **All** Tasks to just viewing **Incomplete** Tasks.\
 ![default_filters](/ToDoList_Help/images/screenshots/default_filters.png)
 
------
+* **Default Filters**\
+Filters built into the core application. These can be hidden in the [Preferences](/ToDoList_Help/pages/user-interface-gen-prefs#filtering).
 
-### Title
+  * **All Tasks**\
+  Displays all tasks in the tasklist, except those influenced by the [Options](#options) droplist.
+  
+  * **Incomplete Tasks**\
+  Displays only those tasks <ins>not</inc> marked as 'Completed' or defined as 'Completed' in the [Preferences](/ToDoList_Help/pages/user-interface-task-prefs#task_completion).
+  
+  * **Completed Tasks**\
+  Displays those tasks marked as 'Completed' or defined as 'Completed' in the [Preferences](/ToDoList_Help/pages/user-interface-task-prefs#task_completion).
+  
+  * **Flagged Tasks**\
+  Displays those tasks which have their 'Flag' attribute set.
+  
+  * **Selected Tasks**\
+  Displays only those tasks selected at the time of applying the filter.
+  
+  * **Recently Modified**\
+  Displays those tasks modified within a period specified in the [Preferences](/ToDoList_Help/pages/task-calcs-prefs#task_completion).
+  
+  * **Locked Tasks**\
+  Displays those tasks which have their 'Lock' attribute set or are defined as 'Locked' in the [Preferences](/ToDoList_Help/pages/task-calcs-prefs#task_completion).
+  
+* **Find Tasks Filters**\
+Lists all filters created from [Find Tasks Dialog](find-tasks-dialog#results) searches.
 
-Match any task having the specified text somewhere in its title. eg. Typing 'fix' would match with 'fix', 'suffix', 'fixed' and 'fixing'.
+**Title**\
+Matches any task having the specified text somewhere in its title. eg. Typing 'fix' would match with 'fix', 'suffix', 'fixed' and 'fixing'.
 
 **Note**: You can also have this text matched against a task's comments or indeed any text attribute via the [Filtering Preferences](/ToDoList_Help/pages/user-interface-gen-prefs).
 
------
-
-### Started By
-
-Match any task whose Start Date falls *on or before* the specified date.
-
-You have the choice of:
+**Started/Due By**\
+Matches any task whose Start/Due Date falls *on or before* the specified date.
 
 * Matching tasks against '\<any date\>'. This is the default.
 * Matching tasks against a specific date, eg. '10 June 2016'.
@@ -27,83 +44,47 @@ You can also specify a negative value here meaning 'previous' days.
 * Matching tasks against a pre-defined date, eg. 'End of Next Month'.
 * Matching only those tasks having '\<no date\>' at all.
 
------
+**Above Priority**\
+Matches any task whose Priority attribute *greater than or equal to* the specified value.
 
-### Due By
+**Note**: The exception is `<none>`, which specifically matches tasks with no assigned Priority.
 
-Match any task whose Due Date falls on *on or before* the specified date.
+**Above Risk**\
+Matches any task whose Risk attribute if *greater than or equal to* the specified value.
 
-See 'Start Date' above for options.
+**Note**: The exception is `<none>`, which specifically matches tasks with no assigned Risk.
 
------
-
-### Above Priority
-
-Match any task whose Priority attribute *greater than or equal to* the specified value.
-
-The exception is `<none>`, which specifically matches tasks with no assigned Priority.
-
------
-
-### Above Risk
-
-Match any task whose Risk attribute if *greater than or equal to* the specified value.
-
-The exception is `<none>`, which specifically matches tasks with no assigned Risk.
-
------
-
-### Allocated To
-
+**Allocated To**
 Matches any task whose 'Allocated To' matches any or all of the specified people.
 
 **Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
------
+**Allocated By**\
+Matches any task whose 'Allocated By' matches <ins>any</ins> of the specified people.
 
-### Allocated By
+**Status**\
+Matches any task whose 'Status' matches <ins>any</ins> of the specified values.
 
-Matches any task whose 'Allocated By' matches **any** of the specified people.
-
------
-
-### Status
-
-Matches any task whose 'Status' matches **any** of the specified values.
-
------
-
-### Category
-
+**Category**\
 Matches any task whose 'Categories' match any or all of the specified values.
 
 **Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
------
-
-### Versions
-
+**Versions**\
 Matches any task whose 'Version' matches **any** of the specified values.
 
------
-
-### Tags
-
+**Tags**\
 Matches any task whose 'Tags' match one or all of the specified values.
 
-Note: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
+**Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
------
+<a id="options" style="text-decoration:none">**Options**</a>\
+Provides options for fine-tuning the filter algorithms.
 
-### Options
-
-* **Any category can match**
-* **Any person can match**
-* **Any tag can match**\
-When filtering against multiple-value attributes (Allocated To, Category, Tags) you can to have the matching operate in one of two ways:
-
-* *Inclusively* (the default) where the task need only match one of the specified values
-* *Exclusively* where the task must match the specified values exactly, ie. Having no more or less categories than those specified in the filter. This is generally a more rare requirement.
+* **Any category/person/tag can match**\
+When enabled, the filtering matches those tasks having <ins>any one of</ins> the specified values. This will typically generate more matches.\
+\
+When disabled, the filtering matches only those tasks having <ins>all of the</ins> specified values. This will typically generate fewer matches.
 
 * **Hide collapsed tasks (List View)**\
 This option allows the List View to hide any tasks which are hidden in the Tree View by virtue of having their parent tasks collapsed.
