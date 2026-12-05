@@ -139,11 +139,11 @@ Updates the filter on the active tasklist. Useful if you have made a change to t
 **Note**: this action is only necessary if you have turned off automatic re-filtering in the preferences.
 
 **Activate Filter**\
-Displays a list of available filters for activation.
+Displays the same list of available filters as the [Filter Bar](filter-bar#filter-fields).
 
 ![view-activate-filter-submenu](/ToDoList_Help/images/screenshots/view-activate-filter-submenu.png)
 
-{% include_relative includes/filter-show-common.md %}
+
 
 -----
 
