@@ -143,6 +143,8 @@ Displays a list of available filters for activation.
 
 ![view-activate-filter-submenu](/ToDoList_Help/images/screenshots/view-activate-filter-submenu.png)
 
+{% include_relative includes/filter-show-common.md %}
+
 -----
 
 **Show Time Tracker**\
