@@ -71,7 +71,7 @@ If your most recently used list contains old or deleted tasklists then click thi
 Updates to ToDoList can be downloaded from the web. If this option is enabled, the first time ToDoList is started each day it will check for updates and advise if there is a new release available.
 
 **Save passwords between sessions, for tasklists stored in other repositories (Open From..., Save To...)**\
-// TODO
+This feature is deprecated and will be removed in a future release.
 
 **Minimize ToDoList after the following period of inactivity**\
 When checked, a time period from 1 to 60 minutes can be selected, after which ToDoList will minimize. Balance how this is defined with the OS power saver feature which might shutdown the system after some minutes of inactivity.
