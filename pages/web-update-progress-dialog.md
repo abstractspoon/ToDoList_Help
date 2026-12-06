@@ -10,7 +10,7 @@
 
 Displays progress in the currently installed version to the latest.
 
-**Note**: Each step displays 'Done' when it has completed.
+**Note**: Each step displays `<Done!>` after completion.
 
 -----
 
@@ -31,12 +31,14 @@ Overwrites the currently installed version with the downloaded version.
 **5. Removing backup files...**\
 Deletes all temporary files and restarts ToDoList.
 
+-----
+
 ### Other Fields
 
 ![help](/ToDoList_Help/images/buttons/help.png)\
 Opens this page.
 
-**Cancel**\
+**Cancel**
 1. Cancels the install
 2. Restores the original installed version
 3. Displays a confirmation message
