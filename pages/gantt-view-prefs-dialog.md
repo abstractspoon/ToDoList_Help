@@ -15,13 +15,13 @@ Provides options for configuring the [Gantt Chart View](gantt-view).
 ### General
 
 **Decades start on year '1' instead of year '0'.**\
-// TODO
-
+Not eveyone agrees on the answer to the question ["What year Does A Decade Start On?”](https://en.wikipedia.org/wiki/Decade).
+ 
 **Display 'Allocated To' after task's gantt bar**\
-Displays the name of the person allocated to a task after the gantt 'bar' in the right-hand pane.
+Shows the name of the person allocated to a task after the gantt 'bar' in the right-hand pane.
 
 **Display 'Task Title' after task's gantt bar**\
-Displays the title of a task after the gantt 'bar' in the right-hand pane.
+Shows the title of a task after the gantt 'bar' in the right-hand pane.
 
 **Show '% Complete' as progress on task's gantt bar**\
 Displays the completion for the task as a progress bar inside the gantt 'bar'.

@@ -1,5 +1,7 @@
-**Reorganising tasks**\
-TODO
+**Dragging tasks**\
+Dragging a task on to another task makes the dragged task a subtask of the task on to which it was dropped.
+
+Dragging a task to a different position within its sibling tasks will change the task's 'Unsorted' position within its parent.
 
 **Clicking a task's icon**\
 Clicking the icon will display the [Select Task Icon Dialog](/ToDoList_Help/pages/select-task-icon-dialog) just as if you had accessed it so via the [Menu Bar](/ToDoList_Help/pages/ui-menubar), [Attribute Editor](/ToDoList_Help/pages/ui-attrib-editor) or [Task Context Menu](/ToDoList_Help/pages/task-context-menu).
