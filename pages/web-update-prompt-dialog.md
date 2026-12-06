@@ -14,7 +14,7 @@ Prompts to replace the currently installed version of ToDoList with the latest b
 
 ### What's New
 
-Lists the bug fixes and feature additions for this an all previous minor releases of ToDoList. Each minor release is delineated by a blank line.
+Lists the bug fixes and feature additions for this and all previous minor releases of ToDoList. Each minor release is marked by a blank line.
 
 -----
 
