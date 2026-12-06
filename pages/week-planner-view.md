@@ -51,7 +51,32 @@ Does not support:
 
 ### Operations
 
-// TODO
+**Dragging the ends of a task**\
+Dragging the ends will adjust the task's start or due date, effectively changing its duration.
+
+**Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
+
+**Dragging the middle of a task**\
+Dragging a task anywhere other than its ends will move the entire task without changing its duration.
+
+**Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
+
+**Note**: A task can also be dragged between the upper and lower panes to switch from a multi-day tasks to a intra-day task, or vice versa.
+
+**Single-clicking a task's icon**\
+Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-dialog) just as if you had accessed it so via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
+
+**Double-clicking a task**\
+Double-clicking a task will begin a task title edit, just as if you had accessed it via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
+
+**Right-clicking a task**\
+Right-clicking a task will display one of two context menus:\
+1. **[Task Context Menu](task-context-menu)**\
+The application-provided context menu which appears when you right-click on a task.\
+
+2. **Custom Date Attribute Context Menu**\
+![calendar-view-custom-date-context-menu](/ToDoList_Help/images/screenshots/week-planner-view-custom-date-context-menu.png)\
+ A context menu which appears when you right-click on a [Custom Date Attribute](custom-attributes#date) for a task.
 
 -----
 
@@ -60,6 +85,8 @@ Does not support:
 Time blocking creates visual work plans for overlapping projects.
 
 Consider this simple example where time blocks have been created for three overlapping tasks to ensure that adequate time has been assigned to each and so there's no confusion about the current task to work on.
+
+![week-planner-view-time-blocking](/ToDoList_Help/images/screenshots/week-planner-view-time-blocking.png)
 
 -----
 
