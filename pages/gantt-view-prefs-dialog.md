@@ -62,9 +62,11 @@ Specify the colour for displaying parent tasks 'bars'.
 * **Display collapsed parent tasks as 'rollups'**\
 Renders hidden subtasks within the parent 'bar' as if they were visible. This can have an effect on performance for large hierarchies.
 
-**Calculate missing 'Start' dates as being the earlier of the task's 'Due' date and 'today'**
+**Calculate missing 'Start' dates as being the earlier of the task's 'Due' date and 'today'**\
+No further explanation required.
 
-**Calculate missing 'Due' dates as being the later of the task's 'Start' date and 'today'**
+**Calculate missing 'Due' dates as being the later of the task's 'Start' date and 'today'**\
+No further explanation required.
 
 -----
 
