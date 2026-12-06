@@ -33,19 +33,19 @@ Extends the due date for an overdue task to 'Today'.
 **Task Visibility**
 
 * **Hide parent tasks**\
-Hides all parent tasks in the Calendar view.\
+Hides all parent tasks in the Calendar view.
 
   * **Having the following tag**\
 Optionally, only hides parent tasks having the specified tag value.
 
 * **Hide tasks whose Start and Due times are not set**\
-Hides tasks whose dates fall on day boundaries.\
+Hides tasks whose dates fall on day boundaries.
 
 * **Hide tasks whose Start or Due date does not fall in the current week**\
-Hides tasks not wholly contained in the current week.\
+Hides tasks not wholly contained in the current week.
 
 * **Hide tasks whose Start and Due date do not fall on the same day**\
-Hide tasks spanning more than one day.\
+Hide tasks spanning more than one day.
 
 * **Display future occurrences of recurring tasks**\
 Displays future occurrences of recurring tasks in the Calendar View. These are calculated from whichever date the recurring task is recalculated. These are styled with a dotted border and are selectable but not editable.
