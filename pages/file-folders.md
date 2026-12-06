@@ -7,13 +7,13 @@ In addition to these binary files you will find a Resources folder containing th
 ![file-folders](/ToDoList_Help/images/screenshots/file-folders.png)
 
 ### Cursors
-// TODO
+Contains custom cursor files used for drag and drop operations.
 
 ### Examples
-// TODO
+Contains example tasklists which exercise various [Views](views) and other features.
 
 ### Icons
-// TODO
+Contains additional user-defined icons which are automatically added to the [Select Task Icon Dialog](select-task-icon-dialog).
 
 ### Misc
 // TODO
@@ -22,10 +22,10 @@ In addition to these binary files you will find a Resources folder containing th
 // TODO
 
 ### Stylesheets
-// TODO
+Example stylesheets for transforming tasklists.
 
 ### Themes
-// TODO
+Various theme files for colouring the user-interface.
 
 ### Translations
 // TODO
