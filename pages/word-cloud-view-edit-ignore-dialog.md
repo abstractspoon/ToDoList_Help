@@ -14,7 +14,7 @@ Edits the list of words to exclude from the Word Cloud View.
 
 ### Related Fields
 
-**List**
+**List**\
 Lists the words to be excluded, separated with the `<Enter>` key.
 
 -----
@@ -31,7 +31,7 @@ Closes the dialog without taking any action.
 
 ### See Also
 
-[Word Cloud View](word-cloud-view)\
+[Word Cloud View](word-cloud-view)
 
 [View Menu](view-menu)\
 [Task Views](views)
