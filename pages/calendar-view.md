@@ -43,12 +43,15 @@ This plugin is based on the excellent work of Frederic Rezeau, Matt Gullett, and
 ### Main Calendar Operations
 
 **Dragging the ends of a task**\
-Dragging the ends will adjust the task's start or due date, effectively changing its duration.\
+Dragging the ends will adjust the task's start or due date, effectively changing its duration.
+
 **Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
 
 **Dragging the middle of a task**\
-Dragging a task anywhere other than its ends will move the entire task without changing its duration.\
-**Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.\
+Dragging a task anywhere other than its ends will move the entire task without changing its duration.
+
+**Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
+
 **Note**: A task can also be dragged vertically to another week (row).
 
 **Single-clicking a cell's ![drop](/ToDoList_Help/images/icons/drop.png) (overflow) button**\
@@ -61,9 +64,9 @@ Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-di
 Double-clicking a task will begin a task title edit, just as if you had accessed it via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Right-clicking a task**\
-Right-clicking a task will display one of two context menus:\
+Right-clicking a task will display one of two context menus:
 1. **[Task Context Menu](task-context-menu)**\
-The application-provided context menu which appears when you right-click on a task.\
+The application-provided context menu which appears when you right-click on a task.
 
 2. **Custom Date Attribute Context Menu**\
 ![calendar-view-custom-date-context-menu](/ToDoList_Help/images/screenshots/calendar-view-custom-date-context-menu.png)\
