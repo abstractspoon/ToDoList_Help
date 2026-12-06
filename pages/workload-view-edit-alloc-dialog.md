@@ -36,7 +36,7 @@ Closes the dialog without taking any action.
 ### See Also
 
 [Workload View](workload-view)\
-[Workload Preferences Dialog](workload-view-prefs-dialog)\
+[Workload Preferences Dialog](workload-view-prefs-dialog)
 
 [View Menu](view-menu)\
 [Task Views](views)
