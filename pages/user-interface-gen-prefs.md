@@ -44,8 +44,8 @@ Wherever the focus is, this option will move the focus back to the tasklist when
 
 **Note**: This behaviour is not enabled on the [Comments](task-comments) field because the usual intent then is to create a new line.
 
-**Use the following theme**\
-ToDoList comes with some simple themes. Use one of the predefined themes or write one of your own using one of the predefined themes as a template.
+**Use the following colour theme**\
+ToDoList comes with some [simple themes](file-folders). Use one of the predefined themes or write one of your own using one of the predefined themes as a template.
 
 **Show default task icons in icon selection dialog**\
 ToDoList comes with a 100 built-in icons with which to tag your tasks. Enable this option if you want to supply your own icons instead.
