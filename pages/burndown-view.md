@@ -20,10 +20,11 @@ Does not support:
 
 ### Toolbar
 
-![burndown-view-bar-parts](/ToDoList_Help/images/screenshots/burndown-view-bar-parts.png)\
+![burndown-view-bar-parts](/ToDoList_Help/images/screenshots/burndown-view-bar-parts.png)
 
 1. Specifies the graph to display. See [Active Graph](#active-graph) below for more information.
 2. Specifies an option to enhance/style the active graph.
+   
     * Time Series
         * **7 Day Rolling Average**\
          Displays a dotted line representing an average of the previous 7 days at every data point.
@@ -33,7 +34,7 @@ Does not support:
          Displays a dotted line representing an average of the previous 90 days at every data point.
         * **Line of Best Fit**\
          Displays a dotted line representing a best fit line through the data.
-   \
+   
     * Frequency Distribution
         * **Bar Style**\
          Displays data as a vertical bar chart.
@@ -44,9 +45,9 @@ Does not support:
         * **Pie Style**\
          Displays data as a pie chart.
 
-1. Opens the [Graphs Preferences Dialog](burndown-view-prefs-dialog).
-2. Opens this page.
-3. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
+4. Opens the [Graphs Preferences Dialog](burndown-view-prefs-dialog).
+5. Opens this page.
+6. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
 
 -----
 
@@ -55,46 +56,46 @@ Does not support:
 The following graphs are available:
 
 **Time Series**\
-Plots task attributes against time as layered [area charts](https://en.wikipedia.org/wiki/Area_chart).
+Plots specific task attributes (on the vertical axis) against time (on the horizontal axis), as layered [area charts](https://en.wikipedia.org/wiki/Area_chart).
 
 * **Days Remaining**\
-Plots 'Expected Days Remaining' based on 'Task Duration', together with 'Actual Days Remaining' between 'Start Date' and 'Today'.\
+Plots 'Expected Days Remaining' based on 'Task Duration', together with 'Actual Days Remaining' between 'Start Date' and 'Today'.
 
 * **Estimate/Spent Days**\
-Plots the expected time spent based on 'Time Estimate' values against actual 'Time Spent'.\
+Plots 'Total Time Estimate' together with 'Total Time Spent'.
 
-* **Incomplete Tasks**\
-TODO\
+* **Incomplete Tasks**
+Plots the total number of incomplete tasks.
 
-* **Started/Completed Tasks**\
-TODO\
+* **Started/Completed Tasks**
+Plots the number of started task
 
-**Frequency Distribution**\
+**Frequency Distribution**
 Plots task attributes by frequency of occurrence.
 
 * **Allocated By Frequency**\
-Plots the number of tasks having the same 'Allocated By' value\
+Plots the number of tasks having the same 'Allocated By' value.
 
 * **Allocated To Frequency**\
-Plots the number of tasks having the same 'Allocated To' value(s)\
+Plots the number of tasks having the same 'Allocated To' value(s).
 
 * **Category Frequency**\
-Plots the number of tasks having the same 'Category' value(s)\
+Plots the number of tasks having the same 'Category' value(s).
 
 * **Priority Frequency**\
-Plots the number of tasks having the same 'Priority' value\
+Plots the number of tasks having the same 'Priority' value.
 
 * **Risk Frequency**\
-Plots the number of tasks having the same 'Risk' value\
+Plots the number of tasks having the same 'Risk' value.
 
 * **Status Frequency**\
-Plots the number of tasks having the same 'Status' value\
+Plots the number of tasks having the same 'Status' value.
 
 * **Tags Frequency**\
-Plots the number of tasks having the same 'Tags' value(s)\
+Plots the number of tasks having the same 'Tags' value(s).
 
 * **Version Frequency**\
-Plots the number of tasks having the same 'Allocated By' value\
+Plots the number of tasks having the same 'Allocated By' value.
 
 **Min Max**\
 Displays each task as a vertical bar, whose ends are two related attribute values.
