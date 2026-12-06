@@ -1,4 +1,4 @@
-# MyLifeOrganised Importer and Exporter
+# MyLifeOrganized Importer and Exporter
 
 {% include_relative includes/under-construction-common.md %}
 
