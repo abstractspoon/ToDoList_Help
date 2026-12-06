@@ -8,7 +8,8 @@
 
 Edits all the time blocks within a series.
 
-**Note**: Use the adjacent checkboxes to control which edits should be applied.\
+**Note**: Use the adjacent checkboxes to control which edits should be applied.
+
 **Note**: This will overwrite any manual (drag) edits.
 
 -----
@@ -23,7 +24,7 @@ The ID of the task corresponding to the time block. (Read-only)
 
 **Date Range**
 * **Synchronised to task dates**\
-Creates time blocks from the task's Start date through to its Due date.\
+Creates time blocks from the task's Start date through to its Due date.
 
 * **Fixed**\
 Creates time blocks for the specified period only.
