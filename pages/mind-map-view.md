@@ -24,7 +24,7 @@ Does not support:
 
 ### Toolbar
 
-![mind-map-view-bar-parts](/ToDoList_Help/images/screenshots/mind-map-view-bar-parts.png)\
+![mind-map-view-bar-parts](/ToDoList_Help/images/screenshots/mind-map-view-bar-parts.png)
 
 1. The position of the 'root' node:
     * Centre

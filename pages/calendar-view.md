@@ -29,7 +29,7 @@ This plugin is based on the excellent work of Frederic Rezeau, Matt Gullett, and
 
 ### Toolbar
 
-![calendar-view-bar-parts](/ToDoList_Help/images/screenshots/calendar-view-bar-parts.png)\
+![calendar-view-bar-parts](/ToDoList_Help/images/screenshots/calendar-view-bar-parts.png)
 
 1. Shows the number of weeks to be simultaneously visible.
 2. Shows the current snap mode in operation

@@ -23,7 +23,7 @@ Does not support:
 
 ### Toolbar
 
-![kanban-view-bar-parts](/ToDoList_Help/images/screenshots/kanban-view-bar-parts.png)\
+![kanban-view-bar-parts](/ToDoList_Help/images/screenshots/kanban-view-bar-parts.png)
 
 1. Which task attribute should be used for constructing the columns. This list will also include any supported Custom Attributes.
 2. An optional task attribute for grouping within the same column. Similar to grouping in the [List View](list-view).

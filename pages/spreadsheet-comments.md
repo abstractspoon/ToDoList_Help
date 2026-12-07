@@ -16,7 +16,7 @@ This comments type presents as a spreadsheet, and stores comments in XML.
 
 ### Menu Bar
 
-![spreadsheet-comments-menubar](/ToDoList_Help/images/screenshots/spreadsheet-comments-menubar.png)\
+![spreadsheet-comments-menubar](/ToDoList_Help/images/screenshots/spreadsheet-comments-menubar.png)
 
 **File**\
 ![spreadsheet-comments-file-menu](/ToDoList_Help/images/screenshots/spreadsheet-comments-file-menu.png)

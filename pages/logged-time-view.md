@@ -21,7 +21,7 @@ Does not support:
 
 ### Toolbar
 
-![logged-time-view-bar-parts](/ToDoList_Help/images/screenshots/logged-time-view-bar-parts.png)\
+![logged-time-view-bar-parts](/ToDoList_Help/images/screenshots/logged-time-view-bar-parts.png)
 
 1. Specifies the active month, for quick navigation. Remains synchronised as the view is scrolled.
 2. Specifies the active year, for quick navigation. Remains synchronised as the view is scrolled.

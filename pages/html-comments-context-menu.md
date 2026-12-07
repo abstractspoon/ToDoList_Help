@@ -1,6 +1,6 @@
 # HTML Comments > Context Menu
 
-![html-comments-context-menu](/ToDoList_Help/images/screenshots/html-comments-context-menu.png)\
+![html-comments-context-menu](/ToDoList_Help/images/screenshots/html-comments-context-menu.png)
 
 -----
 

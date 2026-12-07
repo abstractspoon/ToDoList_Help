@@ -2,7 +2,7 @@
 
 ([Menu Bar > View > Activate View > Evidence Board](evidence-board-view) > New Connection)
 
-![evidence-board-view-new-conn-dialog](/ToDoList_Help/images/screenshots/evidence-board-view-new-conn-dialog.png)\
+![evidence-board-view-new-conn-dialog](/ToDoList_Help/images/screenshots/evidence-board-view-new-conn-dialog.png)
 
 -----
 

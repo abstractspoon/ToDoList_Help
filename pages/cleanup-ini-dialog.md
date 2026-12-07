@@ -2,7 +2,7 @@
 
 ([Menu Bar > Tools](tools-menu) > Cleanup Ini Preferences...)
 
-![cleanup-ini-dialog](/ToDoList_Help/images/screenshots/cleanup-ini-dialog.png)\
+![cleanup-ini-dialog](/ToDoList_Help/images/screenshots/cleanup-ini-dialog.png)
 
 -----
 

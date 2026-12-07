@@ -26,7 +26,7 @@ Takes you to our [Dedicated Forums](https://www.abstractspoon.com/phpBB), where 
 
 **Record Bug Report**\
 Opens the Windows Steps Recorder application (C:\Windows\System32\psr.exe) to facilitate bug reporting.\
-![steps-recorder](/ToDoList_Help/images/screenshots/steps-recorder.png)\
+![steps-recorder](/ToDoList_Help/images/screenshots/steps-recorder.png)
 
 -----
 

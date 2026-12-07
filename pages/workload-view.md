@@ -24,7 +24,7 @@ Does not support:
 
 ### Toolbar
 
-![workload-view-bar-parts](/ToDoList_Help/images/screenshots/workload-view-bar-parts.png)\
+![workload-view-bar-parts](/ToDoList_Help/images/screenshots/workload-view-bar-parts.png)
 
 1. Specifies the start date of the current period.
 2. Specifies the end date of the current period.

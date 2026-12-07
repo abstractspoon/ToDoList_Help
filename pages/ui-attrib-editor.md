@@ -14,7 +14,7 @@ Fields are typically edited by double-clicking the text portion, or single-click
 
 ### Toolbar
 
-![task-attributes-bar-parts](/ToDoList_Help/images/screenshots/task-attributes-bar-parts.png)\
+![task-attributes-bar-parts](/ToDoList_Help/images/screenshots/task-attributes-bar-parts.png)
 
 1. Requires only a single-click on the text portion of the field to initiate editing.
 2. Groups attributes by their type. Types are:

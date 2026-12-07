@@ -2,7 +2,7 @@
 
 ([Menu Bar > Edit](edit-menu) > Find/Replace in Task Titles)\
 
-![replace-in-task-titles-dialog](/ToDoList_Help/images/screenshots/replace-in-task-titles-dialog.png)\
+![replace-in-task-titles-dialog](/ToDoList_Help/images/screenshots/replace-in-task-titles-dialog.png)
 
 ([Menu Bar > Edit](edit-menu) > Find/Replace in Task Comments)\
 

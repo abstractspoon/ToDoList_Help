@@ -29,7 +29,7 @@ The additional information needed to maintain connections and task locations is 
 
 ### Toolbar
 
-![evidence-board-view-bar-parts](/ToDoList_Help/images/screenshots/evidence-board-view-bar-parts.png)\
+![evidence-board-view-bar-parts](/ToDoList_Help/images/screenshots/evidence-board-view-bar-parts.png)
 
 1. Provides options for configuring the Evidence Board View. 
     * **Draw connections on top**\

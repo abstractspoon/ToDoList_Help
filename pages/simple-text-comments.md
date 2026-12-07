@@ -18,7 +18,7 @@ The context menu provides access to all available commands for [Simple Text Comm
 
 **Note**: Detailed descriptions of the most common word-processing features have been omitted.
 
-![simple-text-comments-context-menu](/ToDoList_Help/images/screenshots/simple-text-comments-context-menu.png)\
+![simple-text-comments-context-menu](/ToDoList_Help/images/screenshots/simple-text-comments-context-menu.png)
 
 **Find...**\
 Opens the [Find in Comments Dialog](simple-text-comments-find-dialog).

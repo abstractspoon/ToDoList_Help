@@ -27,7 +27,7 @@ Does not support:
 
 ### Toolbar
 
-![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)\
+![gantt-view-bar-parts](/ToDoList_Help/images/screenshots/gantt-view-bar-parts.png)
 
 1. The horizontal scale of the right-hand pane.
 2. The snapping mode when dragging in the right-hand pane. 

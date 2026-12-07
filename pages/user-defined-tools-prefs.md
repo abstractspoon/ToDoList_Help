@@ -16,7 +16,7 @@ Allows the configuration of up to 50 tools, each of which can run an external sc
 
 ### Toolbar
 
-![udt-prefs-bar-parts](/ToDoList_Help/images/screenshots/udt-prefs-bar-parts.png)\
+![udt-prefs-bar-parts](/ToDoList_Help/images/screenshots/udt-prefs-bar-parts.png)
 
 1. Creates a new tool for running external scripts or executables, and prompts for an identifiable name
 2. Creates a new tool for automating ToDoList itself (see screenshot), and prompts for an identifiable name

@@ -20,7 +20,7 @@ Presents the tasklist as a single 'flat' list without the hierarchical indentati
 
 ### Toolbar
 
-![list-view-bar-parts](/ToDoList_Help/images/screenshots/list-view-bar-parts.png)\
+![list-view-bar-parts](/ToDoList_Help/images/screenshots/list-view-bar-parts.png)
 
 1. Groups tasks by the unique values of the specified attribute.
 2. Options for configuring the List View:

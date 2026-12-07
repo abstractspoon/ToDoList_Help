@@ -71,7 +71,7 @@ This is used to shift (offset) the Start Date, Due Date, and/or Completion Date 
 **Offset Task Start/Dues Dates Forwards by**
 **Offset Task Start/Dues Dates Backward by**\
 Moves the selected task's Start and Due dates forward or backwards by the specified amount.
-![offset-task-dates-submenu](/ToDoList_Help/images/screenshots/offset-task-dates-submenu.png)\
+![offset-task-dates-submenu](/ToDoList_Help/images/screenshots/offset-task-dates-submenu.png)
 
 -----
 

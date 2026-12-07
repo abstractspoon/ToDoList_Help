@@ -27,7 +27,7 @@ Does not support:
 
 ### Toolbar
 
-![week-planner-view-bar-parts](/ToDoList_Help/images/screenshots/week-planner-view-bar-parts.png)\
+![week-planner-view-bar-parts](/ToDoList_Help/images/screenshots/week-planner-view-bar-parts.png)
 
 1. Specifies the active month. Remains synchronised as the view is scrolled.
 2. Specifies the active year. Remains synchronised as the view is scrolled.
