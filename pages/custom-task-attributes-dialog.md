@@ -10,104 +10,145 @@
 
 ### Description
 
-This dialog can also be accessed by right-clicking the column header in Task Tree or List View selecting **Custom Task Attributes**.
-
-Each task has a set of built-in attributes, calculated attributes, and custom/user-defined attributes. This page allows for definition of custom attributes which can then be applied to each task.
-
-To create a new custom attribute, click the Plus icon at the top of the page. To edit an existing attribute name, click the Pencil icon. To delete an attribute field, click the X icon.
-
-New attributes always get added to the bottom of the list. Next to the New/Edit/Delete icons are up/down arrows to change the order of the fields. The order in the list is the order in which the fields are displayed in the grid and the edit area. For example, if you create date fields for SentToClient and ReceivedFromClient, it might make sense to change the order of the display depending on your workflow.
-
-When you create a new attribute, the cursor goes to the Attribute Label field. This is the text that displays in the labels in the grid and edit area.
-
-**TIP** After entering the label for a new attribute, hit the `<Enter>` key to enter details. If you use Tab the cursor will move to the top label.
-
-All custom fields display in the grid and in edit fields. This cannot be changed.
+Allows the creation of up to 64 additional user-defined attribute types for associating user-defined data with tasks.
 
 -----
 
 ### Toolbar
 
-// TODO
+![custom-attrib-toolbar-parts](/ToDoList_Help/images/screenshots/custom-attrib-toolbar-parts.png)
+
+1. Shows the full path to the active tasklist (Read-only).
+2. Creates a new custom attribute definition (row) and begins an edit of the attribute label.
+3. Edits the label of the selected custom attribute (row).
+4. Deletes an custom attribute and removes its row.
+5. Moves the selected custom attribute (row) up one place.
+6. Moves the selected custom attribute (row) down one place.
 
 -----
 
-### Grid
+### Related Fields
+
+**Grid**\
+Lists the current custom attributes with a summary of basic information.
+
+![custom-attrib-grid-header](/ToDoList_Help/images/screenshots/custom-attrib-grid-header.png)
 
 * **Attribute Label Column**\
-// TODO
+Specifies the label which will be used to identify the custom attribute in the [Attribute Editor](attrib-editor).\
+\
+The checkbox alongside the label allows attributes to be hidden in the user-interface without having to delete them. 
 
-* **Data Type Column**\
-// TODO
+* **Data Type Column** \
+Displays the [data-type](#data-type) of the attribute column.
 
 * **Column Title Column**\
-// TODO
+Displays the [column title](#column-title) associated with the custom attribute.
 
 * **Alignment Column**\
-// TODO
+Displays the [alignment](#alignment) of column values for the custom attribute.
 
 * **Features Column**\
-// TODO
+Displays the enabled [features](#features) for the custom attribute.
 
 * **List Type Column**\
+Displays the [list type](#list-type) assigned to the custom attribute.
+
+* **`<value>`/64 attributes remaining**\
+Indicates how many more custom attributes can be created before the limit is reached.
+
+**Attribute Details**
+
+* **Unique ID**\
+Specifies a text value with which to uniquely identify he custom attribute, both within the application code and when referencing custom attributes in [User Defined-Tools](user-defined-tools).\
+\
+**Note**: The field remains editable until the dialog is closed for the first time, after which the field becomes read-only.
+
+* **<a id="data-type">Data Type</a>**\
+Currently supported types:
+
+  * **Calculation**\
+  Specifies that the values displayed in [Task View](views) columns (and elsewhere in the application) be calculated by combining values of other attributes (both built-in and custom) with either a fixed scalar value (a number) or the value of another attribute (both built-in and custom).
+\
+![custom-attrib-calc-type](/ToDoList_Help/images/screenshots/custom-attrib-calc-type.png)
+
+    * **1st Attribute**\
+      // TODO
+
+    * **Operation**\
+      // TODO
+
+    * **2nd Attribute**\
+      // TODO
+
+    * **Value**\
+      // TODO
+
+    * **Result Type**\
+      // TODO
+
+  * **Checkbox**\
+  Specifies a simple `<On/Off>` value. This type is edited in the [Attribute Editor](attrib-editor) using a checkbox. It is also displayed in the [Task Tree](tree-view) and [List View](list-view) as a checkbox, which is clickable.
+
+  * **Date**\
+  Specifies a date value. This type is edited in the [Attribute Editor](attrib-editor) using a date-dropdown. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value similar to built-in date types eg. 'Start Date'.
+
+  * **Decimal**\
+  Specifies a numeric type <ins>with a fractional component</ins>. This type is edited in the [Attribute Editor](attrib-editor) using a field accepting only numbers and a decimal point. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value, similar to built-in decimal types eg. 'Cost'.
+
+  * **File Link**\
+  Specifies a text type capable of storing a file-path or URI. This type is edited in the [Attribute Editor](attrib-editor) using a field with browse-capabilities. It is displayed in the [Task Tree](tree-view) and [List View](list-view) using the icon registered in Windows for handling the file type, similar to the built-in 'File Link' field. This type only supports a single file-path.
+
+  * **Fraction**\
+  Specifies a numeric type comprising a numerator and denominator. This type is edited in the [Attribute Editor](attrib-editor) using a field accepting only numbers and a forward slash (/). It is displayed in the [Task Tree](tree-view) and [List View](list-view) using its text representation. When used in a calculation it is converted to a decimal type.
+
+  * **Icon**\
+  Specifies an icon type. // TODO 
+
+  * **Integer**\
+  Specifies a numeric type <ins>without a fractional component</ins>. This type is edited in the [Attribute Editor](attrib-editor) using a field accepting only numbers. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value, similar to built-in integer types eg. 'Risk'.
+
+  * **Text**\
+  Specifies a 'free-form' text value. This type is edited in the [Attribute Editor](attrib-editor) using a field <ins>without any restrictions</ins>. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as-is without modification.
+
+  * **Time Period**\
+  Specifies a numeric type comprising a decimal value together with a time-unit (Minutes, Hours, Days, etc). This type is edited in the [Attribute Editor](attrib-editor) using a field accepting only numbers and a decimal point, together with a button for time-units selection. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value similar to built-in time-period types eg. 'Time Estimate'.
+
+* **<a id="column-title">Column Title</a>**\
+Specifies an optional (possibly more compact) column title for use in the [Task Tree](tree-view) and [List View](list-view).
+
+* **<a id="alignment">Alignment</a>**\
+Specifies the alignment of values in the [Task Tree](tree-view) and [List View](list-view) columns.
+
+* **<a id="features">Features</a>**\
+Specifies a selection of optional behaviours to apply to the custom attribute.
+
 // TODO
 
-### Attribute Details
+**<a id="list-type">List Type</a>**\
+// TODO
 
-**Unique ID**\
-After entering the label for a new attribute, a Unique ID name is suggested. This begins with "cust_" (for Custom) and ends with a lowercase version of the attribute label. So "Received Date" generates "cust_receiveddate". This is the internal ID for the field that will be used in all task detail. You will probably never see it unless you're transforming or exporting data. You can change this to anything else, but it's best to follow the 'cust_' pattern.  Do not enter a space character in this field.
+![custom-attrib-list-type](/ToDoList_Help/images/screenshots/custom-attrib-list-type.png)
 
-**Data Type**\
-Currently supported types are:
+  * **Not a list**\
+  Specifies that the [Attribute Editor](attrib-editor) display only a simple edit field without a droplist.
+  
+  * **Fixed Data, Single Selection**\
+  Specifies that the [Attribute Editor](attrib-editor) display a read-only droplist of [default values](#default-data) from which <ins>only one</ins> value may be chosen.
+  
+  * **Fixed Data, Multi-Selection**\
+  Specifies that the [Attribute Editor](attrib-editor) display a read-only droplist of [default values](#default-data) from which <ins>one or more</ins> values may be chosen.
 
-* **Text**\
-Any entered text is allowed but remember that the entry/display width for a field is only about 14 characters.
-* **Number (whole)**\
-This is an integer, for fields like a number of people, number of books, or other solid objects.
-* **Number (fractional)**\
-Floating point currency, hours and minutes (2.5 hours = 2 hours 30 minutes), etc.
-* **Date**\
-Causes a calendar to display for date entry. Dates also have a checkbox, when left unchecked the date does not appear in the grid. (See Features [below](#below) for Time.)
-* **Checkbox**\
-Simple yes/no value for data like "Emailed", "In Production", "Verified", etc.
-* **Icon**\
-Works just like standard ToDoList [icons](select-task-icon-dialog).
+  * **Dynamic Data, Single Selection**\
+  Specifies that the [Attribute Editor](attrib-editor) displays a droplist of values from which <ins>only one</ins> value may be chosen, together with an edit field for adding new values.
 
-**Column Title**\
-The Attribute Label provides the default text for the grid column header and for the edit field label. The Column Title field is an override just for the grid. Column widths in the grid might need to be optimized and one way to do this is by changing the size of the title/header.
+  * **Dynamic Data, Multi-Selection**\
+Specifies that the [Attribute Editor](attrib-editor) display a droplist of values from which <ins>one or more</ins> values may be chosen, together with an edit field for adding new values.
 
-The Column Title field includes a dropdown selector for special characters. Only a small list is provided here but here is a tip to get more special characters in that field: Find a [special symbol](http://www.w3schools.com/html/html_symbols.asp) in a web page, copy/paste it into this field. So for example, the star symbol isn't in the list, but if you enter or find the &amp;#9734; code in a web page you can copy the resulting "&#9734;" into this field. There may be limitations to this...
+**<a id="default-data">Default Data</a>**\
+Specifies a list of default values with which to populate the corresponding droplist in the [Attribute Editor](attrib-editor).
 
-**Alignment**\
-Set to Left, Centre, or Right to justify your field.
-
-**Features**\
-This setting allows for some customization of a specific Data Type.
-
-* The Sortable option can be selected for All data types. This activates the column header to allow for clickable sorting. Note that even when this is disabled, you can still sort a custom column from menu\>Sort By.
-* For numbers, set to Accumulated, or Maximum, or Minimum, so that parent tasks get values based on their sub-tasks. For example, consider a parent task with two sub-tasks, with custom values of 2 and 3. The Accumulated value shown for the parent is 5. The Minimum in the parent is 2. OR The Maximum value shown for the parent is 3.
-* For numbers you can also check or uncheck Hide Zero Values. When checked, all unassigned values will display as "0".
-* Dates also have a Minimum and Maximum setting for parent tasks.
-* Dates also have a Show Time checkbox. When this is not set, the time still displays in the grid but always as 12:00am. When set, a new field displays next to the edit field, simply labeled "Time". This field is inactive until a date is entered and that field is checked/active. The time value clears if a new date is entered. There is not yet an option for a Time-Only data type.
-
-**List Type**\
-Any field can be selected from a dropdown list, or the field can be "Not a list". There are four kinds of lists
-
-* Fixed Data, Single Selection
-* Fixed Data Multi-Selection
-* Dynamic Data, Single Selection
-* Dynamic Data Multi-Selection
-
-See [Tools > Preferences > Tasks > Defaults > Dynamic Droplists]() for lists for standard fields such as Categories or Statuses. If you check "Make this list read-only" those lists become Fixed, and during data entry new values cannot be assigned. If that is unchecked, those lists become Dynamic, and during data entry new values can be saved into the default list for that tasklist.
-
-With custom attribute data types, Text and Nummber can have Fixed or Dynamic list types, Icon must be Fixed-only, and with Date and Checkbox there is no option for a list.
-
-By default, custom attributes are Single-Selection; they can only have one value. But for those that support a list type, the Multi-Selection option can be selected to allow more than one data value to be assigned to the field.
-
-**Default Data**\
-This is only active for Lists. Fixed Data lists are maintained here. Dynamic Data lists are also maintained here, but dynamic data added to a list is not available here for review. That data can only be modified in the tasklist itself. The special character button (&sum; icon) is the same as for the Column Title field, described above.
-
-The icon button is only active for the Icon Data Type. Select multiple consecutive icons by clicking one, then holding the shift key and clicking another one - all icons in that range are selected. Select multiple non-consecutive icons by selecting one and then holding the control key to select each of the others. Optionally type text after each button to have this appear in the droplist. eg. `27:My Category`
+**Note**: For 'Fixed Data' lists this is the only way to populate the list. 
 
 -----
 
@@ -117,16 +158,8 @@ The icon button is only active for the Icon Data Type. Select multiple consecuti
 Opens this page.
 
 **Import...**\
-To copy custom attributes from one tasklist to another:
-
-* Save the list with the fields.
-* Open the second list.
-* In the second list, open this Custom Task Attributes page.
-* Click Import.
-* Select the .tdl file for the first list.
-* Click Open.
-
-Only the custom fields are retrieved into the current list. Modify the fields or click OK to accept as-is and update the grid and edit area.
+Allows the importing of all custom attribute definitions from another tasklist.\
+// TODO
 
 **OK**\
 Closes the dialog and updates the Custom Attributes.
@@ -138,4 +171,4 @@ Closes the dialog without taking any action.
 
 ### See Also
 
-[//TODO](todo)
+[Custom Attributes](custom-attributes)
