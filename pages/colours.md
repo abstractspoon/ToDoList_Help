@@ -21,6 +21,7 @@ The order in which colours are evaluated is:
 6. 'Started Today' colour
 7. 'Flagged' colour
 8. 'Priority' colour OR 'Attribute' colour OR 'Assigned' colour
+
 ## Other UI Colours
 
 The colour of grid lines can be set as well as the color of alternate task lines in the grid.
@@ -29,4 +30,4 @@ The colour of grid lines can be set as well as the color of alternate task lines
 
 ### See Also
 
-[TODO]()
+[Fonts and Colours](user-interface-fonts-colours-prefs)

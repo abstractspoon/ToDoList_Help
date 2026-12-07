@@ -99,7 +99,6 @@
 [import-tdl-dialog](/ToDoList_Help/pages/import-tdl-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/import-tdl-dialog.md)\
 [installation-issues](/ToDoList_Help/pages/installation-issues.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/installation-issues.md)\
 [installation](/ToDoList_Help/pages/installation.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/installation.md)\
-[internals](/ToDoList_Help/pages/internals.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/internals.md)\
 [internationalization](/ToDoList_Help/pages/internationalization.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/internationalization.md)\
 [introduction-to-fields](/ToDoList_Help/pages/introduction-to-fields.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/introduction-to-fields.md)\
 [kanban-view-prefs-dialog](/ToDoList_Help/pages/kanban-view-prefs-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/kanban-view-prefs-dialog.md)\

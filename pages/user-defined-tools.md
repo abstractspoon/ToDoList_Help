@@ -19,7 +19,7 @@ A User-Defined Tool (UDT) is a template which specifies a tool (application, scr
 
 The goal is to create a command template that can be populated with data at run-time, and then executed from the DOS prompt. It would look something like this:
 
-c:\path\to\program\name.exe -switch1 -switch2 "data1" -switch3 "data2"
+`c:\path\to\program\name.exe -switch1 -switch2 "data1" -switch3 "data2"`
 
 The switches and data are whatever is required for the 'name.exe' program to work. These are the tool's 'Arguments'.
 
@@ -32,7 +32,7 @@ The $(selTID) is inserted by ToDoList after clicking the down-arrow button to sh
 ![udt_args](/ToDoList_Help/images/screenshots/udt_args.png)\
 In that list is "Selected Task ID". When clicked, the placeholder "$(selTID)" is inserted into the arguments field. So with the above argument set, at runtime, the value of the current selected task will be substituted, maybe #217, and the final command will look something like this.
 
-c:\path\my_script.bat /taskid=217
+`c:\path\my_script.bat /taskid=217`
 
 Whatever happens in that command is outside the scope of ToDoList and this documentation. It's up to you to find or create scripts or programs which do things that you want, and then to get ToDoList to provide those programs with required data to provide the results you seek.
 
@@ -45,7 +45,7 @@ Placeholders prefixed by 'user' will result in the user (you) being prompted to 
 
 Example of a User Placeholder:
 
-* -clientname $(usertext, vt1, "Name of client","Unknown")
+* `-clientname $(usertext, vt1, "Name of client","Unknown")`
   * The user selects the UDT from the menu or toolbar. A small prompt window is shown with the title set to the name of the UDT. A textbox is shown with the label "Name of client", and a default value of "Unknown".
   * The variable name is completely unimportant. It just needs to be unique of the names used in your UDTs. In this case vt1 is used for variable text, and it's assumed that other fields might get names like vt2, vt3, etc.
   * Note that the placeholder name and the variable name are Not in quotes, but the text data is.
@@ -53,9 +53,9 @@ Example of a User Placeholder:
 
 There are no quotes around the user data for the command-line. That could cause a problem with the program that processes the data. The next example adds quotes:
 
-* -clientname **"**$(usertext, vt1, "Name of client","Unknown")**"**
+* `-clientname "$(usertext, vt1, "Name of client","Unknown")"`
   * Note the quote before the dollar sign and at the end. This results in the following:
-  * -clientname **"**Unknown**"**
+  * `-clientname "Unknown"`
 
 ### Tool Examples
 
@@ -63,14 +63,14 @@ The following (rough) examples illustrate possible uses of the tools system and 
 
 * Challenge 1 : Display the raw active tasklist in your browser
   1. Set the tool path to point to your default browser .exe file.
-  2. Enter $(pathname) in the arguments field.
+  2. Enter `$(pathname)` in the arguments field.
 * Explanation: All this does is call your browser, passing it the full pathname to the active tasklist.
 
 * Challenge 2 : Render the active tasklist to HTML using an XSL transform
   1. Create a batch file containing %1 %2 %3 -o %4 on line 1 and %4 on line 2, and set the tool path to point to this file.
   2. Use the following Argument. This is all one line! :
 
-"$(userfile, var_msxsl, "Path to Msxsl.exe")" "$(pathname)" "$(userfile, var_xslfile, "Path to Xsl file")" "$(folder) $(filetitle).html"
+`"$(userfile, var_msxsl, "Path to Msxsl.exe")" "$(pathname)" "$(userfile, var_xslfile, "Path to Xsl file")" "$(folder) $(filetitle).html"`
 
 Note that there are two *userfile* placeholders, and that fields are surrounded by quotes as described above.
 
@@ -90,4 +90,4 @@ Note that there are two *userfile* placeholders, and that fields are surrounded 
 
 ### See Also
 
-[TODO]()
+[User Defined Tools Preferences](user-defined-tools-prefs)

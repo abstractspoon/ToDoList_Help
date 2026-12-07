@@ -133,29 +133,7 @@ The order of the text and codes should only be changed if the context warrants i
 
 The \n code is used for a new line. Again in a grid this might separate rows. In other text it's the equivalent of the Enter key. While this "should" never be changed. If translated text wraps around the screen abnormally, consider inserting a \n to break it into multiple lines. Always check to make sure such changes are correct!
 
-Another special character is not a placeholder. The ampersand "&amp;" is used indicate to a user that an Alt key is available to perform some function. For example, "&amp;Help" is an instruction to the application to display an **underline** under the letter H so that the user knows they can get ****H****elp with Alt+H. However, if you are translating to another language where the word(s) for help are different like aider and aidez in French (similar in Italian and others), you can't simply change that to &amp;Aidez-Moi because it will appear as ****A****idez-Moi, the user will use Alt+A, and get a completely different function. If you really need to [change the keyboard shortcuts](keyboard-shortcut-prefs), consult with others who use ToDoList, those who do or will use your translations, and discuss the best way to approach the topic. Some won't care since they don't use shortcuts, others will already be using Alt+H for ****A****idez-Moi, and others may prefer re-defining Alt+A for help.
-
-### Clean Up
-
-In Preferences next to the language selector there is a Clean Up button.
-* Work in Progress. * **As of v7.0.12.1 The Clean Up button is not working. This will be fixed ASAP.**
-
-* When an update is available from Dan, the new YourLanguage.csv file will have changes.
-* Click the Clean Up button to modify your active language file:
-  * New lines are imported to the active language file under NEED_TRANSLATION.
-  * Unused lines in the active language file are removed and saved into a file under \Resources\Translations\backups with a name like\
-  `"German (Germany).removed.2016-01-21_13-22-10.csv"`\
-
-Now you can edit the language file and change the new lines under NEED_TRANSLATION. Save the file and restart ToDoList - this moves your translations under TRANSLATED. Check to make sure your changes are correct. Fix if required. Restart the application between each update. Post your changes back to the community.
-
-If you are not modifying your language files then you don't need to do anything. The latest language files will come with software updates and they are already updated by others who follow these procedures.
-
-To clarify:
-
-* The Clean Up button causes synchronization between YourLanguage.CSV and the active language file. You only need to run this once for any language file that you use.
-* Restarting ToDoList causes translated items to get moved to the TRANSLATED section.
-* **Both of these operations modify the language-specific files.**
-* **Be sure that your modifications are saved to a backup file before Clean up and before restarting ToDoList.**
+Another special character is not a placeholder. The ampersand "&amp;" is used indicate to a user that an Alt key is available to perform some function. For example, "&amp;Help" is an instruction to the application to display an **underline** under the letter H so that the user knows they can get Help with Alt+H. However, if you are translating to another language where the word(s) for help are different like aider and aidez in French (similar in Italian and others), you can't simply change that to &amp;Aidez-Moi because it will appear as Aidez-Moi, the user will use Alt+A, and get a completely different function. If you really need to [change the keyboard shortcuts](keyboard-shortcut-prefs), consult with others who use ToDoList, those who do or will use your translations, and discuss the best way to approach the topic. Some won't care since they don't use shortcuts, others will already be using Alt+H for Aidez-Moi, and others may prefer re-defining Alt+A for help.
 
 ### Summary
 
@@ -167,4 +145,4 @@ Sincere thanks go to anyone who participates in the translation project!
 
 ### See Also
 
-[TODO]()
+[Language Selection](general-prefs)

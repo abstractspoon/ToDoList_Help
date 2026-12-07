@@ -25,4 +25,4 @@ That said, the ToDoList user community **does** welcome developer contributions 
 
 ### See Also
 
-[TODO]()
+[ToDoList License](help-menu)

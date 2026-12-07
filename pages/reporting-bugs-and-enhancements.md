@@ -1,4 +1,4 @@
-# Reporting Bugs And Enhancements
+# Bug Reports and Feature Requests
 
 Please observe the following guidelines when creating a new report:
 
@@ -12,4 +12,5 @@ Please observe the following guidelines when creating a new report:
 
 ### See Also
 
-[TODO]()
+[Help Menu](help-menu)\
+[ToDoList Forums](https://www.abstractspoon.com/phpBB/)
