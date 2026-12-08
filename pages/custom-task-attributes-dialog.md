@@ -105,7 +105,13 @@ Specifies the alignment of values in the [Task Tree](tree-view) and [List View](
 Specifies one or more [optional behaviours](custom-attributes#features) to apply to the custom attribute.
 
 **<a id="list-type">List Type</a>**\
-Specifies one or more [list styles](custom-attributes#list-types) to apply to the attribute.
+Specifies one of the following styles:
+
+  * Not a list
+  * [Fixed Data, Single Selection](custom-attributes#fixed-single)
+  * [Fixed Data, Multi-Selection](custom-attributes#fixed-multi)
+  * [Dynamic Data, Single Selection](custom-attributes#dynamic-single)
+  * [Dynamic Data, Multi-Selection](custom-attributes#dynamic-multi)
 
 **<a id="default-data">Default Data</a>**\
 Specifies a list of default values with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).
