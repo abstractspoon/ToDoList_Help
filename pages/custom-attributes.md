@@ -63,20 +63,12 @@ This type is edited in the [Attribute Editor](ui-attrib-editor) using a field ac
 -----
 
 ### List Types
-Attributes which are represented by a discrete set of values (like 'Category' or 'Status') can be defined as 'List Types' which instructs the [Attribute Editor](ui-ui-attrib-editor) to display a droplist of values during editing.
+Attributes which are represented by a discrete set of values (like 'Category' or 'Risk') can be defined as 'List Types', which instructs the [Attribute Editor](ui-ui-attrib-editor) to display a droplist of values during editing.
 
-The following data types can be defined as lists:
-
-* [Decimal](#decimal)
-* [Fraction](#fraction)
-* [Integer](#integer)
-* [Text](#text)
+The following data types can be defined as lists: [Decimal](#decimal), [Fraction](#fraction), [Integer](#integer), and [Text](#text).
 
 The available list types are:
 
-**Not a list**\
-Instructs the [Attribute Editor](ui-attrib-editor) to <ins>not</ins> display a droplist.
-  
 **Fixed Data, Single Selection**\
 Instructs the [Attribute Editor](ui-attrib-editor) to display a read-only droplist of values from which <ins>only one</ins> value may be chosen.
   
