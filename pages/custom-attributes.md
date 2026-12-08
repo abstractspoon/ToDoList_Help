@@ -69,18 +69,18 @@ The following data types can be defined as lists: [Decimal](#decimal), [Fraction
 
 The available list types are:
 
-**Fixed Data, Single Selection**\
+**<a id="fixed-single">Fixed Data, Single Selection</a>**\
 Instructs the [Attribute Editor](ui-attrib-editor) to display a read-only droplist of values from which <ins>only one</ins> value may be chosen.
   
-**Fixed Data, Multi-Selection**\
+**<a id="fixed-multi">Fixed Data, Multi-Selection</a>**\
 Instructs that the [Attribute Editor](ui-attrib-editor) to display a read-only droplist of values from which <ins>one or more</ins> values may be chosen.
 
-**Dynamic Data, Single Selection**\
+**<a id="dynamic-single">Dynamic Data, Single Selection</a>**\
 Instructs the [Attribute Editor](ui-attrib-editor) to display:
 * A droplist of values from which <ins>only one</ins> value may be chosen.
 * An edit field which can be used both to add new values and search for existing values.
 
-**Dynamic Data, Multi-Selection**\
+**<a id="dynamic-multi">Dynamic Data, Multi-Selection</a>**\
 Instructs the [Attribute Editor](ui-attrib-editor) to display:
 * A droplist of values from which <ins>one or more</ins> values may be chosen
 * An edit field which can be used both to add new values and search for existing values.
