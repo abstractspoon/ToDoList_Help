@@ -18,12 +18,11 @@ Allows the creation of up to 64 additional user-defined attribute types for asso
 
 ![custom-attrib-toolbar-parts](/ToDoList_Help/images/screenshots/custom-attrib-toolbar-parts.png)
 
-1. Shows the full path to the active tasklist (Read-only).
-2. Creates a new custom attribute definition (row) and begins an edit of the attribute label.
-3. Edits the label of the selected custom attribute (row).
-4. Deletes an custom attribute and removes its row.
-5. Moves the selected custom attribute (row) up one place.
-6. Moves the selected custom attribute (row) down one place.
+1. Creates a new custom attribute definition (row) and begins an edit of the attribute label.
+2. Edits the label of the selected custom attribute (row).
+3. Deletes an custom attribute and removes its row.
+4. Moves the selected custom attribute (row) up one place.
+5. Moves the selected custom attribute (row) down one place.
 
 -----
 
@@ -104,7 +103,7 @@ Specifies the alignment of values in the [Task Tree](tree-view) and [List View](
 * **<a id="features">Features</a>**\
 Specifies one or more [optional behaviours](custom-attributes#features) to apply to the custom attribute.
 
-**<a id="list-type">List Type</a>**\
+* **<a id="list-type">List Type</a>**\
 Specifies one of the following styles:
 
   * Not a list
@@ -113,9 +112,9 @@ Specifies one of the following styles:
   * [Dynamic Data, Single Selection](custom-attributes#dynamic-single)
   * [Dynamic Data, Multi-Selection](custom-attributes#dynamic-multi)
 
-**<a id="default-data">Default Data</a>**\
-Specifies a list of default values with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).
-
+* **<a id="default-data">Default Data</a>**\
+Specifies a list of default values with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).\
+\
 **Note**: For 'Fixed Data' lists this is the only way to populate the list. 
 
 -----
