@@ -63,7 +63,7 @@ Specifies a text value with which to uniquely identify he custom attribute, both
 \
 **Note**: The field remains editable until the dialog is closed for the first time, after which the field becomes read-only.
 
-* **<a id="data-type">Data Type</a>**\
+* **Data Type** <a id="data-type"/>\
 Specifies one of the following types:
 
   * [Calculation](custom-attributes#calc)\
@@ -94,16 +94,16 @@ Specifies one of the following types:
   * [Text](custom-attributes#text)
   * [Time Period](custom-attributes#time)
   
-* **<a id="column-title">Column Title</a>**\
+* **Column Title** <a id="column-title"/>\
 Specifies an optional (possibly more compact) column title for use in the [Task Tree](tree-view) and [List View](list-view).
 
-* **<a id="alignment">Alignment</a>**\
+* **Alignment** <a id="alignment"/>\
 Specifies the alignment of values in the [Task Tree](tree-view) and [List View](list-view) columns.
 
-* **<a id="features">Features</a>**\
+* **Features** <a id="features"/>\
 Specifies one or more [optional behaviours](custom-attributes#features) to apply to the custom attribute.
 
-* **<a id="list-type">List Type</a>**\
+* **List Type** <a id="list-type"/>\
 Specifies one of the following styles:
 
   * Not a list
@@ -112,8 +112,8 @@ Specifies one of the following styles:
   * [Dynamic Data, Single Selection](custom-attributes#dynamic-single)
   * [Dynamic Data, Multi-Selection](custom-attributes#dynamic-multi)
 
-* **<a id="default-data">Default Data</a>**\
-Specifies a list of default values with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).\
+* **Default Data** <a id="default-data"/>\
+Specifies a list of default values, delimited by `<Enter>`, with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).\
 \
 **Note**: For 'Fixed Data' lists this is the only way to populate the list. 
 

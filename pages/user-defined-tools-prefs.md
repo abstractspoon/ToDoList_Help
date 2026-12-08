@@ -76,8 +76,7 @@ To allow you to pass information about the active tasklist and/or the currently 
 |User Text|`$(usertext, var_text1, "Text Prompt", default_text)`|(see [User placeholders](#user-placeholders) below)|
 |Today's Date|`$(todaysdate)`|Date in ISO format|
 
-<a id="user-placeholders"></a>
-**User placeholders**\
+**User placeholders** <a id="user-placeholders"/>\
 These placeholders (prefixed by `user`) will cause the user (you) to be prompted to enter information when the UDT is executed. This is useful where the information is not known in advance or it frequently changes.
 
 User placeholders typically take 3 additional arguments:

@@ -78,7 +78,7 @@ Matches any task whose 'Tags' match one or all of the specified values.
 
 **Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
-<a id="options" style="text-decoration:none">**Options**</a>\
+**Options** <a id="options"/>\
 Provides options for fine-tuning the filter algorithms.
 
 * **Any category/person/tag can match**\
