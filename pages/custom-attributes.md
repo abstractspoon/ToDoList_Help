@@ -11,7 +11,7 @@ Beyond the constraints offered by the specific [data-types](data-types) offered,
 ### Data Types
 
 **<a id="calc">Calculation</a>**\
-Specifies a value calculated by combining values of other attributes. [See below](#calculation) for more detail.
+A value calculated by combining values of other attributes. [See below](#calculation) for more detail.
 
 This type is displayed as read-only in the [Attribute Editor](ui-attrib-editor). It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a value formatted according to the [type of the end result].
 
@@ -26,37 +26,37 @@ Specifies a date value.
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a date-dropdown. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value similar to built-in date types eg. 'Start Date'.
 
 **<a id="decimal">Decimal</a>**\
-Specifies a numeric type <ins>with a fractional component</ins>. 
+A numeric type <ins>with a fractional component</ins>. 
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a field accepting only numbers and a decimal point. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value, similar to built-in decimal types eg. 'Cost'.
 
 **<a id="file">File Link</a>**\
-Specifies a text type containing a file-path or web-link (URI). 
+A text type containing a file-path or web-link (URI). 
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a field with browse-capabilities. It is displayed in the [Task Tree](tree-view) and [List View](list-view) using the icon registered in Windows for handling the file type, similar to the built-in 'File Link' field. This type only supports a single file-path.
 
 **<a id="fraction">Fraction</a>**\
-Specifies a numeric type comprising a numerator and denominator. 
+A numeric type comprising a numerator and denominator. 
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a field accepting only numbers and a forward slash (/). It is displayed in the [Task Tree](tree-view) and [List View](list-view) using its text representation. When used in a calculation it is converted to a decimal type.
 
 **<a id="icon">Icon</a>**\
-Specifies a text type comprising an icon ID and an optional label. 
+A text type comprising an icon ID and an optional label. 
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a simple text field together with a browse button which opens the [Select Task Icon Dialog](select-task-icon-dialog). It is displayed in the [Task Tree](tree-view) and [List View](list-view) as-is.
 
 **<a id="integer">Integer</a>**\
-Specifies a numeric type <ins>without a fractional component</ins>.
+A numeric type <ins>without a fractional component</ins>.
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a field accepting only numbers. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value, similar to built-in integer types eg. 'Risk'.
 
 **<a id="text">Text</a>**\
-Specifies a 'free-form' text value. 
+A 'free-form' text value. 
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a field <ins>without any restrictions</ins>. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as-is without modification.
 
 **<a id="time">Time Period</a>**\
-Specifies a numeric type comprising a decimal value together with a time-unit (Minutes, Hours, Days, etc). 
+A numeric type comprising a decimal value together with a time-unit (Minutes, Hours, Days, etc). 
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a field accepting only numbers and a decimal point, together with a button for time-units selection. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value similar to built-in time-period types eg. 'Time Estimate'.
 
