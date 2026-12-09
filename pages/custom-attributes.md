@@ -115,7 +115,7 @@ These are 'optional extras' which modify how values are edited in the  in the [A
 
 ### See Also
 
-[Custom Task Attribute Disloa](custom-task-attributes-dialog)\
+[Custom Task Attribute Dialog](custom-task-attributes-dialog)\
 [Task Attributes](task-attributes)\
 [Attribute Editor](ui-attrib-editor)\
 [Task Tree](tree-view)\
