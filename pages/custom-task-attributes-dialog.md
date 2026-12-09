@@ -113,6 +113,8 @@ Specifies one of the following styles:
   * [Fixed Data, Multi-Selection](custom-attributes#fixed-multi)
   * [Dynamic Data, Single Selection](custom-attributes#dynamic-single)
   * [Dynamic Data, Multi-Selection](custom-attributes#dynamic-multi)
+ 
+  **Note**: Only the following data types can be defined as lists: [Decimal](custom-attributes#decimal), [Fraction](custom-attributes#fraction), [Integer](custom-attributes#integer), and [Text](custom-attributes#text).
 
 * **Default Data** <a id="default-data"/>\
 Specifies a list of default values, delimited by `<Enter>`, with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).\
