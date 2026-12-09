@@ -38,7 +38,7 @@ Specifies the label which will be used to identify the custom attribute in the [
 \
 The checkbox alongside the label allows attributes to be hidden in the user-interface without having to delete them. 
 
-* **Data Type Column** \
+* **Data Type Column**\
 Displays the [data-type](#data-type) of the attribute column.
 
 * **Column Title Column**\
@@ -67,22 +67,24 @@ Specifies a text value with which to uniquely identify he custom attribute, both
 Specifies one of the following types:
 
   * [Calculation](custom-attributes#calc)\
+    Choosing this type displays a different set of fields to the default '[List Type](#list-type)' fields.
+    
     ![custom-attrib-calc-type](/ToDoList_Help/images/screenshots/custom-attrib-calc-type.png)
 
     * **1st Attribute**\
-      // TODO
+      Specifies a built-in attribute or an existing custom attribute.
 
     * **Operation**\
-      // TODO
+      Specifies the operation to perform: Add, Subtract, Multiply, or Divide.
 
     * **2nd Attribute**\
-      // TODO
+      Specifies another built-in attribute or an existing custom attribute, compatible with the 1st attribute and operator.
 
     * **Value**\
-      // TODO
+      Specifies a decimal number as an alternative to an attribute.
 
     * **Result Type**\
-      // TODO
+      Displays the resulting data-type, so there's no confusion. (Read-only)
 
   * [Checkbox](custom-attributes#check)
   * [Date](custom-attributes#date)
