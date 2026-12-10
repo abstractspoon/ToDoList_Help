@@ -7,7 +7,7 @@
 
 ### Description
 
-Allows tasklists to be stored on a server which supports the [File Transfer Protocol](https://en.wikipedia.org/wiki/File_Transfer_Protocol) (FTP).
+Allows tasklists to be stored on a server which supports [File Transfer Protocol](https://en.wikipedia.org/wiki/File_Transfer_Protocol) (FTP) connections.
 
 -----
 
@@ -31,14 +31,14 @@ Specifies that the server supports logging in <ins>without</ins> a username and 
 Specifies an optional proxy address and port number for accessing the server.
 
 **OK**\
-Closes the dialog and attempts a server connection.
+Closes the dialog and attempts a server connection. If the connection is successful a [dialog for selecting a tasklist](#browse) is displayed.
 
 **Cancel**\
 Close the dialog without taking any action.
 
 -----
 
-### Select File to Download & Save As Dialogs
+### Select File to Download & Save As Dialogs<a id="browse"/>
 
 ![ftp-download-dialog](/ToDoList_Help/images/screenshots/ftp-browse-dialogs.png)
 
@@ -82,4 +82,4 @@ Close the dialog without taking any action.
 ### See Also
 
 [File Menu](file-menu)\
-[MySQL Database Storage](mysql-login-dialog)
+[MySQL Database Storage](mysql-db-storage)
