@@ -58,7 +58,7 @@
 [filter-tasks-dialog](/ToDoList_Help/pages/filter-tasks-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/filter-tasks-dialog.md)\
 [find-tasks-dialog](/ToDoList_Help/pages/find-tasks-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/find-tasks-dialog.md)\
 [free-open-source-software](/ToDoList_Help/pages/free-open-source-software.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/free-open-source-software.md)\
-[ftp-login-dialog](/ToDoList_Help/pages/ftp-login-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/ftp-login-dialog.md)\
+[ftp-server-storage](/ToDoList_Help/pages/ftp-server-storage.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/ftp-server-storage.md)\
 [gantt-view-delete-depends-dialog](/ToDoList_Help/pages/gantt-view-delete-depends-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/gantt-view-delete-depends-dialog.md)\
 [gantt-view-edit-depends-dialog](/ToDoList_Help/pages/gantt-view-edit-depends-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/gantt-view-edit-depends-dialog.md)\
 [gantt-view-new-depends-dialog](/ToDoList_Help/pages/gantt-view-new-depends-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/gantt-view-new-depends-dialog.md)\
@@ -118,7 +118,7 @@
 [multi-user-prefs](/ToDoList_Help/pages/multi-user-prefs.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/multi-user-prefs.md)\
 [multiple-instances](/ToDoList_Help/pages/multiple-instances.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/multiple-instances.md)\
 [multisort-dialog](/ToDoList_Help/pages/multisort-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/multisort-dialog.md)\
-[mysql-login-dialog](/ToDoList_Help/pages/mysql-login-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/mysql-login-dialog.md)\
+[mysql-db-storage](/ToDoList_Help/pages/mysql-db-storage.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/mysql-db-storage.md)\
 [new-task-menu](/ToDoList_Help/pages/new-task-menu.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/new-task-menu.md)\
 [offset-task-dates-dialog](/ToDoList_Help/pages/offset-task-dates-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/offset-task-dates-dialog.md)\
 [other-dialogs](/ToDoList_Help/pages/other-dialogs.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/other-dialogs.md)\
