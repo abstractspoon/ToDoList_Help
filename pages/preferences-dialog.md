@@ -16,36 +16,49 @@ Provides options to control the vast majority of ToDoList's appearance and behav
 
 ### Preference Categories
 
-* [General](general-prefs)
-* Multiple Users
+**[General](general-prefs)**
+
+**Multiple Users**
   * [File Checking](multi-user-prefs#file-checking)
   * [Simple Source Control](multi-user-prefs#simple-source-control)
-* File Actions
+ 
+**File Actions**
   * [After Loading a Tasklist](file-action-prefs#after-loading-a-tasklist)
   * [Archiving](file-action-prefs#archiving)
   * [When Switching Tasklists](file-action-prefs#when-switching-tasklists)
   * [Due Task Notifications](file-action-prefs#due-task-notifications)
-* File Actions (More)
+    
+**File Actions (More)**
   * [Backup](file-action-prefs#backup)
   * [Saving](file-action-prefs#saving)
-* User Interface
+
+**User Interface**
+  
   * [General](user-interface-gen-prefs#general)
+
     * [Filtering](user-interface-gen-prefs#filtering)
     * [Sorting](user-interface-gen-prefs#sorting)
     * [Main Toolbar](user-interface-gen-prefs#main-toolbar)
     * [Task Comments](user-interface-gen-prefs#task-comments)
     * [Tasklist Tab Bar](user-interface-gen-prefs#tasklist-tab-bar)
     * [Default Task View Visibility](user-interface-gen-prefs#default-task-view-visibility)
+  
   * [Custom Toolbar](custom-toolbar-prefs)
   * [Column/Attribute Visibility](user-interface-vis-prefs)
+  
   * Tasklist Attributes
+
     * [Date/Time Formatting](user-interface-task-prefs#date-time-formatting)
     * [Task Completion](user-interface-task-prefs#task-completion)
     * [Other](user-interface-task-prefs#other)
+  
   * Fonts and Colours
+
     * [General](user-interface-fonts-colours-prefs#general)
     * [Task Colouring](user-interface-fonts-colours-prefs#task-colouring)
+      
 * Tasks
+
   * [Time Tracking](task-time-prefs#time-tracking)
   * [Time Periods](task-time-prefs#time-periods)
   * [Attribute Calculations](task-calcs-prefs)
@@ -53,9 +66,12 @@ Provides options to control the vast majority of ToDoList's appearance and behav
     * [Task Attributes](task-defaults-prefs#default-attributes)
     * [Inheritable Attributes](task-defaults-prefs#attribute-inheritance)
     * [Dynamic Droplists](task-defaults-prefs#dynamic-droplists)
-* [Importing/Exporting](import-export-prefs)
-* [User Defined Tools](user-defined-tools-prefs)
-* [Keyboard Shortcuts](keyboard-shortcut-prefs)
+
+**[Importing/Exporting](import-export-prefs)**
+
+**[User Defined Tools](user-defined-tools-prefs)**
+
+**[Keyboard Shortcuts](keyboard-shortcut-prefs)**
 
 -----
 
