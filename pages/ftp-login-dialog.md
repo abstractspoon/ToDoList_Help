@@ -1,8 +1,6 @@
 # FTP Server Storage
 
-{% include_relative includes/under-construction-common.md %}
-
-([Menu Bar > File](file-menu) > Open From > FTP Server)
+([Menu Bar > File](file-menu) > Open From > FTP Server)\
 ([Menu Bar > File](file-menu) > Save To > FTP Server)
 
 -----
