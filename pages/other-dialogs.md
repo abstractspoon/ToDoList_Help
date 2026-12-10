@@ -2,6 +2,8 @@
 
 Except for task attribute editing, ToDoList offers most of its functionality through popup dialogs.
 
+-----
+
 ### Core Application Dialogs
 
 To get help on these dialogs either click the ![help](/ToDoList_Help/images/buttons/help.png) button in the lower left corner of the dialog or press `<F1>` on your keyboard.
@@ -41,6 +43,8 @@ To get help on these dialogs either click the ![help](/ToDoList_Help/images/butt
 * [Web Update Prompt](web-update-prompt-dialog)
 * [Web Update Progress](web-update-progress-dialog)
 * [Welcome](welcome-dialog)
+
+-----
 
 ### Task View Dialogs
 
