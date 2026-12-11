@@ -1,7 +1,5 @@
 # Custom Task Attributes Dialog
 
-{% include_relative includes/under-construction-common.md %}
-
 ([Menu Bar > View](view-menu) > Custom Task Attributes).
 
 ![custom-attrib-dialog](/ToDoList_Help/images/screenshots/custom-attrib-dialog.png)
