@@ -38,7 +38,7 @@ This type is edited in the [Attribute Editor](ui-attrib-editor) using a field wi
 **Fraction** <a id="fraction"/>\
 A numeric type comprising a numerator and denominator. 
 
-This type is edited in the [Attribute Editor](ui-attrib-editor) using a field accepting only numbers and a forward slash (/). It is displayed in the [Task Tree](tree-view) and [List View](list-view) using its text representation. When used in a calculation it is converted to a decimal type.
+This type is edited in the [Attribute Editor](ui-attrib-editor) using a field accepting only numbers and a forward slash (/). It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted [decimal value](#decimal).
 
 **Icon** <a id="icon"/>\
 A text type comprising an icon ID and an optional label. 
@@ -98,20 +98,65 @@ These are 'optional extras' which modify how values are edited in the  in the [A
 | Filterable   | [Date](#date) and all [List types](#list-types) | Includes the attribute in the [Filter Bar](filter bar). | 
 | Hide zero values | [Decimal](#decimal), [Fraction](#fraction), [Integer](#integer), and [Calculation](#calc) | Hides  | 
 | Inheritable  | All data types <ins>except</ins> [Calculation](#calc) | Subtasks inherit their parent's value whenever it changes. | 
-| Minimum      | [Date](#date), [Decimal](#decimal), [Fraction](#fraction), [Integer](#integer), [Time Period](#time), and [Calculation](#calc) | Parent tasks display the minimum of their subtasks' values. | 
-| Maximum      | [Date](#date), [Decimal](#decimal), [Fraction](#fraction), [Integer](#integer), [Time Period](#time), and [Calculation](#calc) | Parent tasks display the maximum of their subtasks' values.  | 
+| Minimum      | [Date](#date), [Decimal](#decimal), [Fraction](#fraction), [Integer](#integer), [Time Period](#time), and [Calculation](#calc) | Parent tasks display the minimum (or earliest) of their subtasks' values. | 
+| Maximum      | [Date](#date), [Decimal](#decimal), [Fraction](#fraction), [Integer](#integer), [Time Period](#time), and [Calculation](#calc) | Parent tasks display the maximum (or latest) of their subtasks' values.  | 
 | One decimal place | [Decimal](#decimal), [Fraction](#fraction), and [Calculation](#calc) | Displays values to one decimal place only.
 | Show time    | [Date](#date) only | Enables a 'Time of Day' droplist in the [Attribute Editor](ui-attrib-editor), and includes the time in the [Task Tree](tree-view) and [List View](list-view). | 
 | Sortable     | All data types | Includes the attribute in the [Sort Menu](sort-menu). | 
 
------
+<!-- No divider needed because the table provides one -->
 
 ### Calculations
 
- (both built-in and custom) with either a fixed scalar value (a number) or the value of another attribute (both built-in and custom)
-// TODO
+The [Calculation](#calc) data-type combines the value of one numeric task attribute (either built-in or custom) with either a fixed scalar value (a number) or the value of another task attribute (either built-in or custom), using one of the four basic operators: Add (+), Subtract (-), Multiply (*), Divide(/) to produce a result. 
 
------
+The following built-in attributes can be used in calculations:
+
+* Creation Date
+* Start Date
+* Due date
+* Completion Date
+* Last Modified Date
+* Cost (as [Decimal](#decimal))
+* Percent Completion (as [Integer](#integer))
+* Priority (as [Integer](#integer))
+* Risk (as [Integer](#integer))
+* Time Spent
+* Time Estimate
+
+The following custom attribute types can be used in calculations:
+
+* Decimal
+* Fraction (as [Decimal](#decimal))
+* Integer
+* Date
+* Time Period
+
+Since not all attribute-type combinations will produce meaningful results (eg. Adding two dates), only the following combinations of operands and operators are allowed:
+
+| 1st Operand Type | 2nd Operand Type | Operators   | Result Type  |
+| ----             | -----            | -----       | -----        |
+| Integer          | Integer          | +, -, *, /  | Integer      |
+|                  | Decimal          | +, -, *, /  | Decimal      |
+|                  | Fraction         | +, -, *, /  | Decimal      |
+| Decimal          | Integer          | +, -, *, /  | Decimal      |
+|                  | Decimal          | +, -, *, /  | Decimal      |
+|                  | Fraction         | +, -, *, /  | Decimal      |
+| Fraction         | Integer          | +, -, *, /  | Decimal      |
+|                  | Decimal          | +, -, *, /  | Decimal      |
+|                  | Fraction         | +, -, *, /  | Decimal      |
+| Date             | Integer          | +, -        | Date         |
+|                  | Decimal          | +, -        | Date         |
+|                  | Fraction         | +, -        | Date         |
+|                  | Date             | -           | Time Period  |
+|                  | Time Period      | +, -        | Date         |
+| Time Period      | Integer          | +, -, *, /  | Time Period  |
+|                  | Decimal          | +, -, *, /  | Time Period  |
+|                  | Fraction         | +, -, *, /  | Time Period  |
+|                  | Time Period      | +, -        | Time Period  |
+|                  | Time Period      | /           | Decimal      |
+
+<!-- No divider needed because the table provides one -->
 
 ### See Also
 
@@ -121,5 +166,5 @@ These are 'optional extras' which modify how values are edited in the  in the [A
 [Task Tree](tree-view)\
 [List View](list-view)\
 [Sort Menu](sort-menu)\
-[Filter Bar](filter bar)
+[Filter Bar](filter-bar)
 
