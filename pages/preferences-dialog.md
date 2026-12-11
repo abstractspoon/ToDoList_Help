@@ -16,46 +16,77 @@ Provides options to control the vast majority of ToDoList's appearance and behav
 
 ### Preference Categories
 
-* [General](general-prefs)
-* Multiple Users
-  * [File Checking](multi-user-prefs#file-checking)
-  * [Simple Source Control](multi-user-prefs#simple-source-control)
-* File Actions
-  * [After Loading a Tasklist](file-action-prefs#after-loading-a-tasklist)
-  * [Archiving](file-action-prefs#archiving)
-  * [When Switching Tasklists](file-action-prefs#when-switching-tasklists)
-  * [Due Task Notifications](file-action-prefs#due-task-notifications)
-* File Actions (More)
-  * [Backup](file-action-prefs#backup)
-  * [Saving](file-action-prefs#saving)
-* User Interface
-  * [General](user-interface-gen-prefs#general)
-    * [Filtering](user-interface-gen-prefs#filtering)
-    * [Sorting](user-interface-gen-prefs#sorting)
-    * [Main Toolbar](user-interface-gen-prefs#main-toolbar)
-    * [Task Comments](user-interface-gen-prefs#task-comments)
-    * [Tasklist Tab Bar](user-interface-gen-prefs#tasklist-tab-bar)
-    * [Default Task View Visibility](user-interface-gen-prefs#default-task-view-visibility)
-  * [Custom Toolbar](custom-toolbar-prefs)
-  * [Column/Attribute Visibility](user-interface-vis-prefs)
-  * Tasklist Attributes
-    * [Date/Time Formatting](user-interface-task-prefs#date-time-formatting)
-    * [Task Completion](user-interface-task-prefs#task-completion)
-    * [Other](user-interface-task-prefs#other)
-  * Fonts and Colours
-    * [General](user-interface-fonts-colours-prefs#general)
-    * [Task Colouring](user-interface-fonts-colours-prefs#task-colouring)
-* Tasks
-  * [Time Tracking](task-time-prefs#time-tracking)
-  * [Time Periods](task-time-prefs#time-periods)
-  * [Attribute Calculations](task-calcs-prefs)
-  * Defaults
-    * [Task Attributes](task-defaults-prefs#default-attributes)
-    * [Inheritable Attributes](task-defaults-prefs#attribute-inheritance)
-    * [Dynamic Droplists](task-defaults-prefs#dynamic-droplists)
-* [Importing/Exporting](import-export-prefs)
-* [User Defined Tools](user-defined-tools-prefs)
-* [Keyboard Shortcuts](keyboard-shortcut-prefs)
+<!-- Construct tree manually so as to add the 'sublist' class to control bottom margins -->
+
+<p><ul>
+  <li><a href="/pages/general-prefs">General</a></li>
+  <li>Multiple Users
+    <ul class="sublist">
+      <li><a href="/pages/multi-user-prefs#file-checking">File Checking</a></li>
+      <li><a href="/pages/multi-user-prefs#simple-source-control">Simple Source Control</a></li>
+    </ul>
+  </li>
+  <li>File Actions
+    <ul class="sublist">
+      <li><a href="/pages/file-action-prefs#after-loading-a-tasklist">After Loading a Tasklist</a></li>
+      <li><a href="/pages/file-action-prefs#archiving">Archiving</a></li>
+      <li><a href="/pages/file-action-prefs#when-switching-tasklists">When Switching Tasklists</a></li>
+      <li><a href="/pages/file-action-prefs#due-task-notifications">Due Task Notifications</a></li>
+    </ul>
+  </li>
+  <li>File Actions (More)
+    <ul class="sublist">
+      <li><a href="/pages/file-action-prefs#backup">Backup</a></li>
+      <li><a href="/pages/file-action-prefs#saving">Saving</a></li>
+    </ul>
+  </li>
+  <li>User Interface
+    <ul class="sublist">
+      <li><a href="/pages/user-interface-gen-prefs#general">General</a>
+        <ul class="sublist">
+          <li><a href="/pages/user-interface-gen-prefs#filtering">Filtering</a></li>
+          <li><a href="/pages/user-interface-gen-prefs#sorting">Sorting</a></li>
+          <li><a href="/pages/user-interface-gen-prefs#main-toolbar">Main Toolbar</a></li>
+          <li><a href="/pages/user-interface-gen-prefs#task-comments">Task Comments</a></li>
+          <li><a href="/pages/user-interface-gen-prefs#tasklist-tab-bar">Tasklist Tab Bar</a></li>
+          <li><a href="/pages/user-interface-gen-prefs#default-task-view-visibility">Default Task View Visibility</a></li>
+        </ul>
+      </li>
+      <li><a href="/pages/custom-toolbar-prefs">Custom Toolbar</a></li>
+      <li><a href="/pages/user-interface-vis-prefs">Column/Attribute Visibility</a></li>
+      <li>Tasklist Attributes
+        <ul class="sublist">
+          <li><a href="/pages/user-interface-task-prefs#date-time-formatting">Date/Time Formatting</a></li>
+          <li><a href="/pages/user-interface-task-prefs#task-completion">Task Completion</a></li>
+          <li><a href="/pages/user-interface-task-prefs#other">Other</a></li>
+        </ul>
+      </li>
+      <li>Fonts and Colours
+        <ul class="sublist">
+          <li><a href="/pages/user-interface-fonts-colours-prefs#general">General</a></li>
+          <li><a href="/pages/user-interface-fonts-colours-prefs#task-colouring">Task Colouring</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li>Tasks
+    <ul class="sublist">
+      <li><a href="/pages/task-time-prefs#time-tracking">Time Tracking</a></li>
+      <li><a href="/pages/task-time-prefs#time-periods">Time Periods</a></li>
+      <li><a href="/pages/task-calcs-prefs">Attribute Calculations</a></li>
+      <li>Defaults
+        <ul class="sublist">
+          <li><a href="/pages/task-defaults-prefs#default-attributes">Task Attributes</a></li>
+          <li><a href="/pages/task-defaults-prefs#attribute-inheritance">Inheritable Attributes</a></li>
+          <li><a href="/pages/task-defaults-prefs#dynamic-droplists">Dynamic Droplists</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="/pages/import-export-prefs">Importing/Exporting</a></li>
+  <li><a href="/pages/user-defined-tools-prefs">User Defined Tools</a></li>
+  <li><a href="/pages/keyboard-shortcut-prefs">Keyboard Shortcuts</a></li>
+</ul></p>
 
 -----
 
