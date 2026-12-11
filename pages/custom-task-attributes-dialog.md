@@ -126,8 +126,7 @@ Specifies a list of default values, delimited by `<Enter>`, with which to popula
 Opens this page.
 
 **Import...**\
-Allows the importing of all custom attribute definitions from another tasklist.\
-// TODO
+Imports all custom attribute definitions from another tasklist.
 
 **OK**\
 Closes the dialog and updates the Custom Attributes.
