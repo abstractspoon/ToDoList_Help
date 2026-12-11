@@ -66,26 +66,7 @@ Specifies a text value with which to uniquely identify he custom attribute, both
 * **Data Type** <a id="data-type"/>\
 Specifies one of the following types:
 
-  * [Calculation](custom-attributes#calc)\
-    Choosing this type displays a different set of fields to the default '[List Type](#list-type)' fields.
-    
-    ![custom-attrib-calc-type](/ToDoList_Help/images/screenshots/custom-attrib-calc-type.png)
-
-    * **1st Attribute**\
-      Specifies a built-in attribute or an existing custom attribute.
-
-    * **Operation**\
-      Specifies the operation to perform: Add, Subtract, Multiply, or Divide.
-
-    * **2nd Attribute**\
-      Specifies another built-in attribute or an existing custom attribute, [compatible with the 1st attribute and operator](custom-attributes#attrib-compat).
-
-    * **Value**\
-      Specifies a decimal number as an alternative to an attribute.
-
-    * **Result Type**\
-      Displays the resulting data-type, so there's no confusion. (Read-only)
-
+  * [Calculation](#calc-type)
   * [Checkbox](custom-attributes#check)
   * [Date](custom-attributes#date)
   * [Decimal](custom-attributes#decimal)
@@ -121,6 +102,24 @@ Specifies a list of default values, delimited by `<Enter>`, with which to popula
 \
 **Note**: For 'Fixed Data' lists this is the only way to populate the list. 
 
+* **Calculation Type** <a id="calc-type"/> [(more information)](custom-attributes#calculations)
+   
+  ![custom-attrib-calc-type](/ToDoList_Help/images/screenshots/custom-attrib-calc-type.png)
+
+  * **1st Attribute**\
+      Specifies a built-in attribute or an existing custom attribute.
+
+  * **Operation**\
+      Specifies the operation to perform: Add, Subtract, Multiply, or Divide.
+
+  * **2nd Attribute**\
+      Specifies another built-in attribute or an existing custom attribute, [compatible with the 1st attribute and operator](custom-attributes#attrib-compat).
+
+  * **Value**\
+      Specifies a decimal number as an alternative to an attribute value.
+
+  * **Result Type**\
+      Displays the resulting data-type, so there's no confusion. (Read-only)
 -----
 
 ### Other Fields
