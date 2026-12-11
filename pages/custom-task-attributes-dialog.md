@@ -78,7 +78,7 @@ Specifies one of the following types:
       Specifies the operation to perform: Add, Subtract, Multiply, or Divide.
 
     * **2nd Attribute**\
-      Specifies another built-in attribute or an existing custom attribute, compatible with the 1st attribute and operator.
+      Specifies another built-in attribute or an existing custom attribute, [compatible with the 1st attribute and operator](custom-attributes#attrib-compat).
 
     * **Value**\
       Specifies a decimal number as an alternative to an attribute.
