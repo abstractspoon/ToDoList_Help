@@ -145,7 +145,6 @@
 [send-tasks-dialog](/ToDoList_Help/pages/send-tasks-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/send-tasks-dialog.md)\
 [set-task-reminder-dialog](/ToDoList_Help/pages/set-task-reminder-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/set-task-reminder-dialog.md)\
 [show-reminder-dialog](/ToDoList_Help/pages/show-reminder-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/show-reminder-dialog.md)\
-[sidebar](/ToDoList_Help/pages/sidebar.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/sidebar.md)\
 [simple-text-comments-find-dialog](/ToDoList_Help/pages/simple-text-comments-find-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/simple-text-comments-find-dialog.md)\
 [simple-text-comments-replace-dialog](/ToDoList_Help/pages/simple-text-comments-replace-dialog.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/simple-text-comments-replace-dialog.md)\
 [simple-text-comments](/ToDoList_Help/pages/simple-text-comments.html) &nbsp;&nbsp;&nbsp; [(edit)](https://github.com/abstractspoon/ToDoList_Help/edit/main/pages/simple-text-comments.md)\
