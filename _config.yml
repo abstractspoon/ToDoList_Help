@@ -141,9 +141,12 @@ navigation:
   - name: Discussion Topics
     sublist:
     
+    - name: Custom Attributes
+      link: /ToDoList_Help/pages/custom-attributes.html
+
     - name: Command Line Options
       link: /ToDoList_Help/pages/command-line.html
-
+      
     - name: Common Concepts Relating to Task Attributes
       link: /ToDoList_Help/pages/attribute-concepts.html
 
