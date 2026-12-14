@@ -154,7 +154,6 @@ Since not all attribute-type combinations will produce meaningful results (eg. A
 |                  | Decimal          | +, -, *, /  | Time Period  |
 |                  | Fraction         | +, -, *, /  | Time Period  |
 |                  | Time Period      | +, -        | Time Period  |
-|                  | Time Period      | /           | Decimal      |
 
 <!-- No divider needed because the table provides one -->
 
