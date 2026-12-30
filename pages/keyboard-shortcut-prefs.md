@@ -12,10 +12,10 @@ A keyboard shortcut is a character sequence that saves you from having to use th
 
 > **Note**\
 > When a edit field has the focus (including the Comments fields) `<Ctrl+C>`, `<Ctrl+V>` and `<Ctrl+X>` will operate on the edit field not the application as a whole.
->
+
 > **Note**\
 > The following shortcut combinations have been reserved by the application itself:
-
+>
 > 
 > |Shortcut                | Purpose     |
 > |  --- | --- |
