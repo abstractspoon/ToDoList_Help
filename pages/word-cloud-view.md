@@ -55,7 +55,7 @@ Selects the word and updates the 'Task Matches List' to show those tasks contain
 Same as single-clicking.
 
 **Right-clicking a word**\
-Right-clicking a words displays the following context menu:
+Right-clicking a word displays the following context menu:
 
 ![word-cloud-view-word-context-menu](/ToDoList_Help/images/screenshots/word-cloud-view-word-context-menu.png)
 

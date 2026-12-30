@@ -16,10 +16,10 @@ Supports auto-recognition of heperlinks.
 
 The context menu provides access to all available commands for [Simple Text Comments](simple-text-comments).
 
+![simple-text-comments-context-menu](/ToDoList_Help/images/screenshots/simple-text-comments-context-menu.png)
+
 > **Note**\
 > Detailed descriptions of the most common word-processing features have been omitted.
-
-![simple-text-comments-context-menu](/ToDoList_Help/images/screenshots/simple-text-comments-context-menu.png)
 
 **Find...**\
 Opens the [Find in Comments Dialog](simple-text-comments-find-dialog).
@@ -43,12 +43,12 @@ To insert an image (or other file) into the Simple Text comment area you have a 
 * 'Drag and Drop' the file(s) from Windows Explorer.
 * Right-click and select 'Insert File Link' from the popup menu.
 
-> **Note**\
-> For security reasons it is not possible to embed executable files.
-
 In all cases, this will result in a URL link to the chosen file(s), unlike the [Rich Text Comments](rich-text-comments) which allows files and images to be embedded alongside the text content.
 
 `<Ctrl>` + Clicking the URL will open the file/image from its original file location.
+
+> **Note**\
+> For security reasons it is not possible to embed executable files.
 
 -----
 

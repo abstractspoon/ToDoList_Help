@@ -60,7 +60,7 @@ Indicates how many more custom attributes can be created before the limit is rea
 Specifies a text value with which to uniquely identify he custom attribute, both within the application code and when referencing custom attributes in [User Defined-Tools](user-defined-tools).
 
 > **Note**\
-> The field remains editable until the dialog is closed for the first time, after which the field becomes read-only.
+> This field remains editable until the dialog is closed for the first time, after which the field becomes read-only.
 
 * **Data Type** <a id="data-type"/>\
 Specifies one of the following types:

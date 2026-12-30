@@ -15,7 +15,6 @@ A keyboard shortcut is a character sequence that saves you from having to use th
 
 > **Note**\
 > The following shortcut combinations have been reserved by the application itself:
->
 > 
 > |Shortcut                | Purpose     |
 > |  --- | --- |

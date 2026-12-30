@@ -20,10 +20,10 @@ This comments type presents as an advanced text editor, and stores comments as r
 
 ### Toolbar
 
+![html-comments-toolbar-parts](/ToDoList_Help/images/screenshots/html-comments-toolbar-parts.png)
 > **Note**\
 > Detailed descriptions of the most common word-processing features have been omitted.
 
-![html-comments-toolbar-parts](/ToDoList_Help/images/screenshots/html-comments-toolbar-parts.png)
 1. Inserts a horizontal line
 2. Opens the [Insert Table Dialog](html-comments-table-dialog).
 3. Opens the [Insert Image Dialog](html-comments-image-dialog).

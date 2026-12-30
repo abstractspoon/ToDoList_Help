@@ -10,7 +10,7 @@ Presents a vertically scrolling list of calendar months (beginning with the mont
 
 > **Note**\
 > When one of the months contains 'Today' (see Nov 23 above), that day is highlighted using the colour specified in the application [Font and Colour Preferences](user-interface-fonts-colours-prefs).
->
+
 > **Note**\
 > The bar's visibility is configured in the [Calendar Preferences](calendar-view-prefs-dialog).
 

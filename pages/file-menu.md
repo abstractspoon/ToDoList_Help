@@ -72,10 +72,10 @@ Provides access to external storage for your tasklists.
 **Encrypt Tasklist**\
 Enables/Disables encryption of the active tasklist.
 
+You are prompted to enter and verify a password. A password prompt displays whenever an encrypted tasklist is opened. Without entering a correct password, the tasklist will remain in the tab bar but cannot be accessed. Select the tab to get the password prompt.
+
 > **Note**\
 > This is the way to password-protect a tasklist. The tasklist is encrypted so that no one can see the data without the password, even if the file is opened with other tools.
-
-You are prompted to enter and verify a password. A password prompt displays whenever an encrypted tasklist is opened. Without entering a correct password, the tasklist will remain in the tab bar but cannot be accessed. Select the tab to get the password prompt.
 
 > **Note**\
 > Encryption occurs when you next save the tasklist, not at the point you provide your password.
@@ -123,7 +123,7 @@ Displays a sub-menu containing up to 16 most recently opened tasklists for easy 
 Opens the [Email Tasks Dialog](send-tasks-dialog) for sending selected tasks or an entire tasklist to an email recipient.
 
 > **Note**\
-> the tasklist must have been previously saved before it can be sent as an attachment.
+> The tasklist must have been previously saved before it can be sent as an attachment.
 
 -----
 

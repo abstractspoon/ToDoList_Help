@@ -11,7 +11,7 @@
 Reduces the size of your Preferences file (ToDoList.ini) by removing obsolete tasklist state information.
 
 > **Note**\
-> Having many tasklists and not performing an occasional clean-up could cause the Preferences file to grow to such a size that performance is affected.
+> Having many tasklists and not performing an occasional clean-up may cause the Preferences file to grow to such a size that performance is affected.
 
 -----
 

@@ -16,10 +16,10 @@ This comments type presents as an advanced text editor, and stores comments in [
 
 ### Toolbar
 
+![rich-text-comments-toolbar-parts](/ToDoList_Help/images/screenshots/rich-text-comments-toolbar-parts.png)
+
 > **Note**\
 > Detailed descriptions of the most common word-processing features have been omitted.
-
-![rich-text-comments-toolbar-parts](/ToDoList_Help/images/screenshots/rich-text-comments-toolbar-parts.png)
 
 1. Opens the [Insert Table Dialog](rich-text-comments-table-dialog).
 2. Changes the foreground colour of the currently selected text. Click the drop-arrow to change the colour.

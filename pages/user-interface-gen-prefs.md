@@ -56,7 +56,7 @@ This places an `X` button on individual tasklist and task view tabs to simplify 
 
 > **Note**\
 > You can also close tabs by middle-clicking on a tab.
->
+
 > **Note**\
 > If you disable this option then a single `X` button for closing the active tasklist is placed at the far right-end of the menu bar instead.
 

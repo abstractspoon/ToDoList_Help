@@ -8,7 +8,6 @@
 
 Provides access to all available commands for [Rich Text Comments](rich-text-comments).
 
-
 > **Note**\
 > Detailed descriptions of the most common word-processing features have been omitted.
 

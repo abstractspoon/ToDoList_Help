@@ -15,8 +15,8 @@ The order in which colours are evaluated is:
 
 1. 'Completed' colour
 2. 'Reference' colour
-3. 'Overdue' colour
-4. 'Due Today' colour
+3. 'Due Today' colour
+4. 'Overdue' colour
 5. 'Started by 'now'' colour
 6. 'Started Today' colour
 7. 'Flagged' colour

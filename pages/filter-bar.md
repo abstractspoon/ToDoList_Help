@@ -10,7 +10,7 @@ The Filter Bar sits immediately below the Toolbar and offers the most convenient
 
 > **Note**\
 > Similar functionality is also offered using the [Filter Tasks Dialog](filter-tasks-dialog), though without access to Custom Attributes.
->
+
 > **Note**\
 > You can hide the Filter Bar by deselecting '[View Menu](view-menu) > Bar Visibility > Filter Bar'.
 

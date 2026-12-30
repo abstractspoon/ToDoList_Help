@@ -131,9 +131,10 @@ ul.link:last-child {
 }
 
 blockquote {
-  border-left: 1px solid var(--clr-splitter-blockquote-and-section);
-  margin-left: 30px;
-  padding: 0 0 0 20px;
+ /* border: 1px solid var(--clr-text);*/
+  border: 1px solid #888888;
+  margin: 20px 80px 20px 30px;
+  padding: 10px 20px 0px 20px;
 }
 
 code, pre {

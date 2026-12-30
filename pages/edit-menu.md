@@ -44,10 +44,10 @@ Initiates in-place editing of the task title.
 
 > **Note**\
 > This can also be accomplished by:
-
-* Pressing \<F2\>
-* Single-clicking on the task title text of an already selected task.
-* Double-clicking on a none-parent task
+>
+> * Pressing \<F2\>
+> * Single-clicking on the task title text of an already selected task.
+> * Double-clicking on a none-parent task
 
 > **Note**\
 > This operation is disabled if more than one task is selected.
@@ -175,7 +175,7 @@ Deletes the currently selected task(s).
 
 > **Note**\
 > You will be prompted to confirm the deletion unless you have disabled this feature in the preferences.
->
+
 > **Note**\
 > If the selected task has subtasks, these will also be deleted.
 

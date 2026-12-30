@@ -48,7 +48,7 @@ Imports the tasks into the active tasklist at one of the following locations:
 * Top of tasklist
 
 > **Note**\
-> The imported task receive new task IDs regardless of their similarity to existing tasks.
+> The imported tasks receive new task IDs regardless of their similarity to existing tasks.
 
 **Merge into active tasklist**\
 Merges the imported tasks into the active tasklist.
