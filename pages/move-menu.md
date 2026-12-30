@@ -25,7 +25,7 @@ Immediately scrolls the selected task into view.
 **Navigate Back**\
 ToDoList keeps a history of the various task selections you have made, similar in concept to the Back/Forward history in your browser. This option takes you to the previous selection in the list (similar to 'Back' in your browser).
 
-> **Note**
+> **Note**\
 > if you move to a previous selection and then explicitly change the selection by clicking on a task in the tasklist, 'Forward' items are cleared (just as in your browser).
 
 **Navigate Forward**\
@@ -60,7 +60,7 @@ Locates and highlights all tasks which have the currently selected task as a dep
 **Select Previous Top Level Task**\
 Moves the selection to the previous top level task in the task list.
 
-> **Note**
+> **Note**\
 > if the selection is on a sub-task, then the selection will first move to that sub-task's top level parent.
 
 **Select Next Top Level Task**\
@@ -95,7 +95,7 @@ Moves the active tasklist tab one place to the right, unless it is already in th
 **Order Tabs by Name**\
 Orders the tasklist tabs alphabetically.
 
-> **Note**
+> **Note**\
 > You can choose to have ToDoList always keep the tabs in alphabetic order via the preferences.
 
 -----

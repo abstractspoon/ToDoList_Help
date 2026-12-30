@@ -9,7 +9,7 @@
 
 Creates dependencies between the selected task and one or more others.
 
-> **Note**
+> **Note**\
 > A dependency prevents one task from being completed before its dependency task has been completed.
 
 -----

@@ -17,10 +17,10 @@ Opens when <ins>text content<ins> from the Windows Clipboard is pasted into the 
 
 See [Import Tasks Dialog](import-tasks-dialog) for more information:
 
-> **Note**
+> **Note**\
 > The 'File' field is disabled to simplify the process.
 
-> **Note**
+> **Note**\
 > Microsoft Outlook is not supported when importing from the Windows Clipboard.
 
 -----

@@ -45,16 +45,16 @@ This plugin is based on the excellent work of Frederic Rezeau, Matt Gullett, and
 **Dragging the ends of a task**\
 Dragging the ends will adjust the task's start or due date, effectively changing its duration.
 
-> **Note**
+> **Note**\
 > A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
 
 **Dragging the middle of a task**\
 Dragging a task anywhere other than its ends will move the entire task without changing its duration.
 
-> **Note**
+> **Note**\
 > A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
 
-> **Note**
+> **Note**\
 > A task can also be dragged vertically to another week (row).
 
 **Single-clicking a cell's ![drop](/ToDoList_Help/images/icons/drop.png) (overflow) button**\

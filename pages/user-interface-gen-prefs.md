@@ -42,7 +42,7 @@ Use this to trim unwanted menu commands off the menu.
 **Move the input focus to the tasklist when the [Enter] is pressed**\
 Wherever the focus is, this option will move the focus back to the tasklist when the `<Enter>` key is pressed.
 
-> **Note**
+> **Note**\
 > This behaviour is not enabled on the [Comments](task-comments) field because the usual intent then is to create a new line.
 
 **Use the following colour theme**\
@@ -54,10 +54,10 @@ ToDoList comes with a 100 built-in icons with which to tag your tasks. Enable th
 **Show close buttons on tabs**\
 This places an `X` button on individual tasklist and task view tabs to simplify their closing.
 
-> **Note**
+> **Note**\
 > You can also close tabs by middle-clicking on a tab.
 >
-> **Note**
+> **Note**\
 > If you disable this option then a single `X` button for closing the active tasklist is placed at the far right-end of the menu bar instead.
 
 -----
@@ -97,7 +97,7 @@ Search all of a task's text-type attributes including its title and comments, bu
 **Always sort completed tasks below other tasks**\
 This is handy if you want to collate all the completed tasks at the bottom of the parent task whilst sorting the rest by whatever field you have selected.
 
-> **Note**
+> **Note**\
 > This option does not apply to 'Unsorted'.
 
 **Automatically resort after editing**\

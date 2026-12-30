@@ -51,7 +51,7 @@ ToDoList is Free and Open Source Software ([FOSS](free-open-source-software)). B
 **Uninstall**\
 If you find you no longer have a use for the software, this options will delete the 'installation' folder including all contained files and sub-folders. If you are using the Windows Registry for your preferences then these will be removed also.
 
-> **Note**
+> **Note**\
 > Your tasklists, configuration files, backups, and time logs will also be deleted unless they are located **outside of the [application folder](file-folders)**.
 
 -----

@@ -38,7 +38,7 @@ Opens the [Analyse Logged Time Dialog](analyse-logged-time-dialog) to post-proce
 **View Task Log File**\
 Opens the log file for the active tasklist in the application registered in Windows to handle CSV files.
 
-> **Note**
+> **Note**\
 > If the registered application is Microsoft Excel, it is essential to close Excel before attempting to track the time on any other tasks because Excel places a lock on its files.
 
 -----
@@ -95,7 +95,7 @@ Enables or disables discrete logging to a CSV file for the purposes of debugging
 **View Debug Log File**\
 Opens the CSV log file in whichever application has been registered in Windows to handle CSV files.
 
-> **Note**
+> **Note**\
 > If the registered application is Microsoft Excel, it is essential to close Excel before attempting to track the time on any other tasks because Excel places a lock on its files.
 
 -----
@@ -106,10 +106,10 @@ When The software developers determine that a reported problem might only be inv
 **Anonymise Task Log File**\
 Likewise when the reported problem appears to be caused by issues within your Time Spent log files.
 
-> **Note**
+> **Note**\
 > The process of anonymisation is not reversible and the developer will not be able to see your data.
 
-> **Note**
+> **Note**\
 > You are under no obligation to provide your private data, encrypted or not, but it may hamper resolution if you do not!
 
 -----

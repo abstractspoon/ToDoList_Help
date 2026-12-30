@@ -59,7 +59,7 @@ Indicates how many more custom attributes can be created before the limit is rea
 * **Unique ID**\
 Specifies a text value with which to uniquely identify he custom attribute, both within the application code and when referencing custom attributes in [User Defined-Tools](user-defined-tools).
 
-> **Note**
+> **Note**\
 > The field remains editable until the dialog is closed for the first time, after which the field becomes read-only.
 
 * **Data Type** <a id="data-type"/>\
@@ -94,13 +94,13 @@ Specifies one of the following styles:
   * [Dynamic Data, Single Selection](custom-attributes#dynamic-single)
   * [Dynamic Data, Multi-Selection](custom-attributes#dynamic-multi)
  
-> **Note**
+> **Note**\
 > Only the following data types can be defined as lists: [Decimal](custom-attributes#decimal), [Fraction](custom-attributes#fraction), [Integer](custom-attributes#integer), and [Text](custom-attributes#text).
 
 * **Default Data** <a id="default-data"/>\
 Specifies a list of default values, delimited by `<Enter>`, with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).
 
-> **Note**
+> **Note**\
 > For 'Fixed Data' lists this is the only way to populate the list. 
 
 * **Calculation Type** <a id="calc-type"/> [(more information)](custom-attributes#calculations)

@@ -8,10 +8,10 @@
 
 Edits all the time blocks within a series.
 
-> **Note**
+> **Note**\
 > Use the adjacent checkboxes to control which edits should be applied.
 
-> **Note**
+> **Note**\
 > This will overwrite any manual (drag) edits.
 
 -----

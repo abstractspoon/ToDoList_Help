@@ -15,7 +15,7 @@ A User-Defined Tool (UDT) is a template which specifies a tool (application, scr
 
 ### Creating a UDT
 
-> **Note**
+> **Note**\
 > For detailed information on configuring a UDT see ([Menu Bar > Tools Menu > Preferences > User Defined Tools](user-defined-tools-prefs).
 
 The goal is to create a command template that can be populated with data at run-time, and then executed from the DOS prompt. It would look something like this:

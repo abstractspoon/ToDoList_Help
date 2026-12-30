@@ -79,7 +79,7 @@ When checked, a time period from 1 to 60 minutes can be selected, after which To
 **Display reminders using 'Stickies' (by Zhorn Software)**\
 On checking this option, specify the path to the executable which can be obtained [here](http://www.zhornsoftware.co.uk/stickies/).
 
-> **Note**
+> **Note**\
 > When installing Stickies be sure to untick the option 'to run Stickies after installation', otherwise you will need to 'kill' the running instance of 'Stickies' once the installation has completed because it will have the wrong privileges.
 
 -----

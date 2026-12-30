@@ -15,7 +15,7 @@ Provides options for configuring [Rich Text Comments](rich-text-comments).
 **Use Microsoft Word for content format conversions**\
 Use MS Word for converting comments to HTML instead of the built-in converters. Disabled if MS Word is not installed.
 
-> **Note**
+> **Note**\
 > MS Word is required for handling tables.
 
 **File Linking**\

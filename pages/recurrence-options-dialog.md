@@ -102,7 +102,7 @@ This is the default. The existing task is reverted to an incomplete state:\
     * Status is set to its default state
     * Comments are cleared if **Preserve Comments** is not set
 
-> **Note**
+> **Note**\
 > If the task is a parent then its subtasks are also reverted to an incomplete state.
 
 * **Create a new task**\

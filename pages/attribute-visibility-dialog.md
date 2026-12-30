@@ -10,7 +10,7 @@
 
 Specifies which task attributes should be displayed in the [Task Tree](tree-view), [List View](list-view), [Filter Bar](filter-bar), and [Attribute Editor](ui-attrib-editor).
 
-> **Note**
+> **Note**\
 > You can also access this dialog by right-clicking the column header in the Task Tree or List View.
 
 -----
@@ -25,7 +25,7 @@ The relevant task attribute.
 * **Column Visibility Column**\
 Displays the corresponding column in the [Task Tree](tree-view) and [List View](list-view).
 
-> **Note**
+> **Note**\
 > Other Task Views may control their own column visibility.
 
 * **Edit Field Visibility Column**\
@@ -48,13 +48,13 @@ Click this button to turn off visibility for every attribute.
 * **Always show all available fields**\
 This option will display all edit and filter bar fields regardless of which columns 'rows' are ticked.
 
-> **Note**
+> **Note**\
 > The edit and filter bar 'columns' are disabled in this option.
 
 * **Show fields whose corresponding column is visible**\
 This option results in the display of only those edit and filter bar fields whose corresponding column 'row' is ticked.
 
-> **Note**
+> **Note**\
 > The edit and filter bar 'columns' are disabled in this option.
 
 * **Control each field individually**\

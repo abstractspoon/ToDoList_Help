@@ -2,7 +2,7 @@
 
 ([Menu Bar > Tools > Preferences](preferences-dialog) > User Interface > Column/Attribute Visibility)
 
-> **Note**
+> **Note**\
 > These settings only apply to tasklists that have \<u\>not been previously opened\</u\>.
 
 For open tasklists use the [Attribute Visibility Dialog](attribute-visibility-dialog).
@@ -26,7 +26,7 @@ The relevant task attribute.
 * **Column Visibility Column**\
 Displays the corresponding column in the [Task Tree](tree-view) and [List View](list-view).
 
-> **Note**
+> **Note**\
 > Other Task Views may control their own column visibility.
 
 * **Edit Field Visibility Column**\
@@ -40,13 +40,13 @@ Displays the corresponding attribute field in the [Filter Bar](filter-bar).
 * **Always show all available fields**\
 This option will display all edit and filter bar fields regardless of which columns 'rows' are ticked.
 
-> **Note**
+> **Note**\
 > The edit and filter bar 'columns' are disabled in this option.
 
 * **Show fields whose corresponding column is visible**\
 This option results in the display of only those edit and filter bar fields whose corresponding column 'row' is ticked.
 
-> **Note**
+> **Note**\
 > The edit and filter bar 'columns' are disabled in this option.
 
 * **Control each field individually**\

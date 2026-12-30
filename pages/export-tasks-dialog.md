@@ -40,7 +40,7 @@ Select from any of the following formats\
 * **File**\
 Exports to the specified file path. 
 
-> **Note**
+> **Note**\
 > When exporting multiple tasklists to separate files, this will change to a folder selector.
 
 * **Windows Clipboard**\

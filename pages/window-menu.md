@@ -17,7 +17,7 @@ Provides access to all currently open tasklists.
 **Close All**\
 Closes all the open tasklists, prompting you to save any edits as required.
 
-> **Note**
+> **Note**\
 > If you have disabled 'prompting to save' then your edits will be saved automatically.
 
 -----
@@ -25,7 +25,7 @@ Closes all the open tasklists, prompting you to save any edits as required.
 **Window List**\
 Lists all open tasklists allowing easy keyboard switching.
 
-> **Note**
+> **Note**\
 > The active tasklist is marked with a tick.
 
 -----

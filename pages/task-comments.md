@@ -14,10 +14,10 @@ The following types are currently available:
 * [Simple Text](simple-text-comments)
 * [Spreadsheet](spreadsheet-comments)
 
-> **Note**
+> **Note**\
 > Changing the comments type when content already exists will result in all formatting being lost.
 
-> **Note**
+> **Note**\
 > You can specify a default comments type for new tasks in the [Preferences](task-defaults-prefs).
 
 -----

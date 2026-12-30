@@ -14,7 +14,7 @@ Does not support:
 * Editing task attributes, directly or indirectly.
 * Changing the task hierarchy.
 
-> **Note**
+> **Note**\
 > This view does not support undo; all edits are immediately written to the log file. Take Care.
 
 
@@ -49,7 +49,7 @@ Dragging the ends will adjust the entry's start or end time, and change its dura
 **Dragging the middle of a log entry**\
 Dragging an entry anywhere other than its ends will move the entire entry without changing its duration.\
  
-> **Note**
+> **Note**\
 > An entry can also be dragged horizontally to another day (column).
 
 **Double-clicking a log entry**\

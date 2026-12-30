@@ -8,13 +8,13 @@
 
 Configures various task attribute calculations offered by the core application.
 
-> **Note**
+> **Note**\
 > The use of the word 'Calculation' here should not be confused with the 'Custom Attributes > Calculation' data type. They are wholly distinct concepts.
 
-> **Note**
+> **Note**\
 > Calculated values are typically rendered in a lighter colour to distinguish them from user-assigned data values.
 
-> **Note**
+> **Note**\
 > Enabling some of these preferences will disable the corresponding 'Attribute Editor' fields and show a 'Calculated' tooltip.
 
 -----
@@ -26,7 +26,7 @@ Configures various task attribute calculations offered by the core application.
 **Include 'Task Reference' values in calculations**\
 Whether or not a calculation (eg. Parent cost) should include the values of subtasks which are also references.
 
-> **Note**
+> **Note**\
 > It's possible for tasks to contain references to themselves as subtasks, in which case such contributions would always be omitted.
 
 **Display a task's 'Last Modified' date as the latest of its and all its subtasks' last modified dates**\

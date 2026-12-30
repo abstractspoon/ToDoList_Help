@@ -18,7 +18,7 @@ Configures actions to be taken after certain file operations.
 **Notify me if the tasklist is read-only**\
 This will pop up a message box so that you are fully aware that the file is not editable. 
 
-> **Note**
+> **Note**\
 > The readonly status is also shown in the title bar.
 
 **Notify me of all tasks due (and overdue)**\
@@ -36,7 +36,7 @@ You have the same options to see due tasks [when switching tasklists](#when-swit
 **Archive completed tasks**\
 This will archive completed tasks to a separate task list based on the settings immediately below.
 
-> **Note**
+> **Note**\
 > You can also manually archive tasks from menu > Tools.
 
 **Refresh my active 'Find Tasks' search**\
@@ -124,7 +124,7 @@ Under the folder control you have options to provide more information about the 
 **Keep 'x' most recent backups**\
 This allows you to control how many backups you want to keep  of each tasklist. When this limit is reached ToDoList deletes the oldest backup to make space.
 
-> **Note**
+> **Note**\
 > Task time logs are also backed up at the same time.
 
 -----

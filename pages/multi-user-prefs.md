@@ -48,7 +48,7 @@ If you try to check out a file but are unsuccessful, then you can have ToDoList 
 **Check in tasklists when I close them**\
 To allow others to edit shared tasklists whilst you're not working on them, this option ensures that tasklists are checked in when you close them.
 
-> **Note**
+> **Note**\
 > You can also use this option to prevent others from editing your tasklists, whilst still allowing them to view them.
 
 **Check in tasklists if no changes have been made for more than 'n' minutes**\

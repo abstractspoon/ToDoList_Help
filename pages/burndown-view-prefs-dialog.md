@@ -18,7 +18,7 @@ Shows values corresponding to `<none>`, `<nobody>`, or empty text values, in the
 * **Graph Colours**\
 Displays all the available graphs and their current colour schemes. Click the ![ellipsis](/ToDoList_Help/images/buttons/ellipsis.png) button for a cell to change its colour.
 
-> **Note**
+> **Note**\
 > The columns have no specific meaning beyond their association with a particular graph.
 
 -----

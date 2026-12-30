@@ -8,7 +8,7 @@
 
 The Menu Bar (aka Main Menu) stretches the full width of the application window, immediately below the title bar, and provides access to every command that the core application supports.
 
-> **Note**
+> **Note**\
 > The Menu Bar cannot be hidden, ensuring that you always have access to it.
 
 -----
@@ -26,10 +26,10 @@ The Menu Bar (aka Main Menu) stretches the full width of the application window,
 * [Window](window-menu)
 * [Help](help-menu)
 
-> **Note**
+> **Note**\
 > At the far right of the menu bar is an icon displaying the currently active UI language. Clicking this icon will display the [Language Selection Dialog](language-selection-dialog) for changing the language.
 
-> **Note**
+> **Note**\
 > Changing the UI language requires ToDoList to be restarted.
 
 -----

@@ -10,7 +10,7 @@
 
 This comments type presents as a spreadsheet, and stores comments in XML.
 
-> **Note**
+> **Note**\
 > The spreadsheet functionality builds on the [Community Edition of ReoGrid](https://github.com/unvell/ReoGrid), a 3rd-party component.
 
 -----

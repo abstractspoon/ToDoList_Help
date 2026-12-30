@@ -10,7 +10,7 @@
 
 Provides access to all task editing commands.
 
-> **Note**
+> **Note**\
 > All task-editing actions can be applied to multiply-selected tasks unless noted otherwise.
 
 -----
@@ -20,7 +20,7 @@ Provides access to all task editing commands.
 **Undo**\
 Undoes the last task-editing action.
 
-> **Note**
+> **Note**\
 > If the focus is on an edit control then the last text change is undone.
 
 **Redo**\
@@ -42,14 +42,14 @@ Clears any existing colour applied to active tasklist's tab.
 **Edit Task Title**\
 Initiates in-place editing of the task title.
 
-> **Note**
+> **Note**\
 > This can also be accomplished by:
 
 * Pressing \<F2\>
 * Single-clicking on the task title text of an already selected task.
 * Double-clicking on a none-parent task
 
-> **Note**
+> **Note**\
 > This operation is disabled if more than one task is selected.
 
 -----
@@ -82,7 +82,7 @@ Inserts only the current time (formatted according to your regional settings in 
 **Insert Date and Time**\
 Inserts both the current date and time (formatted according to your regional settings in Control Panel).
 
-> **Note**
+> **Note**\
 > These operations are disabled when the focus is neither on a edit control, nor on the Comments field.
 
 -----
@@ -96,7 +96,7 @@ Runs the [Spell Checker](spell-check-dialog) on the selected task's title text.
 * **Task Comments**\
 Runs the [Spell Checker](spell-check-dialog) on the selected task's comment text.
 
-> **Note**
+> **Note**\
 > This is currently only supported by [Simple Text Comments](simple-text-comments) and [Rich Text Comments](rich-text-comments)
 
 * **Active Tasklist**\
@@ -110,7 +110,7 @@ Copies the selected task to the Windows clipboard and then deletes it from the t
 **Copy**\
 Copies the selected task to the Windows clipboard.
 
-> **Note**
+> **Note**\
 > the titles of the selected tasks are also copied to the Windows clipboard, separated by new lines.
 
 **Copy As**\
@@ -125,7 +125,7 @@ Copies the selected task to the Windows Clipboard(s) in HTML.
 * **Task Link**\
 Copies the selected task to the Windows clipboard in the format `tdl://<task ID>`, for pasting into another task's File Link field or Comments field **within the same tasklist** to link back to the original task. 
 
-> **Note**
+> **Note**\
 > Following task links in the comments field requires the CTRL key to be pressed when you click.
 
 * **Task Link (full)**\
@@ -134,13 +134,13 @@ Copies the selected task to the Windows clipboard in the format `tdl://<tasklist
 * **Task Dependency**\
 Copies the selected task ID to the Windows clipboard for pasting into the [Attribute Editor](ui-attrib-editor) > Dependency field, to create a dependency **within the same tasklist**. 
 
-> **Note**
+> **Note**\
 > This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
 
 * **Task Dependency (full)**\
 Copies the selected task to the Windows clipboard in the format `tdl://\<tasklist\>?<task ID>` for creating dependencies on a tasks **in another tasklist**. 
 
-> **Note**
+> **Note**\
 > This method has largely been superceded by the [Task Dependencies Dialog](task-dependency-dialog).
 
 * **Task Path**\
@@ -154,10 +154,10 @@ Pastes the tasks or text currently on the Windows Clipboard as subtasks of the c
 **Paste Below Selected Task**\
 Pastes the tasks or text currently on the Windows Clipboard as siblings beneath the currently selected task. Pasting text will open the [Import Tasks from Windows Clipboard Dialog](paste-import-dialog).
 
-> **Note**
+> **Note**\
 > When copying and pasting tasks, the time estimates and actual time spent are also pasted, which may be undesirable. To change values for the pasted tasks, select the pasted tasks and then change their values in the appropriate edit field - all selected tasks will be equally affected.
 
-> **Note**
+> **Note**\
 > Copy/Paste does not affect time logged to the tasklist's related .csv file. That seems obvious of course, but given the above where time spent is duplicated on paste, it's important to recognize that after a paste the time logged in the CSV file will not be in balance with the .tdl file.
 
 **Paste as Reference**\
@@ -173,16 +173,16 @@ Pastes the attributes of the last individually copied task onto the currently se
 **Delete Selected Task**\
 Deletes the currently selected task(s).
 
-> **Note**
+> **Note**\
 > You will be prompted to confirm the deletion unless you have disabled this feature in the preferences.
 >
-> **Note**
+> **Note**\
 > If the selected task has subtasks, these will also be deleted.
 
 **Delete All Tasks**\
 Deletes **all** the tasks in the active task list, not just filtered/visible tasks.
 
-> **Note**
+> **Note**\
 > You will be prompted to confirm the deletion unless you have disabled this feature in the preferences.
 
 -----

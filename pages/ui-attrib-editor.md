@@ -38,7 +38,7 @@ Fields are typically edited by double-clicking the text portion, or single-click
 
 Displays all available attributes and the fields to edit them.
 
-> **Note**
+> **Note**\
 > Read-only fields are shown in dark gray text on a light gray background. Hovering the mouse over a read-only field should produce an explanatory tooltip.
 
 See [Task Attributes](task-attributes) for individual attribute descriptions.
