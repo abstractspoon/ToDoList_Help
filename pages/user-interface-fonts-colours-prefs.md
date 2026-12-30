@@ -92,7 +92,9 @@ Specifies that all tasks should use the default Windows text colour, except for 
 Specify a colour to use for all tasks which have already been started.
 
 **'Started Today' task colour**\
-Specify a colour to distinguish between tasks that are specifically started 'today' and tasks that have already started.
+Specify a colour to distinguish between tasks that are specifically started 'today' and tasks that have already started.\
+\
+**Note**: This colour applies to the whole of 'today', even before a task's start time has occured.
 
 **'Due' task colour**\
 Specify a colour to use for all due and overdue tasks.
@@ -100,7 +102,9 @@ Specify a colour to use for all due and overdue tasks.
 **Note**: this colour will override the task colouring specified above
 
 **'Due Today' task colour**\
-Specify a colour to distinguish between tasks that are due 'today' and tasks that are overdue (due yesterday and before).
+Specify a colour to distinguish between tasks that are due 'today' and tasks that are overdue (due yesterday and before).\
+\
+**Note**: This colour applies to the whole of 'today', even after a task's due time has occured.
 
 **Completed task colour**\
 Specify a colour to use for completed tasks.
