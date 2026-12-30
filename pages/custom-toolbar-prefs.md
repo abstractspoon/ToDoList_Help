@@ -39,7 +39,8 @@ Duplicates the row containing the selected cell.
 Deletes the row containing the selected cell.
 
 
-> **Note**: Pressing the `<Delete>` key when the menu item cell is selected will remove the whole row.\
+> **Note**: Pressing the `<Delete>` key when the menu item cell is selected will remove the whole row.
+>
 > **Note**: Pressing the `<Delete>` key when the image cell is selected will just clear the image.
 
 

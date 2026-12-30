@@ -83,7 +83,8 @@ Displays the standard open file dialog for you to associate a file with the sele
 **Open Task File Link**\
 Displays/Runs the file or URL associated with a task.\
 
-> **Note**: While more than one file link can be associated with a task, this option currently only allows the first link/file to be opened. \
+> **Note**: While more than one file link can be associated with a task, this option currently only allows the first link/file to be opened. 
+>
 > **Note**: this option is disabled if no file is referenced, or it displays the path of the referenced file.
 
 -----

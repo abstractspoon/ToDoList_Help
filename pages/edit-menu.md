@@ -161,7 +161,8 @@ Pastes the attributes of the last individually copied task onto the currently se
 **Delete Selected Task**\
 Deletes the currently selected task(s).
 
-> **Note**: You will be prompted to confirm the deletion unless you have disabled this feature in the preferences.\
+> **Note**: You will be prompted to confirm the deletion unless you have disabled this feature in the preferences.
+>
 > **Note**: If the selected task has subtasks, these will also be deleted.
 
 **Delete All Tasks**\
