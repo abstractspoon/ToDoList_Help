@@ -25,14 +25,14 @@ Opens an existing tasklist, which may exist on a removeable drive (floppy, zip),
 **Reload Tasklist**\
 Allows you to reload the active tasklist should it have been changed outside of ToDoList either by you or by someone else.
 
-**Note**: If you have made changes to the tasklist you will be asked to confirm that you wish the changes to be overwritten.
+> **Note**: If you have made changes to the tasklist you will be asked to confirm that you wish the changes to be overwritten.
 
 -----
 
 **Open Archive**\
 Each tasklist may have a corresponding archive file where completed tasks are moved to periodically (see Tools > Archive Completed Tasks). Occasionally you may need to restore an archived task or need to look in the archive file to report on what tasks were completed. This option allows easy access.
 
-**Note**: you could also open the archive via **File > Open Tasklist**.
+> **Note**: you could also open the archive via **File > Open Tasklist**.
 
 -----
 
@@ -50,7 +50,7 @@ Saves all the open tasklists which have modifications.
 **Save Tasklist View to Image...**\
 Saves the active view to a PNG file.
 
-**Note**: If the view has scrollbars, then these are 'unrolled' both vertically and horizontally so that the saved image appears as if the view had been resized to eliminate the scrollbars.
+> **Note**: If the view has scrollbars, then these are 'unrolled' both vertically and horizontally so that the saved image appears as if the view had been resized to eliminate the scrollbars.
 
 -----
 
@@ -69,11 +69,11 @@ Provides access to external storage for your tasklists.
 **Encrypt Tasklist**\
 Enables/Disables encryption of the active tasklist.
 
-**Note**: This is the way to password-protect a tasklist. The tasklist is encrypted so that no one can see the data without the password, even if the file is opened with other tools.
+> **Note**: This is the way to password-protect a tasklist. The tasklist is encrypted so that no one can see the data without the password, even if the file is opened with other tools.
 
 You are prompted to enter and verify a password. A password prompt displays whenever an encrypted tasklist is opened. Without entering a correct password, the tasklist will remain in the tab bar but cannot be accessed. Select the tab to get the password prompt.
 
-**Note**: Encryption occurs when you next save the tasklist, not at the point you provide your password.
+> **Note**: Encryption occurs when you next save the tasklist, not at the point you provide your password.
 
 When a tasklist is encrypted, a checkmark will be displayed next to the **Encrypt Tasklist** file item. Selecting this option again will allow you to turn off encryption after you have and entered the correct password.
 
@@ -109,14 +109,14 @@ Closes all open tasklists, prompting you to save any changes as necessary.
 **Recent Tasklists**\
 Displays a sub-menu containing up to 16 most recently opened tasklists for easy access.
 
-**Note**: you can disable this feature in [Preferences](general-prefs). (See "Keep track of most recently used (MRU) tasklists")
+> **Note**: you can disable this feature in [Preferences](general-prefs). (See "Keep track of most recently used (MRU) tasklists")
 
 -----
 
 **Email Tasks**\
 Opens the [Email Tasks Dialog](send-tasks-dialog) for sending selected tasks or an entire tasklist to an email recipient.
 
-**Note**: the tasklist must have been previously saved before it can be sent as an attachment.
+> **Note**: the tasklist must have been previously saved before it can be sent as an attachment.
 
 -----
 

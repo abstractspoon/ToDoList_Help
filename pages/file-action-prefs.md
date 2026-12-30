@@ -16,7 +16,9 @@ Configures actions to be taken after certain file operations.
 ![file-actions-loading-prefs](/ToDoList_Help/images/screenshots/file-actions-loading-prefs.png)
 
 **Notify me if the tasklist is read-only**\
-This will pop up a message box so that you are fully aware that the file is not editable. (**Note**: the readonly status will also be displayed in the title bar.)
+This will pop up a message box so that you are fully aware that the file is not editable. 
+
+> **Note**: the readonly status will also be displayed in the title bar.
 
 **Notify me of all tasks due (and overdue)**\
 This will display a formatted list of all tasks and sub-tasks that are due on or before a variety of date options. It's useful for project management to ensure tasks get attention if they are due:
@@ -31,7 +33,9 @@ This will display a formatted list of all tasks and sub-tasks that are due on or
 You have the same options to see due tasks [when switching tasklists](#when-switching-tasklists).
 
 **Archive completed tasks**\
-This will archive completed tasks to a separate task list based on the settings immediately below.**Note**: you can also manually archive tasks from menu > Tools.
+This will archive completed tasks to a separate task list based on the settings immediately below.
+
+> **Note**: you can also manually archive tasks from menu > Tools.
 
 **Refresh my active 'Find Tasks' search**\
 If you keep the Find Tasks dialog open all the time then ToDoList can update the search results whenever you open a new tasklist.
@@ -118,7 +122,7 @@ Under the folder control you have options to provide more information about the 
 **Keep 'x' most recent backups**\
 This allows you to control how many backups you want to keep  of each tasklist. When this limit is reached ToDoList deletes the oldest backup to make space.
 
-**Note**: Task time logs are also backed up at the same time.
+> **Note**: Task time logs are also backed up at the same time.
 
 -----
 

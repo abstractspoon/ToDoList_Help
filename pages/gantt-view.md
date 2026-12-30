@@ -44,7 +44,7 @@ Does not support:
 8. Opens this page.
 9. Restricts the data range by dragging the end markers. If the range has been reduced, the highlighted portion can be dragged to move the entire range. Double-clicking the highlighted part will reset the range.
 
-**Note**: Some large datasets may need their date range reduced (item 9.) before all scale options (item 1.) are available. This is due a limitation in Windows.
+> **Note**: Some large datasets may need their date range reduced (item 9.) before all scale options (item 1.) are available. This is due a limitation in Windows.
 
 -----
 
@@ -60,14 +60,14 @@ Does not support:
 Dragging the ends will adjust the task's start or due date, effectively changing its duration.
 
 
-**Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
+> **Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
 
 
 **Dragging the centre of a task**\
 Dragging a task anywhere other than its ends will move the entire task without changing its duration.
 
 
-**Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
+> **Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
 
 
 **Right-clicking on a task**\

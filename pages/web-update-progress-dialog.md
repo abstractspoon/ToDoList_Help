@@ -10,7 +10,7 @@
 
 Displays progress in the currently installed version to the latest.
 
-**Note**: Each step displays `<Done!>` after completion.
+> **Note**: Each step displays `<Done!>` after completion.
 
 -----
 
@@ -44,7 +44,7 @@ Opens this page.
 3. Displays a confirmation message
 4. Restarts ToDoList.
 
-**Note**: This button is disabled after the completion of step 3.
+> **Note**: This button is disabled after the completion of step 3.
 
 -----
 

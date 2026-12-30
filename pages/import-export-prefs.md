@@ -20,7 +20,7 @@ This is useful where parent tasks are effectively just containers for their subt
 **Provide a space below each task for notes**\
 Useful if you are going to print out your exported tasklists and then add notes eg in a meeting. 
 
-**Note**: Only applies to [Web Page](impexp-web-page) and [Plain Text](impexp-plain-text) exporters.
+> **Note**: Only applies to [Web Page](impexp-web-page) and [Plain Text](impexp-plain-text) exporters.
 
 -----
 
@@ -32,7 +32,7 @@ Specifies the default font for exporting task titles and attributes\
 * **Size**\
 Specifies the default font size for exporting task titles and attributes
 
-**Note**: Only applies to [Web Page](impexp-web-page) and [Report Builder](impexp-report) exporters.\
+> **Note**: Only applies to [Web Page](impexp-web-page) and [Report Builder](impexp-report) exporters.\
 
 -----
 
@@ -44,7 +44,7 @@ Specifies a single tab to indent subtasks at each level.\
 * **Use 'n' spaces for indenting**\
 specifies a number of spaces to indent subtasks at each level.
 
-**Note**: Only applies to the [Plain Text](impexp-plain-text) exporter.
+> **Note**: Only applies to the [Plain Text](impexp-plain-text) exporter.
 
 -----
 

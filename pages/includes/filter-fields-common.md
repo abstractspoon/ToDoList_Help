@@ -32,7 +32,7 @@ Lists all filters created from [Find Tasks Dialog](find-tasks-dialog#results) se
 **Title**\
 Matches any task having the specified text somewhere in its title. eg. Typing 'fix' would match with 'fix', 'suffix', 'fixed' and 'fixing'.
 
-**Note**: You can also have this text matched against a task's comments or indeed any text attribute via the [Filtering Preferences](/ToDoList_Help/pages/user-interface-gen-prefs).
+> **Note**: You can also have this text matched against a task's comments or indeed any text attribute via the [Filtering Preferences](/ToDoList_Help/pages/user-interface-gen-prefs).
 
 **Started/Due By**\
 Matches any task whose Start/Due Date falls *on or before* the specified date.
@@ -47,17 +47,17 @@ You can also specify a negative value here meaning 'previous' days.
 **Above Priority**\
 Matches any task whose Priority attribute *greater than or equal to* the specified value.
 
-**Note**: The exception is `<none>`, which specifically matches tasks with no assigned Priority.
+> **Note**: The exception is `<none>`, which specifically matches tasks with no assigned Priority.
 
 **Above Risk**\
 Matches any task whose Risk attribute if *greater than or equal to* the specified value.
 
-**Note**: The exception is `<none>`, which specifically matches tasks with no assigned Risk.
+> **Note**: The exception is `<none>`, which specifically matches tasks with no assigned Risk.
 
 **Allocated To**
 Matches any task whose 'Allocated To' matches any or all of the specified people.
 
-**Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
+> **Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
 **Allocated By**\
 Matches any task whose 'Allocated By' matches <ins>any</ins> of the specified people.
@@ -68,7 +68,7 @@ Matches any task whose 'Status' matches <ins>any</ins> of the specified values.
 **Category**\
 Matches any task whose 'Categories' match any or all of the specified values.
 
-**Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
+> **Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
 **Versions**\
 Matches any task whose 'Version' matches **any** of the specified values.
@@ -76,7 +76,7 @@ Matches any task whose 'Version' matches **any** of the specified values.
 **Tags**\
 Matches any task whose 'Tags' match one or all of the specified values.
 
-**Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
+> **Note**: See the [Options](#options) droplist for changing how multiple selected values are matched against tasks.
 
 **Options** <a id="options"/>\
 Provides options for fine-tuning the filter algorithms.
