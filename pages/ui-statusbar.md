@@ -21,7 +21,8 @@ Sits at the very bottom of the [Application Main Window](ui-main-window), and su
 7. The accumulated Cost for the selected tasks.
 8. The currently focused UI element.
 
-> **Note**: Hovering the mouse over any field will display a brief explanatory tooltip.
+> **Note**
+> Hovering the mouse over any field will display a brief explanatory tooltip.
 
 -----
 

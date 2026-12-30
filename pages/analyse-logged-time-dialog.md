@@ -25,7 +25,8 @@ The period start date if '\<specific dates\>' was chosen.
 * **Until**\
 The period end date if '\<specific dates\>' was chosen.
 
-> **Note**: The 'From/Until' fields will also reflect the predefined options albeit read-only.
+> **Note**
+> The 'From/Until' fields will also reflect the predefined options albeit read-only.
 
 **Breakdown**
 

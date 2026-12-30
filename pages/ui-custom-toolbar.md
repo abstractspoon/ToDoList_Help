@@ -6,7 +6,8 @@
 
 The Custom Toolbar sits to the right or below the [Main Toolbar](ui-toolbar) (depending on your screen width) and contains a configurable set of buttons for other common and frequently used menu commands.
 
-> **Note**: The custom toolbar can be hidden via the '[Menu Bar > View](view-menu) > Bar Visibility' menu.
+> **Note**
+> The custom toolbar can be hidden via the '[Menu Bar > View](view-menu) > Bar Visibility' menu.
 
 -----
 

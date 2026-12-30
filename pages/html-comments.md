@@ -10,15 +10,18 @@
 
 This comments type presents as an advanced text editor, and stores comments as raw HTML, which provides excellent support for tables, hyperlinks, and images.
 
-> **Note**: This also allows editing of the underlying raw HTML, should the editor fall short of requirements.
+> **Note**
+> This also allows editing of the underlying raw HTML, should the editor fall short of requirements.
 
-> **Note**: This plugin builds on the excellent [WinForms HTML Editor](https://github.com/Shadow-Cipher/msdn-code-gallery-community-s-z/tree/157b8a713d702e7e4b860a0b7cbc625340d00ad4/WinForms%20HTML%20Editor/[C%23]-WinForms%20HTML%20Editor) by Microsoft.
+> **Note**
+> This plugin builds on the excellent [WinForms HTML Editor](https://github.com/Shadow-Cipher/msdn-code-gallery-community-s-z/tree/157b8a713d702e7e4b860a0b7cbc625340d00ad4/WinForms%20HTML%20Editor/[C%23]-WinForms%20HTML%20Editor) by Microsoft.
 
 -----
 
 ### Toolbar
 
-> **Note**: Detailed descriptions of the most common word-processing features have been omitted.
+> **Note**
+> Detailed descriptions of the most common word-processing features have been omitted.
 
 ![html-comments-toolbar-parts](/ToDoList_Help/images/screenshots/html-comments-toolbar-parts.png)
 1. Inserts a horizontal line

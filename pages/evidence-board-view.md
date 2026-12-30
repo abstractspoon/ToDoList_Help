@@ -70,13 +70,15 @@ The additional information needed to maintain connections and task locations is 
 Dragging a task by its title or image will reposition the task, after which the 'board' will resize to accommodate the new position. This allows the 'board' to be enlarged by dragging tasks outside its border.
 
 
-> **Note**: Multiple tasks can be dragged by first selecting then with a selection box or by holding down the `<Ctrl>` key and clicking the tasks.
+> **Note**
+> Multiple tasks can be dragged by first selecting then with a selection box or by holding down the `<Ctrl>` key and clicking the tasks.
 
 
 **Dragging from the centre of a task**\
 Dragging the 'box' which appears when you mouse-over a task will begin the creation of a new connection. After dropping the connection on a different task, the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog) will open to customise the connection's attributes.
 
-> **Note**: If a background image has been specified (as shown above) then the end of a new connection can be dropped directly on to the image, where it will remained anchored.
+> **Note**
+> If a background image has been specified (as shown above) then the end of a new connection can be dropped directly on to the image, where it will remained anchored.
 
 
 **Clicking a task's icon**\

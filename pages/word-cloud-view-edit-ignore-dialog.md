@@ -8,7 +8,8 @@
 
 Edits the list of words to exclude from the Word Cloud View.
 
-> **Note**: These are stored in a separate file from the default 'ignore lists' shipped with ToDoList so that these changes are not overwritten when those default lists are updated.
+> **Note**
+> These are stored in a separate file from the default 'ignore lists' shipped with ToDoList so that these changes are not overwritten when those default lists are updated.
 
 -----
 

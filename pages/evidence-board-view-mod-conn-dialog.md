@@ -19,7 +19,8 @@ Edits an existing connection's visual attributes.
 **Modify all connections of the same type**\
 Choose this option to modify all connections having the same 'Type' attribute value.
 
-> **Note**: Choosing this option will display checkboxes alongside the attribute fields to control what attribute values to update.
+> **Note**
+> Choosing this option will display checkboxes alongside the attribute fields to control what attribute values to update.
 
 ![evidence-board-view-mod-all-conn-dialog](/ToDoList_Help/images/screenshots/evidence-board-view-mod-all-conn-dialog.png)
 

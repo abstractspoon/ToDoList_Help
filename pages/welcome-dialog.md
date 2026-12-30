@@ -6,7 +6,8 @@
 
 Introduces and configures key elements of ToDoList.
 
-> **Note**: All choices made here can be changed in the [Preferences Dialog](preferences-dialog).
+> **Note**
+> All choices made here can be changed in the [Preferences Dialog](preferences-dialog).
 
 -----
 
