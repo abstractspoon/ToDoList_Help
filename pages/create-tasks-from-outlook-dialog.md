@@ -17,8 +17,8 @@ Maps Outlook-specific attributes to their ToDoList equivalents.
 **Grid**
 
 * **Outlook field Column**\
-The available attributes for the Outlook type chosen in the [Import Tasks From Outlook Dialog](import-outlook-dialog).\
-\
+The available attributes for the Outlook type chosen in the [Import Tasks From Outlook Dialog](import-outlook-dialog).
+
 > **Note**: The exact attributes will depends on which Outlook type is being imported (Email, Task, Calendar Appointment, Journal Entry, or Note).
 
 * **maps to Task Attribute**\
