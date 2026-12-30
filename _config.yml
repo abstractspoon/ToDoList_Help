@@ -10,8 +10,7 @@ plugins:
   - jekyll-seo-tag
   - jemoji
   - jekyll-relative-links
-  - jekyll-gfm-admonitions
-  
+
 navigation:
   - name: Welcome
     link: /ToDoList_Help/index.html

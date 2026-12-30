@@ -29,7 +29,6 @@ Also uses the specified task font for the [Find Tasks Dialog](find-tasks-dialog#
 **Comments font**\
 Specifies the default font to use for displaying [Task Comments](task-comments). This can be overridden in those Comments types which support customising text font attributes.
 
-> [!NOTE]
 > **Note**: This option is disabled if 'Use same font for 'Comments'' is selected.
 
 **Colour 'Priority' column**\
