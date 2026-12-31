@@ -13,10 +13,10 @@ Provides options to configure the [Week Planner View](week-planner-view).
 ### Related Fields
 
 **Smallest Editable Interval**\
-Specifies the 'snap' interval when dragging tasks.
+The 'snap' interval when dragging tasks.
 
 **Minimum height of each Interval**\
-Specifies the minimum pixel spacing of these intervals.
+The minimum pixel spacing of these intervals.
 
 **Display tasks discontinuously between their 'Start' and 'Due' (or 'Completion') dates**\
 Displays only the start, due or completion dates of a task whilst hiding the intervening period to allow a more compact vertical layout with less overflow.

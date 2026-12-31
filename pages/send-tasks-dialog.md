@@ -17,7 +17,7 @@ There are considerations for moving a tasklist from one system to another. The t
 ### Related Fields
 
 **Send**\
-Specifies how to send your tasks.
+How to send your tasks:
 * **As a tasklist**\
 Exports the active tasklist to the specified format and attaches the file to the email.
 

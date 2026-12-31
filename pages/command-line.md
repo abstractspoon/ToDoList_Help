@@ -52,7 +52,7 @@ To modify the command-line used by that shortcut:
 |  --- | --- | --- |
 |[-ab](#-ab)| \<alloc by\> |Sets the 'Allocated By' for the currently selected task|
 |[-at](#-at)| \<alloc to\> |Modifies the 'Allocated To(s)' for the currently selected task|
-|[-bid](#-bid)| \<id\> |Specifies the sibling task after which to create the new task|
+|[-bid](#-bid)| \<id\> |The sibling task after which to create the new task|
 |[-c](#-c)| \<categories\> |Modifies the 'Category(s)' for the currently selected task|
 |[-cd](#-cd)| \<date [time]\> |Modifies the 'Completion Date' (and optionally the time) for the currently selected task|
 |[-cm](#-cm)| \<comments\> |Sets the 'Comments' for the currently selected task|
@@ -67,14 +67,14 @@ To modify the command-line used by that shortcut:
 |[-fr](#-fr)| \<path\> |Sets the 'File Link' for the currently selected task|
 |[-g](#-g)| |Enable Logging|
 |[-h](#-h), -help, -?| |Message box with this information|
-|[-i](#-i)| \<inipath\> |Specifies an alternative settings file path|
+|[-i](#-i)| \<inipath\> |An alternative settings file path|
 |[-l](#-l)| \<task-link\> |Opens the specified tasklist and selects the specified task|
 |[-m](#-m)| \<filepath\> |Imports the specified file|
 |[-md](#-md)| \<date [time]\> |Sets the 'Creation Date' (and optionally the time) of the newly created task|
 |[-nt](#-nt)| \<title\> |Creates a new task in the active tasklist with the specified title|
 |[-p](#-p)| \<priority\> |Modifies the 'Priority' for the currently selected task|
 |[-pc](#-pc)| \<0-100\> |Modifies the '%Complete' for the currently selected task|
-|[-pid](#-pid)| \<id\> |Specifies the parent task in which to create the new task|
+|[-pid](#-pid)| \<id\> |The parent task in which to create the new task|
 |[-r](#-r)| \<risk\> |Sets the 'Risk' for the currently selected task|
 |[-s](#-s)| \<status\> |Sets the 'Status' for the currently selected task|
 |[-sd](#-sd)| \<date [time]\> |Modifies the 'Start Date'(and optionally the time) for the currently selected task|
@@ -117,7 +117,7 @@ To clear all values, use two consecutive double quotes ( "" ):  \
 
 ### -bid
 
-#### Specifies the sibling task after which to create the new task
+#### The sibling task after which to create the new task
 
 Used with the [-nt](#-nt) switch to create a New Task, the -bid switch causes the new task to be added after and at the same level as the specified task ID. To create a sub-task, use [-pid](#-pid).
 
@@ -412,7 +412,7 @@ A value can be added or subtracted to the priority field by appending a + or - t
 
 ### -pid
 
-#### Specifies the parent task in which to create the new task
+#### The parent task in which to create the new task
 
 Used with the [-nt](#-nt) switch to create a New Task, the -pid switch causes the new task to be added after and as a sub-task of the specified task ID. To create a sibling task, at the same level as another, use [-bid](#-bid). When no other task is specified, a new task is added to the top of the tasklist tree.
 

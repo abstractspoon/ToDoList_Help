@@ -21,7 +21,7 @@ A simple `<On/Off>` value.
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a checkbox. It is also displayed in the [Task Tree](tree-view) and [List View](list-view) as a checkbox, which is clickable.
 
 **Date** <a id="date"/>\
-Specifies a date value. 
+A date value. 
 
 This type is edited in the [Attribute Editor](ui-attrib-editor) using a date-dropdown. It is displayed in the [Task Tree](tree-view) and [List View](list-view) as a formatted value similar to built-in date types eg. 'Start Date'.
 

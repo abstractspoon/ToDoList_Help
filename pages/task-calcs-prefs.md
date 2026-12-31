@@ -33,10 +33,10 @@ Whether or not a calculation (eg. Parent cost) should include the values of subt
 No further explanation required.
 
 **Display a task as 'Flagged' if any of its subtasks are flagged**\
-Specifies that subtasks of 'flagged' parents should also appear flagged in the 'Flag' column.
+Subtasks of 'flagged' parents should also appear flagged in the 'Flag' column.
 
 **Treat subtasks of 'Locked' tasks as also being locked**\
-Specifies that subtasks of 'locked' parents should also be treated as if they were locked.
+Subtasks of 'locked' parents should also be treated as if they were locked.
 
 **After completing a task, set its 'Status' to:**\
 Updates a task's 'Status' to the specified text when it is set to 'Complete'.
@@ -83,7 +83,7 @@ Propagates date changes to dependent tasks.
 No further explanation required.
 
 **Period defining 'Recently Modified' tasks**\
-Specifies the period of time within which the 'Task Tree' and 'List View' will show a '*' in the 'Recently Modified' column for that task.
+The period of time within which the 'Task Tree' and 'List View' will show a '*' in the 'Recently Modified' column for that task.
 
 **Calculate a task's 'Remaining Time' as:**\
 No further explanation required.

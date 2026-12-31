@@ -22,8 +22,8 @@ Does not support:
 
 ![burndown-view-bar-parts](/ToDoList_Help/images/screenshots/burndown-view-bar-parts.png)
 
-1. Specifies the graph to display. See [Active Graph](#active-graph) below for more information.
-2. Specifies an option to enhance/style the active graph.
+1. The [Active Graph](#active-graph) on display.
+2. Options for enhancing/styling the active graph.
    
     * Time Series
         * **7 Day Rolling Average**\

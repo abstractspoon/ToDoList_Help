@@ -36,16 +36,16 @@ A tasklist can be searched for specific text or other data. The Find Tasks dialo
 ### Input Fields
 
 **Search**\
-Specify whether to search just the active tasklist or all tasklists.
+Specifies whether to search just the active tasklist or all tasklists.
 
 **Including**\
-Specify whether or not to include:
+Specifies whether or not to include:
 * Completed tasks
 * Filtered out tasks
 * Parent tasks
 
 **For tasks matching the following rules**\
-A ruleset comprising one or more individual rules, or groups of rules, combined using the logical operators 'and' and 'or'.
+A ruleset, comprising one or more individual rules, or groups of rules, combined using the logical operators 'and' and 'or'.
 
 * **Column 1**
   * **Grouping**\
@@ -55,13 +55,15 @@ The beginning or end of a subset of rules, which are evaluated separately before
 A task attribute to be matched against a value.
 
 * **Column 2**\
-The manner (operator) in which the attribute will be matched against a value. Disabled for groups.
+The operator used to match the task attribute against a value. Disabled for groups.
 
 * **Column 3**\
-The value to match against the task's attribute value. Disabled for groups.
+The value to match against the task attribute. Disabled for groups.
 
 * **Column 4**\
 How to combine the rule or group with subsequent rules.
+* and
+* or
 
 -----
 
@@ -70,13 +72,13 @@ How to combine the rule or group with subsequent rules.
 **Grid**\
 Lists all tasks matching the current ruleset. Requires the search to have been executed since the last change.
 
-* **Task**\
-Shows the title of the matching task
+* **Task column**\
+zThe title of the matching task
 
-* **What Matched**\
+* **What Matched column**\
 Shows what matched (or didn't match) to justify its inclusion.
 
-* **Path**\
+* **Path column**\
 The full path to the task within the tasklist hierarchy.
 
 

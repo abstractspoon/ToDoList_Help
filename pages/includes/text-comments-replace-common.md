@@ -11,10 +11,10 @@ Provides simple 'Find/Replace' functionality in text comments.
 ### Related Fields
 
 **Find What**\
-Specifies the text to search for.
+The text to search for.
 
 **Replace With**\
-Specifies the text to replace the found matches.
+The text to replace the found matches.
 
 **Match case**\
 Whether or not the search should be case-sensitive.

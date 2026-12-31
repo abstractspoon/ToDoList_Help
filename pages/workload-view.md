@@ -26,8 +26,8 @@ Does not support:
 
 ![workload-view-bar-parts](/ToDoList_Help/images/screenshots/workload-view-bar-parts.png)
 
-1. Specifies the start date of the current period.
-2. Specifies the end date of the current period.
+1. The start date of the current period.
+2. The end date of the current period.
 3. Offsets the current period back by one month.
 4. Offsets the start of the current period back by one month.
 5. Offsets the start of the current period forward by one month.

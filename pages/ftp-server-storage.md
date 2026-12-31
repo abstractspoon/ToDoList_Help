@@ -16,19 +16,19 @@ Allows tasklists to be stored on a server which supports [File Transfer Protocol
 ![ftp-login-dialog](/ToDoList_Help/images/screenshots/ftp-login-dialog.png)
 
 **Server**\
-Specifies the address of the server supporting FTP.
+The address of the server supporting FTP.
 
 **Username**\
-Specifies a valid username to log into the server.
+A valid username to log into the server.
 
 **Password**\
-Specifies the required password corresponding to the username.
+The required password corresponding to the username.
 
 **Anonymous Login**\
 Specifies that the server supports logging in <ins>without</ins> a username and password.
 
 **Proxy & Port**\
-Specifies an optional proxy address and port number for accessing the server.
+An optional proxy address and port number for accessing the server.
 
 **OK**\
 Closes the dialog and attempts a server connection. If the connection is successful a [dialog for selecting a tasklist](#browse) is displayed.
@@ -63,10 +63,10 @@ Displays files and sub-folders within [Current Folder](#folder).
 
 **Remote file name**
   * **Select File to Download**\
-  Specifies the name of the tasklist to download. This file must exist.
+  The name of the tasklist to download. This file must exist.
 
   * **Save As**\
-  Specifies the name with which the tasklist is to be saved.
+  The name with which the tasklist is to be saved.
 
 **Files of type**\
 Specifies which file types to display in the grid.

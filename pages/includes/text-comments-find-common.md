@@ -11,7 +11,7 @@ Provides simple 'Find/Replace' functionality for task comments.
 ### Related Fields
 
 **Find What**\
-Specifies the text to search for.
+The text to search for.
 
 **Match case**\
 Whether or not the search should be case-sensitive.

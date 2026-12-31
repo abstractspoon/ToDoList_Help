@@ -17,7 +17,7 @@ Checks the spelling of words against a dictionary of correct spellings.
 ### Related Fields
 
 **Active Dictionary**\
-Specifies a dictionary against which to check spelling correctness.
+A dictionary against which to check spelling correctness.
 
 
 Before you can use the spell checker for the first time you will need to download a suitable dictionary.
@@ -27,7 +27,7 @@ Before you can use the spell checker for the first time you will need to downloa
 Navigates to https://github.com/abstractspoon/ToDoList_Downloads/tree/master/Dictionaries where more 40 dictionaries can be downloaded.
 
 **Checking Text**\
-Specifies the body of text being checked.
+The body of text being checked.
 
 **Restart**\
 Restarts the check from the beginning of the text.

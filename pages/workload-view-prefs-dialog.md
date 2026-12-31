@@ -38,10 +38,10 @@ Splits the difference in 'Time Estimate' or 'Duration' in proportion to the allo
 Specifies whether tasks having no date range should be included or excluded from the totals displayed for the 'Current Period'. Including will tend to overestimate the workload, whilst excluding will tend to underestimate the workload.
 
 * **Enable 'Overload' display**\
-Specifies a region of the graph where a person's allocation percentage is <ins>greater than</ins> the specified threshold value.
+A region of the graph where a person's allocation percentage is <ins>greater than</ins> the specified threshold value.
 
 * **Enable 'Underload' display**\
-Specifies a region of the graph where a person's allocation percentage is <ins>less than</ins> the specified threshold value.
+A region of the graph where a person's allocation percentage is <ins>less than</ins> the specified threshold value.
 
 * **'Overlapping' tasks colour**\
 Highlights tasks where the associated person is working on at least one other task overlapping in time.

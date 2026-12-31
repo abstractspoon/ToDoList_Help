@@ -46,10 +46,10 @@ Displays the command-line arguments for the tool as specified below.
 ### Tool Details
 
 **Path**\
-Specifies the full path to the application, batch file, or script that you wish to run.
+The full path to the application, batch file, or script that you wish to run.
 
 **Arguments**\
-Specifies command-line arguments to be passed to the tool.
+The command-line arguments to be passed to the tool.
 
 To allow you to pass information about the active tasklist and/or the currently selected task, click the ![dropmenu](/ToDoList_Help/images/buttons/dropmenu.png) (menu) button to display a menu of data-placeholders which ToDoList will substitute when you run the tool.
 
@@ -86,7 +86,7 @@ User placeholders typically take 3 additional arguments:
 3. An optional default value to display (eg. `"anonymous"`) which should be quoted
 
 **Icon**\
-Specifies an identifying image used in the [Tools Menu](tools-menu) and toolbar.
+An identifying image used in the [Tools Menu](tools-menu) and toolbar.
 
 * The ![icon](/ToDoList_Help/images/buttons/icon.png) (icon) button selects from ToDoList's built-in icons
 * The ![folder](/ToDoList_Help/images/buttons/folder.png) (browse) button selects an image file (.ico, .bmp, .png, .jpg) or a executable file from which the the primary icon  will be used.

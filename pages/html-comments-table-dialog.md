@@ -13,48 +13,48 @@ Creates new HTML tables and edits existing HTML tables.
 ### Layout Fields
 
 **Number of rows**\
-Specifies the initial number of rows in the table.
+The initial number of rows in the table.
 
 **Number of columns**\
-Specifies the initial number of columns in the table.
+The initial number of columns in the table.
 
 **Table width**\
-Specifies the width of the table in pixels, or relative to the page width.
+The width of the table in pixels, or relative to the page width.
 
 **Alignment on page**\
-Specifies how the table will be aligned on the page.
+How the table will be aligned on the page.
 
 -----
 
 ### Attribute Fields
 
 **Cell spacing**\
-Specifies the spacing between cells in pixels.
+The spacing between cells in pixels.
 
 **Cell padding**\
-Specifies the padding within cells in pixels.
+The padding within cells in pixels.
 
 **Border Width**\
-Specifies the width of the table border in pixels.
+The width of the table border in pixels.
 
 **Border Colour**\
-Specifies the colour of the table border.
+The colour of the table border.
 
 **Background colour**\
-Specifies a background colour for the entire table.
+A background colour for the entire table.
 
 -----
 
 ### Caption Fields
 
 **Text**\
-Specifies a caption for the table
+A caption for the table
 
 **Horizontal alignment**\
-Specifies the horizontal alignment of the table caption.
+The horizontal alignment of the table caption.
 
 **Vertical alignment**\
-Specifies the vertical alignment of the table caption.
+The vertical alignment of the table caption.
 
 -----
 

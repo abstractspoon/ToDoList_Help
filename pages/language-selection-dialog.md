@@ -8,7 +8,7 @@
 
 ### Description
 
-Specifies the language to use for ToDoList's user-interface.
+The language to use for ToDoList's user-interface.
 
 It appears when you:
 

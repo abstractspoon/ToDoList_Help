@@ -40,7 +40,7 @@ Select those columns to appear in the left hand pane (tree part).
 ### Colours
 
 **'Bar' colour for tasks having no colour**\
-Specifies the colour with which to draw tasks having no active colour. Otherwise such tasks will be drawn using the default Windows background and border colours, typically 'white' and 'grey'.
+The colour with which to draw tasks having no active colour. Otherwise such tasks will be drawn using the default Windows background and border colours, typically 'white' and 'grey'.
 
 **Parent Tasks**
 
@@ -51,7 +51,7 @@ Shows parent tasks with their assigned colours or the colours assigned by the ap
 Shows parent task 'bars' with a black border and white fill.
 
 * **Use this colour**\
-Specify the colour for displaying parent tasks 'bars'.
+Uses the specified fill colour for parent tasks 'bars'.
 
 -----
 

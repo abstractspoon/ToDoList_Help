@@ -32,24 +32,24 @@ Lists the current custom attributes with a summary of basic information.
 ![custom-attrib-grid-header](/ToDoList_Help/images/screenshots/custom-attrib-grid-header.png)
 
 * **Attribute Label Column**\
-Specifies the label which will be used to identify the custom attribute in the [Attribute Editor](ui-attrib-editor).\
+The label which will be used to identify the custom attribute in the [Attribute Editor](ui-attrib-editor).\
 \
 The checkbox alongside the label allows attributes to be hidden in the user-interface without having to delete them. 
 
 * **Data Type Column**\
-Displays the [data-type](#data-type) of the attribute column.
+The [data-type](#data-type) of the attribute column.
 
 * **Column Title Column**\
-Displays the [column title](#column-title) associated with the custom attribute.
+The [column title](#column-title) associated with the custom attribute.
 
 * **Alignment Column**\
-Displays the [alignment](#alignment) of column values for the custom attribute.
+The horizontal [alignment](#alignment) of values.
 
 * **Features Column**\
-Displays the enabled [features](#features) for the custom attribute.
+The enabled [features](#features) for the custom attribute.
 
 * **List Type Column**\
-Displays the [list type](#list-type) assigned to the custom attribute.
+The [list type](#list-type) assigned to the custom attribute.
 
 * **`<value>`/64 attributes remaining**\
 Indicates how many more custom attributes can be created before the limit is reached.
@@ -57,13 +57,13 @@ Indicates how many more custom attributes can be created before the limit is rea
 **Attribute Details**
 
 * **Unique ID**\
-Specifies a text value with which to uniquely identify he custom attribute, both within the application code and when referencing custom attributes in [User Defined-Tools](user-defined-tools).
+A text value used to uniquely identify the custom attribute, both within the application code and when referencing custom attributes in [User Defined-Tools](user-defined-tools).
 
 > **Note**\
 > This field remains editable until the dialog is closed for the first time, after which the field becomes read-only.
 
 * **Data Type** <a id="data-type"/>\
-Specifies one of the following types:
+One of the following types:
 
   * [Calculation](#calc-type)
   * [Checkbox](custom-attributes#check)
@@ -77,16 +77,16 @@ Specifies one of the following types:
   * [Time Period](custom-attributes#time)
   
 * **Column Title** <a id="column-title"/>\
-Specifies an optional (possibly more compact) column title for use in the [Task Tree](tree-view) and [List View](list-view).
+An optional (possibly more compact) column title for use in the [Task Tree](tree-view) and [List View](list-view).
 
 * **Alignment** <a id="alignment"/>\
-Specifies the alignment of values in the [Task Tree](tree-view) and [List View](list-view) columns.
+The alignment of values in the [Task Tree](tree-view) and [List View](list-view) columns.
 
 * **Features** <a id="features"/>\
-Specifies one or more [optional behaviours](custom-attributes#features) to apply to the custom attribute.
+[Optional behaviours](custom-attributes#features) to apply to the custom attribute.
 
 * **List Type** <a id="list-type"/>\
-Specifies one of the following styles:
+One of the following styles:
 
   * Not a list
   * [Fixed Data, Single Selection](custom-attributes#fixed-single)
@@ -98,7 +98,7 @@ Specifies one of the following styles:
 > Only the following data types can be defined as lists: [Decimal](custom-attributes#decimal), [Fraction](custom-attributes#fraction), [Integer](custom-attributes#integer), and [Text](custom-attributes#text).
 
 * **Default Data** <a id="default-data"/>\
-Specifies a list of default values, delimited by `<Enter>`, with which to populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).
+A list of default values, delimited by `<Enter>`, which populate the corresponding droplist in the [Attribute Editor](ui-attrib-editor).
 
 > **Note**\
 > For 'Fixed Data' lists this is the only way to populate the list. 
@@ -108,19 +108,19 @@ Specifies a list of default values, delimited by `<Enter>`, with which to popula
   ![custom-attrib-calc-type](/ToDoList_Help/images/screenshots/custom-attrib-calc-type.png)
 
   * **1st Attribute**\
-      Specifies a built-in attribute or an existing custom attribute.
+      A built-in attribute or an existing custom attribute.
 
   * **Operation**\
-      Specifies the operation to perform: Add, Subtract, Multiply, or Divide.
+      The operation to perform: Add, Subtract, Multiply, or Divide.
 
   * **2nd Attribute**\
-      Specifies another built-in attribute or an existing custom attribute, [compatible with the 1st attribute and operator](custom-attributes#attrib-compat).
+      Another built-in attribute or an existing custom attribute, [compatible with the 1st attribute and operator](custom-attributes#attrib-compat).
 
   * **Value**\
-      Specifies a decimal number as an alternative to an attribute value.
+      A decimal number as an alternative to an attribute value.
 
   * **Result Type**\
-      Displays the resulting data-type, so there's no confusion. (Read-only)
+      The resulting data-type, so there's no confusion. (Read-only)
 -----
 
 ### Other Fields

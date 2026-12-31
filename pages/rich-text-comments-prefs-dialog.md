@@ -19,7 +19,7 @@ Use MS Word for converting comments to HTML instead of the built-in converters. 
 > MS Word is required for rendering tables to HTML.
 
 **File Linking**\
-Specifies how to insert (or paste) files (or images) into the comments.
+How to insert (or paste) files (or images) into the comments.
 
 * **Always prompt me to choose**\
 Displays the following dialog each time:\

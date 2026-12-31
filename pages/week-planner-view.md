@@ -29,8 +29,8 @@ Does not support:
 
 ![week-planner-view-bar-parts](/ToDoList_Help/images/screenshots/week-planner-view-bar-parts.png)
 
-1. Specifies the active month. Remains synchronised as the view is scrolled.
-2. Specifies the active year. Remains synchronised as the view is scrolled.
+1. The active month. Remains synchronised as the view is scrolled.
+2. The active year. Remains synchronised as the view is scrolled.
 3. Scrolls the 'Today' column into view.
 4. Changes the view to show a single day.
 5. Changes the view to show three days.

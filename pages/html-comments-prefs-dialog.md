@@ -14,7 +14,7 @@ Provides options for configuring [HTML Comments](html-comments).
 
 **Display watermark image**
 
-Specifies a background image to display wherever this comments type is used.
+A background image to display wherever this comments type is used.
 
 -----
 

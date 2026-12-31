@@ -8,7 +8,7 @@
 
 ### Description
 
-Specifies the visual attributes of a newly created connection.
+The visual attributes of a newly created connection.
 
 -----
 

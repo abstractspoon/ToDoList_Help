@@ -39,13 +39,13 @@ An optional attribute to be used as a secondary aggregation within the primary.
 **Output**
 
 * **Format**\
-Coose between XML and CSV output formats.
+The output format: CSV or XML
 
 * **File Path**\
-Specify the full path for the resulting report.
+The full path for saving the resulting report.
 
 * **Display report automatically**\
-Tick this box to automatically open the report in whichever application is registered in Windows for that file type.
+Opens the created report in whichever application is registered in Windows for that file type.
 
 -----
 

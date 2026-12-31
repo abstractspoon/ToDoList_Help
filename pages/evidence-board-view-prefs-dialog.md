@@ -8,7 +8,7 @@
 
 ### Description
 
-Specifies the default attributes and colours to be used for connections.
+The default attributes and colours to be used for connections.
 
 -----
 
@@ -17,25 +17,25 @@ Specifies the default attributes and colours to be used for connections.
 **Default Connection Attributes**
 
 * **Colour**\
-Specifies the default colour for new connections.
+The default colour for new connections.
 
 * **Thickness**\
-Specifies a default thickness for new connections.
+The default thickness for new connections.
 
 * **Label**\
-Specifies a default label for new connections.
+An (optional) default label for new connections.
 
 * **Type**\
-Specifies a default user-defined type for new connections.
+The default user-defined type for new connections.
 
 * **Arrows**\
-Specifies the default arrows to be shown at the ends of new connections.
+The default arrows to display at the ends of new connections.
 
 **Dependency Colour**\
-Specifies the colour to be used for dependency connections.
+The colour to be used for dependency connections.
 
 **Parent/child connection colour**\
-Specifies the colour to be used for parent/child connections.
+The colour to be used for parent/child connections.
 
 -----
 

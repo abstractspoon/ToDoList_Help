@@ -24,8 +24,8 @@ Does not support:
 
 ![logged-time-view-bar-parts](/ToDoList_Help/images/screenshots/logged-time-view-bar-parts.png)
 
-1. Specifies the active month, for quick navigation. Remains synchronised as the view is scrolled.
-2. Specifies the active year, for quick navigation. Remains synchronised as the view is scrolled.
+1. The active month, for quick navigation. Remains synchronised as the view is scrolled.
+2. The active year, for quick navigation. Remains synchronised as the view is scrolled.
 3. Scrolls 'Today' into view.
 4. Changes the view to show a single day.
 5. Changes the view to show three days.

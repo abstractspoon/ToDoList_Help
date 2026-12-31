@@ -22,7 +22,7 @@ Creates dependencies between the selected task and one or more others.
 Lists the tasks upon which the selected task is dependent. The droplist allows tasks to be searched by 'Title' or 'ID'.
 
 * **Lead In (Days) Column**\
-Specifies an offset between the 'Due Date' of the dependency and the 'Start Date' of the selected task.
+An offset between the 'Due Date' of the dependency and the 'Start Date' of the selected task.
 
 -----
 

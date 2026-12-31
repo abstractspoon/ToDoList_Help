@@ -15,28 +15,28 @@ Creates a new log entry.
 ### Related Fields
 
 **Task**\
-Specifies the task associated with the log entry.
+The task associated with the log entry.
 
 **Task ID**\
 Displays the ID of the task associated with the log entry. (Readonly)
 
 **Time Spent**\
-Specifies the elapsed time of the log entry.
+The elapsed time of the log entry.
 
 * **Also add time to task 'Time Spent'**\
 Update the [task Time Spent](task Time Spent) with the elapsed time value.
 
 **Start**\
-Specifies the date and time of the beginning of the log entry.
+The date and time of the beginning of the log entry.
 
 **End**\
 Specified the end time of the log entry. Log entries cannot cross day boundaries.
 
 **Comment**\
-Specifies an optional comment to explain the log entry.
+An optional comment to explain the log entry.
 
 **Fill Colour**\
-Specifies a background colour for the log entry in the [Logged Time View](logged-time-view).
+A background colour for the log entry in the [Logged Time View](logged-time-view).
 
 -----
 

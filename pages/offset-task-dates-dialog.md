@@ -21,7 +21,7 @@ The following date types are supported:
 ### Related Fields
 
 **Offset**\
-Specifies which date types to offset.
+The date types to offset:
 
 * Start Date
 * Due Date
@@ -29,10 +29,10 @@ Specifies which date types to offset.
 * Reminder
 
 **Direction**\
-Specifies the direction in which the dates will be offset.
+The direction in which the dates will be offset.
 
 **By**\
-Specifies the amount, and in what units, by which each date will be offset.
+The amount, and in what units, by which each date will be offset.
 
 **Offset subtask dates by same amount**\
 Also offsets all other <ins>unselected</ins> subtasks' dates.
@@ -41,7 +41,7 @@ Also offsets all other <ins>unselected</ins> subtasks' dates.
 Also offsets such subtasks which are [Task References](reference-tasks).
 
 **Apply offset from**\
-Specifies a user-defined date from which to offset the dates, rather than offsetting from the task's existing date value.
+A user-defined date from which to offset the dates, rather than offsetting from the task's existing date value.
 
 **Preserve 'end of month' dates**\
 Ensures that dates currently falling on the last day of the month will also fall on the last day of the month after offsetting. Disabled unless offsetting by 'Month' or 'Year'.

@@ -15,10 +15,10 @@ Provides options to configure the [Logged Time View](logged-time-view).
 ### Related Fields
 
 **Smallest Editable Interval**\
-Specifies the 'snap' interval when dragging tasks.
+The 'snap' interval when dragging tasks.
 
 **Minimum height of each Interval**\
-Specifies the minimum pixel spacing of these intervals.
+The minimum pixel spacing of these intervals.
 
 **Hide non-working hours**\
 Excludes non-working hours from the editable region.

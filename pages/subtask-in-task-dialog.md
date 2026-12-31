@@ -8,14 +8,14 @@
 
 ### Description
 
-Specifies the task within which the new subtask will be created.
+The task within which the new subtask will be created.
 
 -----
 
 ### Related Fields
 
 **Task List**\
-Specifies the task to be used as the new subtask's parent. The list selection is initialised to the active view's selection.
+The task to be used as the new subtask's parent. The list selection is initialised to the active view's selection.
 
 Begin typing and the list will scroll to select the first matching task. Navigate multiple matching tasks using `<F3>` and `<Shift>+<F3>`.
 

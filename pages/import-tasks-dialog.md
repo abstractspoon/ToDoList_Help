@@ -24,13 +24,16 @@ Choose from a range of import formats.\
 ### Import From Fields
 
 **File**\
-Specifies the file of the specified format from which to import tasks. This option is disabled for Microsoft Outlook.
+The path of the file whose contents will imported. Disabled for Microsoft Outlook.
 
 **Windows Clipboard**\
-Specifies text of the specified format from which to import tasks. This option is disabled for Microsoft Outlook.
+Text (of the required format) to be imported. Disabled for Microsoft Outlook.
 
 * **Refresh**\
-Reloads the text from the Windows Clipboard. Any manual change made to the text will be lost.
+Reloads the text from the Windows Clipboard. 
+
+> **Note**\
+> This will overwrite any manual changes made to the text.
 
 -----
 

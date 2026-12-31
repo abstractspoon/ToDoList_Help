@@ -17,7 +17,7 @@ Transforms (converts to HTML) the active tasklist using a stylesheet written in 
 {% include_relative includes/report-details-common.md %}
 
 **Stylesheet**\
-Specifies the path to a user-authored XSL stylesheet.
+The path to a user-authored XSL stylesheet.
 
 -----
 

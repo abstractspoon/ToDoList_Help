@@ -8,7 +8,7 @@
 
 ### Description
 
-Specifies a reminder for one or more tasks.
+A reminder for one or more tasks.
 
 -----
 
@@ -37,19 +37,19 @@ The reminder sound can be changed from the default to play any sound file on the
 **At this date and time**
 
 * **Date**\
-Specifies the date on which to be notified.
+The date on which to be notified.
 
 * **Time**\
-Specifies the time at which to be notified
+The time at which to be notified
 
 **Relative to due/start date**\
 Calculates the reminder by subtracting an offset from the Start or Due Date.\
 
 * **Remind me**\
-Specifies the offset
+The length of the offset.
 
 * **Before this task**\
-Specifies whether to offset time period from the
+Which date to offset from.
 
 **Play this sound**\
 Optionally plays the specified sound file when the reminder occurs.

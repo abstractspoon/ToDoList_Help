@@ -27,7 +27,7 @@ Does not support:
 ![word-cloud-view-bar-parts](/ToDoList_Help/images/screenshots/word-cloud-view-bar-parts.png)
 
 1. **Attribute to 'Track'**\
-Specifies the task attribute from which to build the cloud.
+The task attribute from which to build the cloud.
 
 2. **Colour Scheme**\
 Lists a range of pre-defined colour schemes whith which to colour the view.

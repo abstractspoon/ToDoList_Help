@@ -13,7 +13,7 @@ Provides simple 'Find/Replace' functionality within the comments of a single tas
 ![html-comments-find-dialog](/ToDoList_Help/images/screenshots/html-comments-find-dialog.png)
 
 **Find What**\
-Specifies the text to search for.
+The text to search for.
 
 **Find Next**\
 Highlights the next match within the Comments text.
@@ -25,7 +25,7 @@ Highlights the next match within the Comments text.
 ![html-comments-replace-dialog](/ToDoList_Help/images/screenshots/html-comments-replace-dialog.png)
 
 **Replace With**\
-Specifies the text to replace the found matches.
+The text to replace the found matches.
 
 **Replace**\
 Replaces the currently selected match with the replacement text.

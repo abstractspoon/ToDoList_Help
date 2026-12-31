@@ -45,7 +45,7 @@ Saves the active view to a PNG file, before wrapping it in HTML.\
 See '[File Menu](file-menu) > Save Tasklist View to Image…' for more information.
 
 **Other HTML exporter**\
-Specifies one of the following other HTML exporters to use:
+One of the following other HTML exporters to use:
 * [Report Builder (.html)](impexp-report)
 
 -----

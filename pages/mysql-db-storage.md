@@ -16,19 +16,19 @@ Allows tasklists to be stored on a server which supports [MySQL Database](https:
 ![mysql-login-dialog](/ToDoList_Help/images/screenshots/mysql-login-dialog.png)
 
 **Server**\
-Specifies the address of the database server.
+The address of the database server.
 
 **Port**\
-Specifies the port through which to access the database.
+The port through which to access the database.
 
 **Database**\
-Specifies the database containing the required tasklist.
+The database containing the required tasklist.
 
 **Username**\
-Specifies a valid username to log into the database.
+A valid username to log into the database.
 
 **Password**\
-Specifies the required password corresponding to the username.
+The required password corresponding to the username.
 
 **Connect**\
 Closes the dialog and attempts a server connection. If the connection is successful the [dialog displays setup](#setup).
@@ -40,21 +40,21 @@ Close the dialog without taking any action.
 
 ### Connect to Database Dialog (Setup)<a id="setup"/>
 
-Specifies the minimum required table and columns for storing tasklists.
+The minimum required table and columns for storing tasklists.
 
 ![mysql-setup-dialog](/ToDoList_Help/images/screenshots/mysql-setup-dialog.png)
 
 **Table**\
-Specifies the table containing the tasklists.
+The table containing the tasklists.
 
 **ID**\
-Specifies a unique and persistent value for identifying a tasklist. Can be any type supporting uniqueness.
+A unique and persistent value for identifying a tasklist. Can be any type supporting uniqueness.
 
 **Name**\
-Specifies a name to identify a tasklist in ToDoList's user-interface. Must be `<varchar>`.
+A name to identify a tasklist in ToDoList's user-interface. Must be `<varchar>`.
 
 **XML**\
-Specifies the location for storing the tasklist's XML. Must be `<longtext>'.
+The location for storing the tasklist's XML. Must be `<longtext>'.
 
 **OK**\
 Closes the dialog and attempts to access the specified table. If the access is successful a [dialog for selecting a tasklist](#browse) is displayed.
@@ -79,10 +79,10 @@ Displays available tasklists.
 
 **Tasklist**
   * **Open Tasklist**\
-  Specifies the name of the selected tasklist. (Read-only).
+  The name of the selected tasklist. (Read-only).
 
   * **Save Tasklist**\
-  Specifies the name with which to save the tasklist.
+  The name with which to save the tasklist.
 
 **Filter**\
 Allows optional filtering of the tasklist names.

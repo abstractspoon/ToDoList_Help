@@ -15,7 +15,7 @@ Provides options for configuring colours and fonts used in displaying tasks and 
 ![ui-fonts-colours-prefs](/ToDoList_Help/images/screenshots/ui-fonts-colours-prefs.png)
 
 **Tasklist font**\
-Specifies the font to use for displaying tasks in [Task Views](views).
+The font to use for displaying tasks in [Task Views](views).
 
 * **Use same font for 'Comments'**\
 Also Uses the specified task font for the [Task Comments](task-comments).
@@ -27,7 +27,7 @@ Also uses the specified task font for the [Reminder Notification Window](show-re
 Also uses the specified task font for the [Find Tasks Dialog](find-tasks-dialog#results) Results pane.
 
 **Comments font**\
-Specifies the default font to use for displaying [Task Comments](task-comments). This can be overridden in those Comments types which support customising text font attributes.
+The default font to use for displaying [Task Comments](task-comments). This can be overridden in those Comments types which support customising text font attributes.
 
 > **Note**\
 > This option is disabled if 'Use same font for 'Comments' is selected.
@@ -45,7 +45,7 @@ Simply specify the 'low' and 'high' colours and let ToDoList do the rest.
 Without going into a deep explanation of HSL (Hue-Stauration-Luminance), basically it allows perceptual color relationships to be described more accurately than RGB. It also prevents the production of 'grays' when blending between two colours.
 
 * **Scheme**\
-Specifies a pre-defined colour scheme to use. Schemes with few colours may use the same colour for adjacent Priority values.
+A pre-defined colour scheme to use. Schemes with few colours may use the same colour for adjacent Priority values.
 
 **Show Gridlines**\
 Select this option to gridlines seperating each task row and each attribute column to make scanning across many columns and rows easier.
@@ -54,10 +54,10 @@ Select this option to gridlines seperating each task row and each attribute colu
 > If you use light grey as your normal window background colour then you might find the default gridline colour indistinguishable from the background. Change it here if you need to.
 
 **Alternate line colour**\
-Specify a background colour for alternate task rows to assist in scanning across columns.
+A background colour for alternate task rows to assist in scanning across columns.
 
 **Group header background colour**\
-Specifies a background colour to be used for 'Group Headers' in those Task Views which support grouping.
+A background colour to be used for 'Group Headers' in those Task Views which support grouping.
 
 -----
 
@@ -89,37 +89,37 @@ This option allows you to additionally colour a task's title by its correspondin
 Use this option to colour tasks by the colours you have manually assigned.
 
 **No task title colouring (except for due tasks)**\
-Specifies that all tasks should use the default Windows text colour, except for tasks which are 'Overdue' or 'Due Today'.
+Uses the default Windows text colour for all tasks, except when tasks are 'Due' or 'Due Today'.
 
 **'Started' task colour**\
-Specify a colour to use for all tasks which have already been started.
+A colour to use for all tasks which have already been started.
 
 **'Started Today' task colour**\
-Specify a colour to distinguish between tasks that are specifically started 'today' and tasks that have already started.
+A colour to distinguish between tasks that are specifically started 'today' and tasks that have already started.
 
 > **Note**\
 > This colour applies to the whole of 'today', even before a task's start time has occured.
 
 **'Due' task colour**\
-Specify a colour to use for all due and overdue tasks.
+A colour to use for all due and overdue tasks.
 
 > **Note**\
 > this colour will override the task colouring specified above
 
 **'Due Today' task colour**\
-Specify a colour to distinguish between tasks that are due 'today' and tasks that are overdue (due yesterday and before).
+A colour to distinguish between tasks that are due 'today' and tasks that are overdue (due yesterday and before).
 
 > **Note**\
 > This colour applies to the whole of 'today', even after a task's due time has occured.
 
 **Completed task colour**\
-Specify a colour to use for completed tasks.
+A colour to use for completed tasks.
 
 **Flagged task colour**\
-Specify a colour to use for tasks with the flag attribute set.
+A colour to use for tasks with the flag attribute set.
 
 **Reference Task Colour**\
-Specify a colour to use for tasks that are [references to other tasks](reference-tasks).
+A colour to use for tasks that are [references to other tasks](reference-tasks).
 
 > **Note**\
 > This colour overrides the basic task colouring note above but does not override the 'Due', 'Due Today' or 'Completed' task colours.

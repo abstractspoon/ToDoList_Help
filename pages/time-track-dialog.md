@@ -29,10 +29,10 @@ You can also double-click the title bar of the Timer Tracker window to collapse 
 ### Related Fields
 
 **Tasklist**\
-Specifies the containing tasklist of the task to be tracked. Click the ![goto](/ToDoList_Help/images/buttons/goto.png) (Go To Tasklist) button to activate the specified tasklist in the main application window.
+The containing tasklist of the task to be tracked. Click the ![goto](/ToDoList_Help/images/buttons/goto.png) (Go To Tasklist) button to activate the specified tasklist in the main application window.
 
 **Task**\
-Specifies the task to be tracked. Click the ![goto](/ToDoList_Help/images/buttons/goto.png) (Go To Task) button to select the specified task within the specified tasklist.
+The task to be tracked. Click the ![goto](/ToDoList_Help/images/buttons/goto.png) (Go To Task) button to select the specified task within the specified tasklist.
 
 **Start / Stop Button**\
 Starts and stops the timer.

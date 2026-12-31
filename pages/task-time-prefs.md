@@ -64,13 +64,13 @@ Automatically stops the timer at the same time.
 
 **Working Day**
 * **Duration `<value>` hours**\
-Specifies the length of the working day.
+The length of the working day.
 
 * **Beginning at**\
-Specifies the start of the working day. The end time is automatically calculated.
+The start of the working day. The end time is automatically calculated.
 
 * **Lunch Break (added to duration)**\
-Specifies an optional period to allow for lunch. The end time is also automatically adjusted.
+An optional period to allow for lunch. The end time is also automatically adjusted.
 
 **Working Week**
 

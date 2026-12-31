@@ -19,7 +19,7 @@ Shows the colour which would have been used to fill the task background as a nar
 Optionally colours the vertical bar using the application colour associated with the task's current priority.
 
 **Display the following attributes for each task**\
-Specifies which task attributes to display the task title for each 'card'.
+Displays additional task attributes beneath the task title on each 'card'.
 
 * **Hide empty attribute values**\
 Hides all task attributes having no value (eg. An unset date or no text value).
@@ -37,22 +37,22 @@ Shows an empty backlog column even when 'Options > Hide empty columns' is enable
 Choose the attribute to which the columns will relate.
 
 * **Grid**\
-Specifies the custom columns to display.
+The custom columns to display.
 
   * **Column Title**\
-Specifies the title to be shown at the head of the column.
+The title to be shown at the head of the column.
 
   * **Attribute Values Column**\
-Specifies one or more values defining what tasks will appear in the column.
+One or more values defining what tasks will appear in the column.
 
   * **Max Count**\
-Specifies an optional maximum number of allowable items after which dragging to the column will be disabled.
+An optional maximum number of allowable items after which dragging to the column will be disabled.
 
   * **Colour**\
-Specifies an optional colour for the background of the column
+An optional colour for the background of the column
 
 * **Background colour for 'full' columns**\
-Specifies an overriding background colour for those columns containing their maximum number of tasks.\
+An overriding background colour for those columns containing their maximum number of tasks.\
 
 * **'Alt' key overrides 'Max Count' when dragging tasks**\
 Allows the [Alt] key to act as a temporary override when dragging tasks to those columns containing their maximum number of tasks.\

@@ -17,7 +17,7 @@ Creates very simple tables.
 ### Related Fields
 
 **Number of rows**\
-Specifies the initial number of rows in the table.
+The initial number of rows in the table.
 
 > **Note**\
 > New rows can be added (or inserted) by clicking outside the table for a specific row and pressing the `<Enter>` key.
@@ -27,13 +27,13 @@ Specifies the initial number of rows in the table.
 
 
 **Number of columns**\
-Specifies the initial number of rows in the table.
+The initial number of rows in the table.
 
 > **Note**\
 > The number of columns cannot be altered after creation.
 
 **Column Width**\
-Specifies the minimum width of each column in tab-stops.
+The minimum width of each column in tab-stops.
 
 > **Note**\
 > Columns can be resized by dragging horizontally on the column separators.
