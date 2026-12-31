@@ -10,7 +10,8 @@
 
 Provides options to control the vast majority of ToDoList's appearance and behaviour.
 
-**Note**: Individual [Task Views](views) may also provide their own specific preferences.
+> **Note**\
+> Individual [Task Views](views) may also provide their own specific preferences.
 
 -----
 

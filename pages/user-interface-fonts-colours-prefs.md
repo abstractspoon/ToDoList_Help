@@ -29,7 +29,8 @@ Also uses the specified task font for the [Find Tasks Dialog](find-tasks-dialog#
 **Comments font**\
 Specifies the default font to use for displaying [Task Comments](task-comments). This can be overridden in those Comments types which support customising text font attributes.
 
-**Note**: This option is disabled if 'Use same font for 'Comments'' is selected.
+> **Note**\
+> This option is disabled if 'Use same font for 'Comments' is selected.
 
 **Colour 'Priority' column**\
 By default, the priority column is a grayscale box ranging between very light gray (lowest priority) to black (highest priority). If you would prefer colours then you can specify them here.
@@ -49,7 +50,8 @@ Specifies a pre-defined colour scheme to use. Schemes with few colours may use t
 **Show Gridlines**\
 Select this option to gridlines seperating each task row and each attribute column to make scanning across many columns and rows easier.
 
-**Note**: If you use light grey as your normal window background colour then you might find the default gridline colour indistinguishable from the background. Change it here if you need to.
+> **Note**\
+> If you use light grey as your normal window background colour then you might find the default gridline colour indistinguishable from the background. Change it here if you need to.
 
 **Alternate line colour**\
 Specify a background colour for alternate task rows to assist in scanning across columns.
@@ -68,7 +70,8 @@ These options allow you to colour the task text (or background) in a number of d
 **Use a task's colour for its title background**\
 By default, colouring is applied to the task's text foreground colour only. Selecting this option will instead apply colouring to the task's background colour which will give the coloured tasks greater emphasis.
 
-**Note**: Tasks whose text colour is the default Windows text colour (usually black) because no colouring applies will remain unaffected. However, tasks whose text colour has been explicitly set to black ([Menu Bar > Edit > Other Task Attributes](edit-other-attrib-menu) > Set Task Colour) will be affected.
+> **Note**\
+> Tasks whose text colour is the default Windows text colour (usually black) because no colouring applies will remain unaffected. However, tasks whose text colour has been explicitly set to black ([Menu Bar > Edit > Other Task Attributes](edit-other-attrib-menu) > Set Task Colour) will be affected.
 
 **Colour task titles by:**\
 This option allows you to choose an attribute to colour by and then provide a set of values with corresponding colours.
@@ -92,19 +95,22 @@ Specifies that all tasks should use the default Windows text colour, except for 
 Specify a colour to use for all tasks which have already been started.
 
 **'Started Today' task colour**\
-Specify a colour to distinguish between tasks that are specifically started 'today' and tasks that have already started.\
-\
-**Note**: This colour applies to the whole of 'today', even before a task's start time has occured.
+Specify a colour to distinguish between tasks that are specifically started 'today' and tasks that have already started.
+
+> **Note**\
+> This colour applies to the whole of 'today', even before a task's start time has occured.
 
 **'Due' task colour**\
 Specify a colour to use for all due and overdue tasks.
 
-**Note**: this colour will override the task colouring specified above
+> **Note**\
+> this colour will override the task colouring specified above
 
 **'Due Today' task colour**\
-Specify a colour to distinguish between tasks that are due 'today' and tasks that are overdue (due yesterday and before).\
-\
-**Note**: This colour applies to the whole of 'today', even after a task's due time has occured.
+Specify a colour to distinguish between tasks that are due 'today' and tasks that are overdue (due yesterday and before).
+
+> **Note**\
+> This colour applies to the whole of 'today', even after a task's due time has occured.
 
 **Completed task colour**\
 Specify a colour to use for completed tasks.
@@ -115,7 +121,8 @@ Specify a colour to use for tasks with the flag attribute set.
 **Reference Task Colour**\
 Specify a colour to use for tasks that are [references to other tasks](reference-tasks).
 
-**Note**: This colour overrides the basic task colouring note above but does not override the 'Due', 'Due Today' or 'Completed' task colours.
+> **Note**\
+> This colour overrides the basic task colouring note above but does not override the 'Due', 'Due Today' or 'Completed' task colours.
 
 -----
 

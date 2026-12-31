@@ -8,9 +8,11 @@
 
 Presents a vertically scrolling list of calendar months (beginning with the month of the top-left cell in the Calendar View) for navigational purposes and to [optionally display a heat-map](calendar-view-prefs-dialog) for **Start**, **Due**, or **Completion** dates.
 
-**Note**: When one of the months contains 'Today' (see Nov 23 above), that day is highlighted using the colour specified in the application [Font and Colour Preferences](user-interface-fonts-colours-prefs).
+> **Note**\
+> When one of the months contains 'Today' (see Nov 23 above), that day is highlighted using the colour specified in the application [Font and Colour Preferences](user-interface-fonts-colours-prefs).
 
-**Note**: The bar's visibility is configured in the [Calendar Preferences](calendar-view-prefs-dialog).
+> **Note**\
+> The bar's visibility is configured in the [Calendar Preferences](calendar-view-prefs-dialog).
 
 -----
 

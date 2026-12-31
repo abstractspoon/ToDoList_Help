@@ -58,9 +58,11 @@ Displays the [Select New Subtask Parent Dialog](subtask-in-task-dialog) and crea
 **Split Selected Task into Two (2) Equal Subtasks**\
 Creates two subtasks and allocates half of the time estimate to each.
 
-**Note**: This operation cannot be performed on a task which already has subtasks.
+> **Note**\
+> This operation cannot be performed on a task which already has subtasks.
 
-**Note**: If any time has already been spent on the task then this is allocated entirely to the first subtask.
+> **Note**\
+> If any time has already been spent on the task then this is allocated entirely to the first subtask.
 
 **Split Selected Task into 'n' Equal Subtasks**\
 Creates two or more subtasks and splits the time estimate equally between them.

@@ -8,7 +8,8 @@
 
 This context menu provides access to all available commands for [HTML Comments](html-comments).
 
-**Note**: Detailed descriptions of the most common word-processing features have been omitted.
+> **Note**\
+> Detailed descriptions of the most common word-processing features have been omitted.
 
 -----
 

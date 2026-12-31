@@ -22,7 +22,8 @@ Displays the edit control for editing the Project title
 **Maximize Task View**\
 Hides all editing controls (including the comments field) except for the Project Name field and active Task View.
 
-**Note**: You can choose to have the comments field always visible via the preferences.
+> **Note**\
+> You can choose to have the comments field always visible via the preferences.
 
 **Maximize Comments**\
 Hides all editing controls (including the active Task View) except for the Project Name field and Task Comments.
@@ -136,7 +137,8 @@ Toggles the current filter on and off, if you need to quickly see tasks that are
 **Refresh Filter**\
 Updates the filter on the active tasklist. Useful if you have made a change to the tasklist which would be reflected by the current filter.
 
-**Note**: this action is only necessary if you have turned off automatic re-filtering in the preferences.
+> **Note**\
+> this action is only necessary if you have turned off automatic re-filtering in the preferences.
 
 **Activate Filter**\
 Displays the same list of available filters as the [Filter Bar](filter-bar#filter-fields).

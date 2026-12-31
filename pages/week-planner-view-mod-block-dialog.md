@@ -8,9 +8,11 @@
 
 Edits all the time blocks within a series.
 
-**Note**: Use the adjacent checkboxes to control which edits should be applied.
+> **Note**\
+> Use the adjacent checkboxes to control which edits should be applied.
 
-**Note**: This will overwrite any manual (drag) edits.
+> **Note**\
+> This will overwrite any manual (drag) edits.
 
 -----
 

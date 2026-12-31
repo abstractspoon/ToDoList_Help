@@ -14,7 +14,8 @@ Presents the tasklist as a single 'flat' list without the hierarchical indentati
 * Find all tasks whose names begin with 'Fix' (sort by Title)
 * Find all tasks falling within a certain date range (sort by Start or Due Dates)
 
-**Note**: Having found and selected your tasks of interest, you can switch back to the [Task Tree](tree-view) and have those same tasks remain selected even though they may be far apart within the hierarchy.
+> **Note**\
+> Having found and selected your tasks of interest, you can switch back to the [Task Tree](tree-view) and have those same tasks remain selected even though they may be far apart within the hierarchy.
 
 -----
 
@@ -49,7 +50,8 @@ To move one or more pre-selected tasks to a different location (or parent) you h
 
 * 'Cut and Paste' the selected tasks using the keyboard and/or mouse (`<Ctrl+X>`, `<Ctrl+V>`)
 
-**Note**: Changing the task hierarchy is disabled in the List View via other means because the unstructured nature of the list makes the end results are very difficult to predict and impossible to represent.
+> **Note**\
+> Changing the task hierarchy is disabled in the List View via other means because the unstructured nature of the list makes the end results are very difficult to predict and impossible to represent.
 
 -----
 
