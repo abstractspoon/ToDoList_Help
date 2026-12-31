@@ -14,7 +14,8 @@
 
 Adds time to the task log file, whether manually or as a result of Time Tracking.
 
-**Note**: Log entries are always appended to the end of the log file for performance reasons.
+> **Note**\
+> Log entries are always appended to the end of the log file for performance reasons.
 
 -----
 

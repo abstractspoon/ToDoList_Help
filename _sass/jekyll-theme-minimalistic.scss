@@ -24,9 +24,6 @@ img {
 }
 
 .logo {
- /* -webkit-border-radius: 100%;
-  -moz-border-radius: 100%;
-  border-radius: 100%; */
   margin-bottom: 10px;
   max-width: 90%;
 }
@@ -131,10 +128,9 @@ ul.link:last-child {
 }
 
 blockquote {
-  border-left: 1px solid var(--clr-splitter-blockquote-and-section);
-  margin: 0;
-  padding: 0 0 0 20px;
-  font-style: italic;
+  border: 1px solid #888888;
+  margin: 20px 80px 20px 30px;
+  padding: 10px 20px 0px 20px;
 }
 
 code, pre {

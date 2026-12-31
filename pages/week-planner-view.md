@@ -54,14 +54,17 @@ Does not support:
 **Dragging the ends of a task**\
 Dragging the ends will adjust the task's start or due date, effectively changing its duration.
 
-**Note**: A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
+> **Note**\
+> A task with a dependency cannot have its start date dragged because this is defined by the end date of its dependency.
 
 **Dragging the middle of a task**\
 Dragging a task anywhere other than its ends will move the entire task without changing its duration.
 
-**Note**: A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
+> **Note**\
+> A task with a dependency cannot be dragged because its position is defined by the end date of its dependency.
 
-**Note**: A task can also be dragged between the upper and lower panes to switch from a multi-day tasks to a intra-day task, or vice versa.
+> **Note**\
+> A task can also be dragged between the upper and lower panes to switch from a multi-day tasks to a intra-day task, or vice versa.
 
 **Single-clicking a task's icon**\
 Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-dialog) just as if you had accessed it so via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).

@@ -23,12 +23,14 @@ Again this helps reduce visual clutter by not rendering the time or cost when it
 **Display dates in ISO format**\
 The ISO date format is non-locale specific format which ensures that no matter where you are, dates will always look identical.
 
-**Note**: ToDoList always stores dates in ISO format when saving them to disk or when exporting.
+> **Note**\
+> ToDoList always stores dates in ISO format when saving them to disk or when exporting.
 
 **Include the weekday when displaying dates**\
 This option displays the abbreviated weekday in front of the date.
 
-**Note**: Without this option set dates are aligned to the left of the column, with it they are aligned to the right, just to make scanning the dates easier.
+> **Note**\
+> Without this option set dates are aligned to the left of the column, with it they are aligned to the right, just to make scanning the dates easier.
 
 **Round 'Time Periods' to whole numbers**\
 This simplifies the display of task times without changing the actual values recorded. Again just to make scanning the tasklist easier.
@@ -36,7 +38,8 @@ This simplifies the display of task times without changing the actual values rec
 **Display 'Time Periods' times in HMS format**\
 This displays times in (what's referred to in TDL as) HMS format. This is not specifically Hours, Minutes, and Seconds. For example, 1.5 hours becomes 1h30m, and 2.75 days becomes 2d6h. If a task is estimated at 50 hours, where 1 day = 8 hours and one week = 5 days, then the value displayed is 1w1d. Large hour values display like 2y5m - that's 2 years and 5 months with days truncated.
 
-**Note**: the length of a week and the length of a day are those specified elsewhere in the Preferences.
+> **Note**\
+> the length of a week and the length of a day are those specified elsewhere in the Preferences.
 
 **Append the user's 'Created By' name when pasting the 'Date/Time'**\
 Include the user's name (as specified in the [Preferences](task-defaults-prefs)) after the pasted date and/or time.
@@ -59,7 +62,8 @@ This option moves the checkbox for marking a task as complete tight up against t
 **Strike-through completed tasks**\
 This useful for easily identifying which tasks are completed.
 
-**Note**: If you use a high resolution display you might find that the default struck-through font used for completed tasks is virtually unreadable, in which case deselect this option.
+> **Note**\
+> If you use a high resolution display you might find that the default struck-through font used for completed tasks is virtually unreadable, in which case deselect this option.
 
 **Hide '% Complete' for completed tasks**\
 To help highlight incomplete tasks and to maintain a less cluttered task list you can have ToDoList not display '100%' for completed tasks.
@@ -103,12 +107,14 @@ This option renders any additional comments after a task's title text in the Tas
 * **Display only the first line of comments**\
 This is a useful device that you can use to selectively show and hide the comments that are displayed after the task title. To hide the comments simply make the fist line of the comments blank.
 
-**Note**: the task view horizontal scrollbar will not extend to accommodate this extra text so not all of the comment may be visible.
+> **Note**\
+> the task view horizontal scrollbar will not extend to accommodate this extra text so not all of the comment may be visible.
 
 **Show Parent tasks with a folder icon**\
 This helps to pick out parent tasks by associating a folder icon with them.
 
-**Note**: Manually specifying an icon will override the parent folder icon.
+> **Note**\
+> Manually specifying an icon will override the parent folder icon.
 
 **Show columns on the right of the task tree**\
 This displays the task title at the left most column and the rest of the columns to the right.

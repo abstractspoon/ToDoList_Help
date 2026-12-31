@@ -10,7 +10,8 @@
 
 This comments type presents as a simple text editor, and stores comments in [Markdown Format](https://en.wikipedia.org/wiki/Markdown), which is plain text with embedded formatting codes.
 
-**Note**: This plugin uses the excellent 3rd-party [Markdig](https://www.nuget.org/packages/Markdig) component to render the markdown to HTML.
+> **Note**\
+> This plugin uses the excellent 3rd-party [Markdig](https://www.nuget.org/packages/Markdig) component to render the markdown to HTML.
 
 
 ### Left (or Top) Pane
@@ -31,7 +32,8 @@ The context menu in the [left pane](#left-pane) provides access to all available
 
 ![markdown-comments-context-menu](/ToDoList_Help/images/screenshots/markdown-comments-context-menu.png)
 
-**Note**: Detailed descriptions of the most common word-processing features have been omitted.
+> **Note**\
+> Detailed descriptions of the most common word-processing features have been omitted.
 
 **Check Spelling...**\
 Runs the the [Spell Checker](spell-check-dialog).

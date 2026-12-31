@@ -102,18 +102,22 @@ Sorts tasks by the amount of time that has been spent on them.
 **Version**\
 Sorts tasks by their version.
 
-**Note**: Selecting one of these operations has the same effect as clicking on the tasklist column headers.
+> **Note**\
+> Selecting one of these operations has the same effect as clicking on the tasklist column headers.
 
-**Note**: Sorting twice on the same column will toggle the search direction.
+> **Note**\
+> Sorting twice on the same column will toggle the search direction.
 
-**Note**: Custom Attributes which have the 'Sortable' Feature will also appear here.
+> **Note**\
+> Custom Attributes which have the 'Sortable' Feature will also appear here.
 
 -----
 
 **Unsorted**\
 Returns tasks to an unsorted state.
 
-**Note**: This is the default sort state for new tasklists.
+> **Note**\
+> This is the default sort state for new tasklists.
 
 -----
 
