@@ -9,7 +9,7 @@
 ### General
 
 **Preview results**\
-Select this option to have the results of the export displayed for you to preview. This option is ignored for exports resulting from auto-saved tasklists.
+Automaticalloy opens the exported file in the application registered for its file extension. Not applied to auto-exports resulting from saving a tasklist.
 
 **Export attributes in visible columns only**\
 This is useful if certain columns are not relevant to your usage of ToDoList.

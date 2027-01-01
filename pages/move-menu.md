@@ -23,13 +23,13 @@ Immediately scrolls the selected task into view.
 -----
 
 **Navigate Back**\
-ToDoList keeps a history of the various task selections you have made, similar in concept to the Back/Forward history in your browser. This option takes you to the previous selection in the list (similar to 'Back' in your browser).
+Moves back one place in the task selection history.
 
 > **Note**\
-> if you move to a previous selection and then explicitly change the selection by clicking on a task in the tasklist, 'Forward' items are cleared (just as in your browser).
+> Manually changing the selection after navigating backwards will clear the selection history forward of that point.
 
 **Navigate Forward**\
-This option takes you to the next selection in the list (similar to 'Forward' in your browser).
+Move forward one place in the task selection history. 
 
 -----
 

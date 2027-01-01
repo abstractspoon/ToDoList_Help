@@ -43,7 +43,7 @@ This will archive completed tasks to a separate task list based on the settings 
 If you keep the Find Tasks dialog open all the time then ToDoList can update the search results whenever you open a new tasklist.
 
 **Expand all tasks**\
-This will expand all tasks so that every task is visible. If this option is not checked, a tasklist will open with the expand/collapse status as when it was last closed.
+Expands all parent tasks eevry time the tasklist is opened. Otherwise, only the previously expanded parent task will be restored.
 
 -----
 
@@ -60,7 +60,7 @@ This will remove the completed tasks from the tasklist after they have been arch
 This will not remove tasks if they have the flag attribute set.
 
 **Only when all the task's subtasks and siblings are also complete**\
-This option will prevent ToDoList from removing completed tasks until all the task's siblings and subtasks have been completed. This is useful when you are calculating a task's completion state based on the completion state of its children.
+Prevents archiving until all the task's siblings and subtasks have been completed. This is useful when you are calculating a task's completion state based on the completion state of its children.
 
 **Display a warning if I attempt to add or delete tasks from an archive**\
 Because the archive represents a record of exactly what tasks were completed you may want to ensure that it is not modified. Unfortunately you can't set the read-only flag, else the archiving won't work either. This option will ensure that any accidental edits produce a warning before the change is made.
@@ -72,7 +72,7 @@ Because the archive represents a record of exactly what tasks were completed you
 ![file-actions-switching-prefs](/ToDoList_Help/images/screenshots/file-actions-switching-prefs.png)
 
 **Notify me of all tasks due (and overdue)**\
-This will notify you of any due and overdue tasks in the tasklist becoming active. The options are exactly the same as seen above, under [After Loading a Tasklist](#after-loading-a-tasklist).
+Displays a list of all due and overdue tasks in the activated tasklist. The options are exactly the same as seen above, under [After Loading a Tasklist](#after-loading-a-tasklist).
 
 -----
 
@@ -92,10 +92,10 @@ Check to avoid styling on the comments which might not translate well in HTML.
 By default the HTML is produced by ToDoList's internal HTML engine, but you can optionally specify a stylesheet to be used to transform the XML. This is the equivalent of a Transform operation filtered by Due tasks.
 
 **Show task titles only**\
-This option cuts out all task attributes except the task title for a much leaner view.
+Excludes all task attributes except the task title for a much leaner view.
 
-**Only display tasks allocated to 'x'**\
-This allows you to specify a person's name so that, for instance, you only get notified about your due and overdue tasks.
+**Only display tasks allocated to `<person>`**\
+Lists only those tasks assigned to the specified individual.
 
 -----
 
@@ -110,13 +110,13 @@ eg. `Testing.6_9_6_0.2015-08-18_22-35-35.tdl`
 ![file-actions-backup-prefs](/ToDoList_Help/images/screenshots/file-actions-backup-prefs.png)
 
 **Keep backup copies of tasklists before saving**\
-Select this option to keep backups, when unchecked the section is disabled.
+Preserves snapshots of all tasklists whenever they are saved. Used for forensic purposes and to recover from data loss due to crashes or other interruptions.
+
+> **Note**\
+> It is recommented that you always enable backups!
 
 **Backup to Folder**\
-By default backups are stored in a folder named 'backups' in the same location as the tasklist. This option allows you to change this. It's useful if you want to have backups stored in a central location whilst your tasklists are in various other locations.
-
-Under the folder control you have options to provide more information about the folder:
-
+An alternative location for storing backups and how that location is to be handled:
 * **Folder is relative to tasklist**
 * **Folder is relative to the application**
 * **Folder is full path**
@@ -148,7 +148,7 @@ Helpful when making changes and then minimizing, or when moving to another appli
 A save is performed before a [User-Defined Tool](user-defined-tools) is executed, because external tools typically operate on the tasklist file.
 
 **Automatically export after saving**\
-Select this option if you want to auto-generate a web page or other type of report whenever you save changes to your tasklist.
+Combines saving a tasklist with silently exporting it to the specified format.
 
 * **HTML format**\
 An HTML rendering of the tasklist is saved to the tasklist folder as \<tasklist name\>.html. (See **Export to folder** below.)\
@@ -160,12 +160,14 @@ This allows an XSLT translation to be applied to the data to customize the repor
 This lists the same formats as the [Export Tasks Dialog](export-tasks-dialog).
 {% include_relative includes/export-format-common.md %}
 
+> **Note**\
+> It is assumed that the specified exporter has already been appropriately configured.
 
 * **Export filtered tasks only**\
-This checkbox limits the output to the tasks visible with the filter which is active at 'save time'.
+Exports only those tasks matching the current filter.
 
 * **Export to folder**\
-Rather than sending the report to the same folder as the tasklist, a different folder can be specified here.
+Saves the exported file to a location other than the same folder as the tasklist, which is the default.
 
 -----
 

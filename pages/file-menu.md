@@ -31,10 +31,10 @@ Allows you to reload the active tasklist should it have been changed outside of 
 -----
 
 **Open Archive**\
-Each tasklist may have a corresponding archive file where completed tasks are moved to periodically (see Tools > Archive Completed Tasks). Occasionally you may need to restore an archived task or need to look in the archive file to report on what tasks were completed. This option allows easy access.
+Each tasklist may have a corresponding archive file where completed tasks are moved to periodically (see Tools > Archive Completed Tasks). Occasionally you may need to restore an archived task or need to look in the archive file to report on what tasks were completed. 
 
 > **Note**\
-> you could also open the archive via **File > Open Tasklist**.
+> An archive can also be opened via **File > Open Tasklist**.
 
 -----
 
@@ -78,7 +78,7 @@ You are prompted to enter and verify a password. A password prompt displays when
 > This is the way to password-protect a tasklist. The tasklist is encrypted so that no one can see the data without the password, even if the file is opened with other tools.
 
 > **Note**\
-> Encryption occurs when you next save the tasklist, not at the point you provide your password.
+> Encryption occurs when the tasklist is next saved, not when the password is provided.
 
 When a tasklist is encrypted, a checkmark will be displayed next to the **Encrypt Tasklist** file item. Selecting this option again will allow you to turn off encryption after you have and entered the correct password.
 

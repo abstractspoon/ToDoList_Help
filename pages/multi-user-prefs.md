@@ -15,19 +15,26 @@ Provides options allowing multiple persons to access the same tasklist on a Wind
 ![multi-user-file-prefs](/ToDoList_Help/images/screenshots/multi-user-file-prefs.png)
 
 **Check the status of remote tasklists only every 'n' seconds**\
-Continually checking the status of files on slow networks can slow ToDoList down. This option allows you to fine tune how often the checking occurs.
+Restricts the status checking of open tasklists on (possibly slow) networks to the specified frequency.
 
 **If a tasklist's status changes to writable:**\
-This is useful if your task list resides in a 3rd party source control database which uses a file's read-only attribute to indicate its checkout status. With this option enabled, ToDoList will monitor the file's status and take your selected action when the file becomes writable:
+Instructs ToDoList on how to proceed if it detects that the read-only status of an open tasklist has changed:
 
 * Ask me if I want to reload it
 * Reload it without asking me
 * Reload it and notify me
 
-The notification is a small form that pops up while ToDoList is visible. No notification is displayed if the application is minimised.
+The notification message appears adjacent to the tray notification area.
 
 **If a tasklist's timestamp changes:**\
-Similar to above, if a co-worker modifies a file across the network and saves it, you can use this option to have ToDoList notify you or reload the file automatically. The actions to select are the same as above.
+Instructs ToDoList on how to proceed if it detects that the timestamp of an open tasklist has changed:
+
+* Ask me if I want to reload it
+* Reload it without asking me
+* Reload it and notify me
+
+The notification message appears adjacent to the tray notification area.
+
 
 -----
 

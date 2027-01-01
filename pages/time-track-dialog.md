@@ -41,7 +41,7 @@ Starts and stops the timer.
 Displays the Time Estimate and Spent of the specified task, and updates the Time Spent as time is tracked.
 
 **Elapsed Time**\
-Displays the amount of time tracking the specified task. Click the ![clear](/ToDoList_Help/images/icons/clear.png) (Reset Elapsed Time) button at any time to clear this field.
+Displays the amount of time-tracking the specified task. Click the ![clear](/ToDoList_Help/images/icons/clear.png) (Reset Elapsed Time) button at any time to clear this field.
 
 -----
 

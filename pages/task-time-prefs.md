@@ -14,27 +14,27 @@ Configures [Time Tracking](time-tracking), and defines the **Working Day/Week** 
 
 ![time-track-prefs](/ToDoList_Help/images/screenshots/time-track-prefs.png)
 
-Time tracking is a simple device that lets you start and stop a 'clock' whenever you are working on a task and then have the elapsed time added to the 'Time Spent' attribute.
+Time-tracking is a simple device that lets you start and stop a 'clock' whenever you are working on a task and then have the elapsed time added to the 'Time Spent' attribute.
 
 **Show the Time-Tracker window whenever a task's time is tracked**\
-Brings the [Time Tracker](time-track-dialog) window to the foreground whenever time tracking is started.
+Brings the [Time Tracker](time-track-dialog) window to the foreground whenever time-tracking is started.
 
 **Continue time-tracking a task even when**
 
 * **the task is not selected**\
-Untick this option if you want time tracking to stop when the tracked task loses its selection.
+Pauses time-tracking when the tracked task is de-selected. Time-tracking resumes when the task is re-selected.
 
 * **the tasklist containing the task is not active**\
-Untick this option if you want time tracking to stop when you switch away from the tasklist containing the tracked task.
+Pauses time-tracking when the tasklist containing the tracked task is de-activated. Time-tracking resumes when the tasklist is re-activated.
 
 * **a screensaver is running or the desktop is locked**\
-Untick this option if you want time tracking to stop when you lock your desktop (`<Win+L>`) or when a screensaver is running ie You go to a meeting relating to the tracked task.
+Pauses time-tracking when the computer is locked or otherwise disabled. Time-tracking resumes when the computed is re-activated.
 
 * **the computer is hibernated or in stand-by**\
-Untick this option if you want time tracking to stop when you hibernate your computer or put it into stand-by.
+Pauses time-tracking when the computer has been hibernated put it into stand-by. Time-tracking resumes when the computer is re-activated.
 
 **Tracking a new task should stop tracking of tasks in all other open tasklists**\
-This option ensures that there is only ever one task being tracked at any one time.
+Ensures that there is only ever one task being tracked at any given time.
 
 **Log tracked time**\
 For each start/stop sequence this option saves information about the sequence to a .csv file, the idea being that at a later date (weekly or monthly) you can load this into Excel (or Open Office) and generate a report from each entry.
@@ -45,10 +45,10 @@ By default all start/stop sequences for each tasklist are stored in the same .cs
 * **Display confirmation dialog for each period logged**\
 Displays the [Add Time to Task Log File Dialog](log-task-time-dialog) prior to updating the log file.
 
-**Allow time tracking on parent tasks**\
-By default, a parent task's time spent is simply the accumulated time spent of all its subtasks. As a result (by default) the attribute field of a parent task is disabled and time tracking is disabled. This option allows time tracking on parent tasks and also allows manual times to be added to parent tasks.
+**Allow time-tracking on parent tasks**\
+By default, a parent task's time spent is simply the accumulated time spent of all its subtasks. As a result (by default) the attribute field of a parent task is disabled and time-tracking is disabled. This option allows time-tracking on parent tasks and also allows manual times to be added to parent tasks.
 
-**When time-tracking remind me every 'n' minutes**\
+**When time-tracking remind me every `<value>` minutes**\
 Displays a notification after the [Time Tracker](time-track-dialog) has been running for the specified amount of time.
 * **Play this sound**\
 Plays the specified sound file at the same time.

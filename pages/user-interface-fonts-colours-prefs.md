@@ -27,10 +27,7 @@ Also uses the specified task font for the [Reminder Notification Window](show-re
 Also uses the specified task font for the [Find Tasks Dialog](find-tasks-dialog#results) Results pane.
 
 **Comments font**\
-The default font to use for displaying [Task Comments](task-comments). This can be overridden in those Comments types which support customising text font attributes.
-
-> **Note**\
-> This option is disabled if 'Use same font for 'Comments' is selected.
+The default font to use for displaying [Task Comments](task-comments). This can be overridden in those Comments types which support customising text font attributes. Disabled if 'Use same font for Comments' is selected.
 
 **Colour 'Priority' column**\
 By default, the priority column is a grayscale box ranging between very light gray (lowest priority) to black (highest priority). If you would prefer colours then you can specify them here.
@@ -48,16 +45,13 @@ Without going into a deep explanation of HSL (Hue-Stauration-Luminance), basical
 A pre-defined colour scheme to use. Schemes with few colours may use the same colour for adjacent Priority values.
 
 **Show Gridlines**\
-Select this option to gridlines seperating each task row and each attribute column to make scanning across many columns and rows easier.
-
-> **Note**\
-> If you use light grey as your normal window background colour then you might find the default gridline colour indistinguishable from the background. Change it here if you need to.
+Displays horizontal lines between tasks and veretical lines between columns in the specified colour.
 
 **Alternate line colour**\
-A background colour for alternate task rows to assist in scanning across columns.
+A background colour for alternate task rows to assist in horizontal scanning.
 
 **Group header background colour**\
-A background colour to be used for 'Group Headers' in those Task Views which support grouping.
+A background colour for rendering 'Group Headers' in the [List View](list-view), [Kanban View](kanban-view), [Attribute Editor](ui-attrib-editor), and [Find Tasks Results](find-tasks-dialog).
 
 -----
 
@@ -74,19 +68,19 @@ By default, colouring is applied to the task's text foreground colour only. Sele
 > Tasks whose text colour is the default Windows text colour (usually black) because no colouring applies will remain unaffected. However, tasks whose text colour has been explicitly set to black ([Menu Bar > Edit > Other Task Attributes](edit-other-attrib-menu) > Set Task Colour) will be affected.
 
 **Colour task titles by:**\
-This option allows you to choose an attribute to colour by and then provide a set of values with corresponding colours.
+Specifies a task attribute whose values are mapped to colours.
 
 * **Set**\
-After typing a new value click this button to assign a colour to the value
+Assigns a colour to the value.
 
 * **Populate**\
-Click this button to pre-populate the list with the [default attribute values](task-defaults-prefs) for the chosen attribute.
+Populates the list with the currently stored list of values for the attribute.
 
 **Colour task titles by Priority**\
 This option allows you to additionally colour a task's title by its corresponding priority colour. This allows you to hide the priority column and also give a task's priority better visibility.
 
 **Colour task titles by assigned colours**\
-Use this option to colour tasks by the colours you have manually assigned.
+Colour tasks by the colours manually assigned in the [Attribute Editor](ui-attrib-editor).
 
 **No task title colouring (except for due tasks)**\
 Uses the default Windows text colour for all tasks, except when tasks are 'Due' or 'Due Today'.

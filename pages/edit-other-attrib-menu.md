@@ -18,7 +18,7 @@ Provides access to most task editing commands.
 ### Menu Items
 
 **Set Task Colour...**\
-Sets the color of the selected tasks title text. This option is disabled if you have chosen to have tasks coloured by their priority in Preferences. See also [Fonts and Colours Preferences](user-interface-fonts-colours-prefs).
+Sets the color of the selected tasks title text. Disabled if you have chosen to have tasks coloured by their priority in Preferences. See also [Fonts and Colours Preferences](user-interface-fonts-colours-prefs).
 
 **Clear Task Colour**\
 Clears the previously set colour for the selected tasks.
@@ -83,13 +83,7 @@ Displays the standard open file dialog for you to associate a file with the sele
 > Multiple files may be associated with the same task.
 
 **Open Task File Link**\
-Displays/Runs the file or URL associated with a task.\
-
-> **Note**\
-> While more than one file link can be associated with a task, this option currently only allows the first link/file to be opened. 
-
-> **Note**\
-> this option is disabled if no file is referenced, or it displays the path of the referenced file.
+Displays/Runs the first file or URL associated with a task. Disabled if no file is referenced by the task.
 
 -----
 

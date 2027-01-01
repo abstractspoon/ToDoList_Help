@@ -1,6 +1,6 @@
 # Tracking Task Time
 
-ToDoList facilitates task management with a time tracking feature, allowing time to be easily logged for specific tasks. This feature is of value to anyone who needs to track time for managers or clients.
+ToDoList facilitates task management with a time-tracking feature, allowing time to be easily logged for specific tasks. This feature is of value to anyone who needs to track time for managers or clients.
 
 In the grid is a column with a clock icon . On clicking that column for a task row, the timer starts for that task. When the timer is clicked again to turn it off, the time is logged. The task ID, name, start time, end time, duration, and other details are stored in a CSV file from which reports can be generated.
 

@@ -54,7 +54,7 @@ Click this button to assign your new shortcut to the menu item.
 > If you make a mistake or decide that you don't want to apply the modified shortcuts, simply click the `<Backspace>` key to erase the shortcut and re-click 'Assign'. Alternatively, just `<Cancel>` out of the Preferences dialog.
 
 **Show menu item IDs**\
-This option displays the internal numeric value of the menu command after the item name, and is helpful when you want to use the `-cmd` commandline option to execute a menu command from a script or a [User Defined Tool](user-defined-tools).
+Displays an additional column containing the internal numeric value for each menu command. These menu commands can be used with the `-cmd` commandline option to execute a menu command from a script or a [User Defined Tool](user-defined-tools).
 
 -----
 

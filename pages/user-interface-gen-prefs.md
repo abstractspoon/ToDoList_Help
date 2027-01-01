@@ -29,9 +29,9 @@ Places the [Task Comments](task-comments) relative to the active task-view:
 **'Stack' edit fields and comments when they occupy the same position (left, right, or below)**\
 This option only has effect when [Comments](task-comments) and [Attribute Fields](task-attributes) are both placed on the same side of the [Task View](views). As an example of how this affects the display:
 
-* When both are at the bottom, and this field is unchecked, the attribute Editor will appear above the Task Comments.
+* When both are at the bottom, and this field is <ins>unchecked</ins>, the attribute Editor will appear above the Task Comments.
 
-* When both are at the bottom, and this field is checked, Task Comments will display on the bottom left and the Attribute Editor on the bottom right.
+* When both are at the bottom, and this field is <ins>checked</ins>, Task Comments will display on the bottom left and the Attribute Editor on the bottom right.
 
 **'Stack' comments above (or left of) edit fields**\
 Reverses the default order of stacking noted above.
@@ -40,13 +40,10 @@ Reverses the default order of stacking noted above.
 Use this to trim unwanted menu commands off the menu.
 
 **Move the input focus to the tasklist when the [Enter] is pressed**\
-Wherever the focus is, this option will move the focus back to the tasklist when the `<Enter>` key is pressed.
-
-> **Note**\
-> This behaviour is not enabled on the [Comments](task-comments) field because the usual intent then is to create a new line.
+Moves the focus back to the tasklist when the `<Enter>` key is pressed, except when the focus is in the [Comments](task-comments) field because the usual intent then is to create a new line.
 
 **Use the following colour theme**\
-ToDoList comes with some [simple themes](file-folders). Use one of the predefined themes or write one of your own using one of the predefined themes as a template.
+A list of themes for colouring the main user-interface.
 
 **Show default task icons in icon selection dialog**\
 ToDoList comes with a 100 built-in icons with which to tag your tasks. Enable this option if you want to supply your own icons instead.
@@ -113,10 +110,10 @@ Supports clicking on column headers to resort the active task view by that colum
 ![ui-gen-toolbar-prefs](/ToDoList_Help/images/screenshots/ui-gen-toolbar-prefs.png)
 
 **'New Task' button places task...**\
-Because there are more than one 'New Task' menu commands this option allows you to control which one the toolbar button refers to.
+Specifies which of the 'New Task' menu commands will be executed when the toolbar button is clicked.
 
 **'New Subtask' button places subtask...**\
-Because there are more than one 'New Subtask' menu commands this option allows you to control which one the toolbar button refers to.
+Specifies which of the 'New Subtask' menu commands will be executed when the toolbar button is clicked.
 
 -----
 
@@ -125,13 +122,13 @@ Because there are more than one 'New Subtask' menu commands this option allows y
 ![ui-gen-comments-prefs](/ToDoList_Help/images/screenshots/ui-gen-comments-prefs.png)
 
 **Show comments even when the task view is maximised**\
-The option ensures that the Comments field remains visible when you select ['Menu Bar > View > Maximise Tasklists](view-menu)'.
+Ensures that the Comments field remains visible when you select ['Menu Bar > View > Maximise Tasklists](view-menu)'.
 
 **Update all tasklists when the comments field is resized**\
-This option ensures that the comments field remains the same height or width regardless of which tasklist you change it on.
+Ensures that the comments field remains the same height or width regardless of which tasklist you switch to.
 
 **Include web link when pasting browser content**\
-Appends a hyperlink back to the web page from which content is pasted.
+Appends a hyperlink back to the origin web page from which the content was copied.
 
 -----
 
@@ -140,13 +137,16 @@ Appends a hyperlink back to the web page from which content is pasted.
 ![ui-gen-tabbar-prefs](/ToDoList_Help/images/screenshots/ui-gen-tabbar-prefs.png)
 
 **Hide tab bar when only one tasklist is open**\
-If you prefer a more consistent user interface then deselecting this option will ensure that the tab bar is always visible even when you only have a single task list open.
+Removes the [Tasklist Tab Bar](ui-tasklist-tabbar) when only a single tasklist is loaded.
 
 **Stack tab bar items**\
-Choosing this option if you want to be able to see every tab at all times. Without this option Windows provided scrollbuttons to enable you to scroll tabs into view.
+Displays loaded tasklist tabs in multiple rows when the alternative would be to present a single row with scroll-buttons at the right-hand end for scrolling tabs into view.
 
 **Keep tabs ordered by name**\
-As you load tasklists this option will keep their tabs ordered alphabetically.
+Ensures that tasklist tabs remain alphabetically sorted from left to right.
+
+> **Note**\
+> Combining this option with stacked tabs can produce counter-intuitive results because Windows can reorder the rows when a tab is selected.
 
 -----
 

@@ -30,7 +30,7 @@ Each tab may display one of the following icons:\
 * ![missing](/ToDoList_Help/images/icons/missing.png) Indicates a previously loaded tasklist which could not be found at startup.
 * ![checkedin](/ToDoList_Help/images/icons/checkedin.png) Indicates a source-controlled tasklist which is 'checked in' and <ins>cannot be edited</ins>.
 * ![checkedout](/ToDoList_Help/images/icons/checkedout.png) Indicates a source-controlled tasklist which is 'checked out' and <ins>can be edited</ins>.
-* ![tracked](/ToDoList_Help/images/icons/tracked.png) Indicates that the tasklist is currently [time tracking](time-tracking) a task.
+* ![tracked](/ToDoList_Help/images/icons/tracked.png) Indicates that the tasklist is currently [time-tracking](time-tracking) a task.
 
 -----
 

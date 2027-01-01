@@ -20,22 +20,23 @@ Configures ToDoList's behaviour at the application level.
 Select the language you want for displaying ToDoList's user interface. You will be prompted to restart ToDoList after you close the [Preferences Dialog](preferences-dialog).\
 
 * **Enable support for Right-to-Left (RTL) user input**\
-If you have select an RTL language (currently only 'Hebrew') in the option above this option will be automatically selected you give you the best experience when entering RTL text. If this is not wanted you can deselect the option manually.
+Makes a very rough attempt to reverse the direction of input fields for RTL languages (eg. Hebrew).
 
 **Keep ToDoList on top when visible**\
 Keeps ToDoList above other windows when it is not minimized. However, to avoid possible confusion ToDoList is made non-topmost whilst it is maximized, else it would prevent you accessing any windows beneath it.
 
 **Always show ToDoList when it starts up**\
-By default, ToDoList will adopt the state it was last in before it was closed. This option ensures that you will always see ToDoList when it starts up regardless of the state it was last in.
+Displays ToDoList and brings it to the foreground at startup, regardless of the state it was in when it was last closed>.
 
 **Restore previously opened tasklists on startup**\
-Reloads the same tasklists which were open when you last closed ToDoList.
+Reloads the same tasklists which were open when ToDoList was last closed.
 
 **Minimize ToDoList to the System Tray when:**\
-Select this option if you don't want ToDoList cluttering up your taskbar when not in use. You can also choose which of the window buttons (Minimize or Close or both) is used as the trigger for minimizing to the system tray.
+Replaces ToDoList's taskbar button with a tray notification icon, which can be used to restore TodOList to the screen. Right-clicking the notification icon will display the following popup menu:\
+//TODO
 
 **Toggle visibility on clicking the tray icon**\
-Clicking on ToDoList's tray icon will display ToDoList and bring it to the foreground. With this option, clicking the icon repeatedly will show and hide ToDoList alternately.
+Clicking on ToDoList's tray icon will display ToDoList and bring it to the foreground. Repeatedly clicking the icon will repeatedly show and hide ToDoList alternately.
 
 **Minimise ToDoList when [Escape] is pressed**\
 Hides ToDoList (to the 'System Tray') when you press `<Escape>`.
@@ -50,7 +51,7 @@ Prompts you to confirm a delete decision in case you clicked the toolbar button 
 By default, ToDoList restricts itself to a single instance and opens new tasklists within that one instance. If you would prefer to have a separate instance of ToDoList per tasklist or per configuration, then select this option.
 
 **Global Hotkey**\
-Allows you to define a key combination that when pressed will bring ToDoList to the foreground whether its behind other windows, minimized or hidden in the system tray. This option is only enabled when the above option to "Allow multiple instances" is Disabled, otherwise there would be confusion about which window to bring to the foreground.
+Defines a key combination that when pressed will bring ToDoList to the foreground whether its behind other windows, minimized or hidden in the system tray. Enabled only when 'Allow multiple instances' is Disabled, otherwise there would be confusion about which window to bring to the foreground.
 
 **Enable '.tdl' as a file extension for tasklists**\
 Allows you to open tasklists by double clicking them in Explorer.
@@ -68,7 +69,10 @@ By default, ToDoList maintains a list of the last 16 tasklists that you opened a
 If your most recently used list contains old or deleted tasklists then click this button to reset the list.
 
 **Automatically check for updates on startup**\
-Updates to ToDoList can be downloaded from the web. If this option is enabled, the first time ToDoList is started each day it will check for updates and advise if there is a new release available.
+Instructs ToDoList to check (no more than once a day) for an updated version to download. 
+
+> **Note**\
+This involves downloading a static text file containing details of the update from www.abstracpsoon.com, and involves NO INFORMATION OF ANY KIND BEING TRANSMITTED TO THE SERVER.
 
 **Save passwords between sessions, for tasklists stored in other repositories (Open From..., Save To...)**\
 This feature is deprecated and will be removed in a future release.

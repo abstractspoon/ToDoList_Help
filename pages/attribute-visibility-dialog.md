@@ -46,27 +46,27 @@ Click this button to turn off visibility for every attribute.
 **Manage edit/filter field visibility**
 
 * **Always show all available fields**\
-This option will display all edit and filter bar fields regardless of which columns 'rows' are ticked.
+Displays all edit and filter bar fields regardless of which columns 'rows' are ticked.
 
 > **Note**\
 > The edit and filter bar 'columns' are disabled in this option.
 
 * **Show fields whose corresponding column is visible**\
-This option results in the display of only those edit and filter bar fields whose corresponding column 'row' is ticked.
+Displays only those edit and filter bar fields whose corresponding column (row) is ticked.
 
 > **Note**\
 > The edit and filter bar 'columns' are disabled in this option.
 
 * **Control each field individually**\
-This option gives you total control over which edit and filter bar fields will be visible in the user interface.
+Provides granular control over which edit and filter bar fields will be visible in the user interface.
 
 **Apply changes to**
 
 * **All tasklists**\
-This option will apply these settings to all open tasklists.
+Applies the changes to all open tasklists.
 
 * **Active tasklist only**\
-This option will apply these settings only to the currently active tasklist.
+Applies the changes only to the currently active tasklist.
 
 * **Update preference defaults**\
 Overwrites the [Default Attribute Visibility](user-interface-vis-prefs) preferences with these choices.

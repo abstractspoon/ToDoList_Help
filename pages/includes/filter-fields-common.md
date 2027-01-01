@@ -86,14 +86,8 @@ When enabled, the filtering matches those tasks having <ins>any one of</ins> the
 \
 When disabled, the filtering matches only those tasks having <ins>all of the</ins> specified values. This will typically generate fewer matches.
 
-* **Hide collapsed tasks (List View)**\
-This option allows the List View to hide any tasks which are hidden in the Tree View by virtue of having their parent tasks collapsed.
-
 * **Hide completed tasks**\
 This is an alternative to using the 'Show: B) Incomplete Tasks' described above especially when you want to use a different filter the 'Show' droplist.
-
-* **Hide parent tasks (List View)**\
-This option causes the List View to only display tasks which have no subtasks themselves ie. 'Leaf' tasks. Useful if you only use parent tasks as 'containers'.
 
 * **Show all subtasks**\
 By default, filtering operates on parent tasks and subtasks equally, however deep your task hierarchy reaches. This options causes the matching to display all subtasks for any parent task that matches, regardless of whether or not the subtasks themselves match.

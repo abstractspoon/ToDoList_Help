@@ -17,10 +17,10 @@ Edits an existing connection's visual attributes.
 {% include_relative includes/evidence-board-conn-common.md %}
 
 **Modify all connections of the same type**\
-Choose this option to modify all connections having the same 'Type' attribute value.
+Applies the changes to all connections having the same 'Type' attribute value.
 
 > **Note**\
-> Choosing this option will display checkboxes alongside the attribute fields to control what attribute values to update.
+> Enabling this option displays checkboxes alongside the attribute fields to control which attributes to modify.
 
 ![evidence-board-view-mod-all-conn-dialog](/ToDoList_Help/images/screenshots/evidence-board-view-mod-all-conn-dialog.png)
 
