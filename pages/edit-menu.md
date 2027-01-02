@@ -74,13 +74,13 @@ Clears any existing reminder for the selected task.
 -----
 
 **Insert Date**\
-Inserts only the current date (formatted according to your regional settings in Control Panel) into the focused edit control (typically the comments field).
+Inserts only the current date (formatted according to the current Regional Settings in Control Panel) into the focused edit control (typically the comments field).
 
 **Insert Time**\
-Inserts only the current time (formatted according to your regional settings in Control Panel).
+Inserts only the current time (formatted according to the current Regional Settings in Control Panel).
 
 **Insert Date and Time**\
-Inserts both the current date and time (formatted according to your regional settings in Control Panel).
+Inserts both the current date and time (formatted according to the current Regional Settings in Control Panel).
 
 > **Note**\
 > These operations are disabled when the focus is neither on a edit control, nor on the Comments field.
@@ -126,7 +126,7 @@ Copies the selected task to the Windows Clipboard(s) in HTML.
 Copies the selected task to the Windows clipboard in the format `tdl://<task ID>`, for pasting into another task's File Link field or Comments field **within the same tasklist** to link back to the original task. 
 
 > **Note**\
-> Following task links in the comments field requires the CTRL key to be pressed when you click.
+> Following task links in the comments field requires the `<Ctrl>` key to be pressed when clicking the link.
 
 * **Task Link (full)**\
 Copies the selected task to the Windows clipboard in the format `tdl://<tasklist>?\<task ID>`, for creating links to tasks **in a different tasklist**.
@@ -174,16 +174,13 @@ Pastes the attributes of the last individually copied task onto the currently se
 Deletes the currently selected task(s).
 
 > **Note**\
-> You will be prompted to confirm the deletion unless you have disabled this feature in the preferences.
-
-> **Note**\
 > If the selected task has subtasks, these will also be deleted.
 
 **Delete All Tasks**\
 Deletes **all** the tasks in the active task list, not just filtered/visible tasks.
 
 > **Note**\
-> You will be prompted to confirm the deletion unless you have disabled this feature in the preferences.
+> ToDoList will display a confirmation popup when deleting tasks, unless the popup has been disabled in the preferences.
 
 -----
 
@@ -206,7 +203,7 @@ Displays the [Replace in Task Comments Dialog](tasks-find-replace-dialogs) for s
 -----
 
 **Quick Find**\
-Sets the focus to the [Quick Find](ui-toolbar) field in the toolbar, after which ToDoList will match whatever you type to task titles and/or task comments.
+Sets the focus to the [Quick Find](ui-toolbar) field in the toolbar, after which ToDoList will match whatever is typed to task titles and/or task comments.
 
 **Find Next**\
 This will find the next occurrence of the currently typed text.

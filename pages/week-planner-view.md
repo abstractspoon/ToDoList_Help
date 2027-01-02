@@ -70,7 +70,7 @@ Dragging a task anywhere other than its ends will move the entire task without c
 Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-dialog) just as if you had accessed it so via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Double-clicking a task**\
-Double-clicking a task will begin a task title edit, just as if you had accessed it via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
+Double-clicking a task will begin a task title edit, just the same as selecting it from the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Right-clicking a task**\
 Right-clicking a task will display one of two context menus:\

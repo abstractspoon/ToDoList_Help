@@ -75,17 +75,17 @@ Dragging a task by its title or image will reposition the task, after which the 
 
 
 **Dragging from the centre of a task**\
-Dragging the 'box' which appears when you mouse-over a task will begin the creation of a new connection. After dropping the connection on a different task, the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog) will open to customise the connection's attributes.
+Dragging the centred 'box' which appears when hovering over a task begins the creation of a new connection. After dropping the connection on a different task, the [Evidence Board New Connection Dialog](evidence-board-view-new-conn-dialog) will open to customise the connection's attributes.
 
 > **Note**\
 > If a background image has been specified (as shown above) then the end of a new connection can be dropped directly on to the image, where it will remained anchored.
 
 
 **Clicking a task's icon**\
-Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-dialog) just as if you had accessed it so via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
+Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-dialog) just the same as selecting it from the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Double-clicking on a task**\
-Double-clicking a task's title will begin a task title edit, just as if you had accessed it via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
+Double-clicking a task's title will begin a task title edit, just the same as selecting it from the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Right-clicking on a task**\
 Right-clicking a task will display the application-provided [Task Context Menu](task-context-menu) with more editing opportunities.

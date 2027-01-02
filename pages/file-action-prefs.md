@@ -16,13 +16,13 @@ Configures actions to be taken after certain file operations.
 ![file-actions-loading-prefs](/ToDoList_Help/images/screenshots/file-actions-loading-prefs.png)
 
 **Notify me if the tasklist is read-only**\
-This will pop up a message box so that you are fully aware that the file is not editable. 
+Displays a non-modal popup next to the Windows Notification Area. 
 
 > **Note**\
-> The readonly status is also shown in the title bar.
+> The readonly status is also shown in the application title bar and [Tasklist Tab Bar](ui-tasklist-tabbar).
 
 **Notify me of all tasks due (and overdue)**\
-This will display a formatted list of all tasks and sub-tasks that are due on or before a variety of date options. It's useful for project management to ensure tasks get attention if they are due:
+Popups up a modeless window displaying all tasks and sub-tasks that are due on or before a variety of date options.
 
 * On that day
 * On the following day
@@ -37,10 +37,10 @@ You have the same options to see due tasks [when switching tasklists](#when-swit
 This will archive completed tasks to a separate task list based on the settings immediately below.
 
 > **Note**\
-> You can also manually archive tasks from menu > Tools.
+> Tasks can be manually archived via the [Tools Menu](tools-menu).
 
 **Refresh my active 'Find Tasks' search**\
-If you keep the Find Tasks dialog open all the time then ToDoList can update the search results whenever you open a new tasklist.
+By default 
 
 **Expand all tasks**\
 Expands all parent tasks eevry time the tasklist is opened. Otherwise, only the previously expanded parent task will be restored.

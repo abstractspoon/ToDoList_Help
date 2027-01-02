@@ -73,7 +73,7 @@ Opens the [Edit Ignore List Dialog](word-cloud-view-edit-ignore-dialog) for edit
 Clicking the icon will display the [Select Task Icon Dialog](select-task-icon-dialog) just as if you had accessed it so via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Double-clicking a task**\
-Double-clicking a task begins an edit of the task's title, just as if you had accessed it via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
+Double-clicking a task begins an edit of the task's title, just the same as selecting it from the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Right-clicking a task**\
 Right-clicking a task displays the application-provided [Task Context Menu](task-context-menu).
