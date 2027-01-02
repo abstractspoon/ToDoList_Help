@@ -33,7 +33,7 @@ Reloads the same tasklists which were open when ToDoList was last closed.
 
 **Minimize ToDoList to the System Tray when:**\
 Replaces ToDoList's taskbar button with a tray notification icon, which can be used to restore TodOList to the screen. Right-clicking the notification icon will display the following popup menu:\
-//TODO
+![tray-icon-context-menu](/ToDoList_Help/images/screenshots/tray-icon-context-menu.png)
 
 **Toggle visibility on clicking the tray icon**\
 Clicking on ToDoList's tray icon will display ToDoList and bring it to the foreground. Repeatedly clicking the icon will repeatedly show and hide ToDoList alternately.
