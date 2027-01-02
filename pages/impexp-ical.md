@@ -8,11 +8,11 @@
 
 ### Description
 
-Allows the importing and exporting of tasks in the [iCalendar Format](https://en.wikipedia.org/wiki/ICalendar), usable by 3rd-party apps including: [Microsoft Outlook](https://en.wikipedia.org/wiki/Microsoft_Outlook), [Google Calendar](https://en.wikipedia.org/wiki/Google_Calendar), [Apple Calendar](https://en.wikipedia.org/wiki/Calendar_(Apple)) and [Mozilla Thunderbird](https://en.wikipedia.org/wiki/Mozilla_Thunderbird).
+Allows importing and exporting of tasks in the [iCalendar Format](https://en.wikipedia.org/wiki/ICalendar), usable by 3rd-party apps including: [Microsoft Outlook](https://en.wikipedia.org/wiki/Microsoft_Outlook), [Google Calendar](https://en.wikipedia.org/wiki/Google_Calendar), [Apple Calendar](https://en.wikipedia.org/wiki/Calendar_(Apple)) and [Mozilla Thunderbird](https://en.wikipedia.org/wiki/Mozilla_Thunderbird).
 
 -----
 
-### Sample of the Format
+### Format Sample
 
 ```
 BEGIN:VCALENDAR
