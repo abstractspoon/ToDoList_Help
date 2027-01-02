@@ -65,7 +65,7 @@ Toggles the task's 'Flag' attribute.
 Fixes the task to the top of the column.
 
 **Double-clicking a task**\
-Double-clicking a task will begin a task title edit, just as if you had accessed it via the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
+Double-clicking a task will begin a task title edit, just the same as selecting it from the [Menu Bar](ui-menubar), [Attribute Editor](ui-attrib-editor) or [Task Context Menu](task-context-menu).
 
 **Right-clicking a task**\
 Right-clicking a task will display the application-provided [Task Context Menu](task-context-menu) with more opportunities for editing the task.

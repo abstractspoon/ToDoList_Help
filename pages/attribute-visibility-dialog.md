@@ -11,7 +11,7 @@
 Specifies which task attributes should be displayed in the [Task Tree](tree-view), [List View](list-view), [Filter Bar](filter-bar), and [Attribute Editor](ui-attrib-editor).
 
 > **Note**\
-> You can also access this dialog by right-clicking the column header in the [Task Tree](tree-view) and [List View](list-view).
+> This dialog can also be displayed by right-clicking the column header in the [Task Tree](tree-view) and [List View](list-view).
 
 -----
 

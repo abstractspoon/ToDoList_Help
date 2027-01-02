@@ -15,7 +15,7 @@ Provides a summary of key application-level technical information.
 ### Related Fields
 
 **Header**\
-The version of ToDoList you are running. An essential requirement for posting to the [forums](https://abstractspoon.com/phpBB).
+The version of ToDoList currently running. An essential requirement for posting to the [forums](https://abstractspoon.com/phpBB).
 
 **Contributors**\
 An (unfortunately) incomplete list of persons who have helped with the development of ToDoList, whether by development, forum posting or translation.

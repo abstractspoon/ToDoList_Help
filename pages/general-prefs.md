@@ -17,16 +17,16 @@ Configures ToDoList's behaviour at the application level.
 ![gen-prefs](/ToDoList_Help/images/screenshots/gen-prefs.png)
 
 **Display Language:**\
-Select the language you want for displaying ToDoList's user interface. You will be prompted to restart ToDoList after you close the [Preferences Dialog](preferences-dialog).\
+Select the language for displaying ToDoList's user interface. You will be prompted to restart ToDoList after closing the [Preferences Dialog](preferences-dialog).\
 
 * **Enable support for Right-to-Left (RTL) user input**\
 Makes a very rough attempt to reverse the direction of input fields for RTL languages (eg. Hebrew).
 
 **Keep ToDoList on top when visible**\
-Keeps ToDoList above other windows when it is not minimized. However, to avoid possible confusion ToDoList is made non-topmost whilst it is maximized, else it would prevent you accessing any windows beneath it.
+Keeps ToDoList above other windows when it is not minimized. However, to avoid possible confusion ToDoList is made non-topmost whilst it is maximized, else it would be impossible to access any windows beneath it.
 
 **Always show ToDoList when it starts up**\
-Displays ToDoList and brings it to the foreground at startup, regardless of the state it was in when it was last closed>.
+Displays ToDoList and brings it to the foreground at startup, regardless of the state it was in when it was last closed.
 
 **Restore previously opened tasklists on startup**\
 Reloads the same tasklists which were open when ToDoList was last closed.
@@ -39,16 +39,16 @@ Replaces ToDoList's taskbar button with a tray notification icon, which can be u
 Clicking on ToDoList's tray icon will display ToDoList and bring it to the foreground. Repeatedly clicking the icon will repeatedly show and hide ToDoList alternately.
 
 **Minimise ToDoList when [Escape] is pressed**\
-Hides ToDoList (to the 'System Tray') when you press `<Escape>`.
+Hides ToDoList (to the 'System Tray') when the`<Escape>` key is pressed.
 
 **Display save confirmation dialog on exit, otherwise the tasklist will be auto-saved**\
-When checked, you will be prompted to save changes when ToDoList exits, or when you manually close a task list. If you do not select this option, your changes will be automatically saved.
+Prompted to save changes when ToDoList exits, or when tasklists are manually closed. Otherwise changes will be be automatically saved.
 
 **Display delete confirmation dialog**\
-Prompts you to confirm a delete decision in case you clicked the toolbar button or the `<Delete>` key in error.
+Prompts to confirm all task deletions.
 
 **Allow multiple instances of ToDoList**\
-By default, ToDoList restricts itself to a single instance and opens new tasklists within that one instance. If you would prefer to have a separate instance of ToDoList per tasklist or per configuration, then select this option.
+By default all tasklists double-clicked in Windows Explorer are opened in a single instance of the application.
 
 **Global Hotkey**\
 Defines a key combination that when pressed will bring ToDoList to the foreground whether its behind other windows, minimized or hidden in the system tray. Enabled only when 'Allow multiple instances' is Disabled, otherwise there would be confusion about which window to bring to the foreground.

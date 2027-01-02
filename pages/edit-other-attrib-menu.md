@@ -18,18 +18,18 @@ Provides access to most task editing commands.
 ### Menu Items
 
 **Set Task Colour...**\
-Sets the color of the selected tasks title text. Disabled if you have chosen to have tasks coloured by their priority in Preferences. See also [Fonts and Colours Preferences](user-interface-fonts-colours-prefs).
+Sets the color of the selected task title text. Disabled if tasks are being coloured by 'Priority' in Preferences. See also [Fonts and Colours Preferences](user-interface-fonts-colours-prefs).
 
 **Clear Task Colour**\
-Clears the previously set colour for the selected tasks.
+Clears the previously set colour for the selected task.
 
 -----
 
 **Set Task Icon...**\
-Associates an icon with the selected tasks. The task icon column must be made visible for this change to be noticable. You can also double-click the icon column to display the icon dialog. See the [Select Task Icon Page](select-task-icon-dialog) for details.
+Displays the [Select Task Icon Page](select-task-icon-dialog) for assigning an icon with the selected task. Clicking a task's icon in the active task view will also display the icon dialog.
 
 **Clear Task Icon**\
-Clears the previously set icon for the selected tasks.
+Clears the previously set icon for the selected task.
 
 -----
 
@@ -77,13 +77,10 @@ Moves the selected task's Start and Due dates forward or backwards by the specif
 -----
 
 **Add Task File Link...**\
-Displays the standard open file dialog for you to associate a file with the selected task(s).\
-
-> **Note**\
-> Multiple files may be associated with the same task.
+Opens the Windows 'Open File' dialog for associating one or more files with the selected task.
 
 **Open Task File Link**\
-Displays/Runs the first file or URL associated with a task. Disabled if no file is referenced by the task.
+Displays/Runs the first file or URL associated with a task. Disabled if no file is associated with the task.
 
 -----
 

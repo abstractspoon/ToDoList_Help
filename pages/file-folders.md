@@ -2,7 +2,7 @@
 
 Once ToDoList is [installed](installation), the primary installation folder will contain all the necessary program (.exe) and components (.dll) required.
 
-In addition to these binary files you will find a Resources folder containing the following:
+In addition to these binary files you will find a Resources folder containing the following sub-folders:
 
 ![file-folders](/ToDoList_Help/images/screenshots/file-folders.png)
 
