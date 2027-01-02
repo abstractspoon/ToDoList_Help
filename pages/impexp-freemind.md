@@ -13,6 +13,8 @@ Allows importing and exporting of tasks to [Freemind](https://en.wikipedia.org/w
 > **Note**\
 > Whilst FreeMind is no longer in active development it is still [freely available](https://freemind.sourceforge.io/wiki/index.php/Main_Page), and has been succeeded by [Freeplane](https://en.wikipedia.org/wiki/Freeplane).
 
+-----
+
 ### Format Sample
 
 By default, the FreeMind format only stores what is required by the core app, which excludes most of the built-in tasks attributes provided by ToDoList. However it is able to support custom attributes which allows all of ToDoList's attributes to imported and exported.
