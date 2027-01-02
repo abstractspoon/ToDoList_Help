@@ -16,10 +16,10 @@ Contains example tasklists which exercise various [Views](views) and other featu
 Contains additional user-defined icons which are automatically added to the [Select Task Icon Dialog](select-task-icon-dialog).
 
 ### Misc
-// TODO
+Contains various scripts mostly for assisting with problm resolution. Not relevant to day-to-day usage of ToDoList.
 
 ### Scripts
-// TODO
+Contains sample 3rd-party scripts or applets eg. AutoHotKey
 
 ### Stylesheets
 Example stylesheets for transforming tasklists.
@@ -28,7 +28,7 @@ Example stylesheets for transforming tasklists.
 Various theme files for colouring the user-interface.
 
 ### Translations
-// TODO
+Contains files relating to [translating ToDoList's user interface](internationalization) into languages other than UK English.
 
 -----
 
